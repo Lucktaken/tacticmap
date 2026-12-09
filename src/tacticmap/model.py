@@ -134,6 +134,27 @@ def axis_reference(train: pd.DataFrame) -> dict:
             "defense_cutoff": float(np.nanmedian(train.defensive_activity_height))}
 
 
+def axis_variants(train: pd.DataFrame) -> list[dict]:
+    variants = []
+    for window in [5, 10, 15]:
+        rates = np.column_stack([np.divide(train[f"quick_progressions_{window}"], train.eligible_recoveries,
+                                           out=np.full(len(train), np.nan), where=train.eligible_recoveries.to_numpy() > 0),
+                                 np.divide(train[f"transition_shots_{window}"], train.shots,
+                                           out=np.full(len(train), np.nan), where=train.shots.to_numpy() > 0)])
+        means, scale = np.nanmean(rates, axis=0), np.nanstd(rates, axis=0)
+        scale[scale < 1e-12] = 1
+        for weights in [[.25, .75], [.5, .5], [.75, .25]]:
+            attack = ((rates - means) / scale) @ weights
+            for defense in ["combined", "tackle", "interception"]:
+                field = {"combined": "def_x", "tackle": "tackle_x", "interception": "interception_x"}[defense]
+                heights = [np.median(v) if len(v) >= 5 else np.nan for v in train[field]]
+                variants.append({"window": window, "weights": weights, "defense_source": defense,
+                                 "components": ["quick_progression_rate", "transition_shot_share"],
+                                 "means": means.tolist(), "scale": scale.tolist(), "transition_cutoff": float(np.nanmedian(attack)),
+                                 "defense_cutoff": float(np.nanmedian(heights))})
+    return variants
+
+
 def train_all(root: Path) -> dict:
     protocol = json.loads((root / "configs/model_protocol.json").read_text(encoding="utf-8"))
     table = pd.read_parquet(root / "data/processed/team_match_features.parquet")
@@ -155,13 +176,15 @@ def train_all(root: Path) -> dict:
         training = training.loc[(observed >= protocol["minimum_observed_feature_fraction"]) & (training.possessions >= 5)].reset_index(drop=True)
         variants = [("full", "hierarchical", eligible), ("full", "kmeans", eligible)]
         variants += [("without_" + family, "hierarchical", [f for f in eligible if f not in fields]) for family, fields in FAMILIES.items()]
-        models[provider] = {"reference": reference, "axis_reference": axis_reference(training), "variants": {}}
+        models[provider] = {"reference": reference, "axis_reference": axis_reference(training),
+                            "axis_variants": axis_variants(training), "variants": {}}
         for variant, algorithm, fields in variants:
             key = variant + "_" + algorithm
             print(f"Training {provider} {key}: {len(training)} rows, {len(fields)} features", flush=True)
             model, rows = select_model(training, fields, algorithm, protocol)
             model.update(provider=provider, reference=reference, variant=variant, seed=protocol["seed"],
                          training_match_ids=sorted(training.match_id.unique().tolist()),
+                         training_observation_keys=[f"{m}:{t}" for m, t in zip(training.match_id, training.team_id)],
                          protocol_sha256=sha256(root / "configs/model_protocol.json"))
             models[provider]["variants"][key] = model
             for row in rows:

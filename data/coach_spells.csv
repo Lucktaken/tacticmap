@@ -1,0 +1,446 @@
+provider,competition_season,season,team,coach,coach_id,split,matches,first_date,last_date
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Augsburg,Jess Christian Thorup,13,holdout,1,2024-05-18,2024-05-18
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Augsburg,Jess Christian Thorup,13,train,1,2024-01-13,2024-01-13
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Bayer Leverkusen,Xabi Alonso,1000310,holdout,11,2024-03-03,2024-05-18
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Bayer Leverkusen,Xabi Alonso,1000310,train,23,2023-08-19,2024-02-23
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Bayern Munich,Thomas Tuchel,279,train,2,2023-09-15,2024-02-10
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Bochum,Heiko Butscher,4849,holdout,1,2024-05-12,2024-05-12
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Bochum,Thomas Letsch,574,train,1,2023-12-20,2023-12-20
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Borussia Dortmund,Edin Terzic,5531,holdout,1,2024-04-21,2024-04-21
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Borussia Dortmund,Edin Terzic,5531,train,1,2023-12-03,2023-12-03
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Borussia Monchengladbach,Gerardo Seoane Castro,732,train,2,2023-08-26,2024-01-27
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Darmstadt 98,Torsten Lieberknecht,100,train,2,2023-09-02,2024-02-03
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Eintracht Frankfurt,Dino Toppmoller,704,holdout,1,2024-05-05,2024-05-05
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Eintracht Frankfurt,Dino Toppmoller,704,train,1,2023-12-17,2023-12-17
+statsbomb,1. Bundesliga_2023/2024,2023/2024,FC Heidenheim,Frank Schmidt,108,train,2,2023-09-24,2024-02-17
+statsbomb,1. Bundesliga_2023/2024,2023/2024,FC Koln,Steffen Baumgart,104,train,1,2023-10-08,2023-10-08
+statsbomb,1. Bundesliga_2023/2024,2023/2024,FC Koln,Timo Schultz,5220,holdout,1,2024-03-03,2024-03-03
+statsbomb,1. Bundesliga_2023/2024,2023/2024,FSV Mainz 05,Bo Henriksen,310,train,1,2024-02-23,2024-02-23
+statsbomb,1. Bundesliga_2023/2024,2023/2024,FSV Mainz 05,Bo Svensson,4975,train,1,2023-09-30,2023-09-30
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Freiburg,Christian Streich,47,holdout,1,2024-03-17,2024-03-17
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Freiburg,Christian Streich,47,train,1,2023-10-29,2023-10-29
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Hoffenheim,Pellegrino Matarazzo,2938,holdout,1,2024-03-30,2024-03-30
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Hoffenheim,Pellegrino Matarazzo,2938,train,1,2023-11-04,2023-11-04
+statsbomb,1. Bundesliga_2023/2024,2023/2024,RB Leipzig,Marco Rose,496,train,2,2023-08-19,2024-01-20
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Union Berlin,Nenad Bjelica,176,holdout,1,2024-04-06,2024-04-06
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Union Berlin,Urs Fischer,105,train,1,2023-11-12,2023-11-12
+statsbomb,1. Bundesliga_2023/2024,2023/2024,VfB Stuttgart,Sebastian Hoene,5213,holdout,1,2024-04-27,2024-04-27
+statsbomb,1. Bundesliga_2023/2024,2023/2024,VfB Stuttgart,Sebastian Hoene,5213,train,1,2023-12-10,2023-12-10
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Werder Bremen,Ole Werner,4057,holdout,1,2024-04-14,2024-04-14
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Werder Bremen,Ole Werner,4057,train,1,2023-11-25,2023-11-25
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Wolfsburg,Niko Kovac,374,holdout,1,2024-03-10,2024-03-10
+statsbomb,1. Bundesliga_2023/2024,2023/2024,Wolfsburg,Niko Kovac,374,train,1,2023-10-21,2023-10-21
+statsbomb,FIFA World Cup_2018,2018,Argentina,Jorge Luis Sampaoli Moya,637,holdout,1,2018-06-30,2018-06-30
+statsbomb,FIFA World Cup_2018,2018,Argentina,Jorge Luis Sampaoli Moya,637,train,3,2018-06-16,2018-06-26
+statsbomb,FIFA World Cup_2018,2018,Australia,Lambertus van Marwijk,630,train,3,2018-06-16,2018-06-26
+statsbomb,FIFA World Cup_2018,2018,Belgium,Roberto Martinez Montoliu,263,holdout,5,2018-06-28,2018-07-14
+statsbomb,FIFA World Cup_2018,2018,Belgium,Roberto Martinez Montoliu,263,train,2,2018-06-18,2018-06-23
+statsbomb,FIFA World Cup_2018,2018,Brazil,Adenor Leonardo Bacchi,547,holdout,2,2018-07-02,2018-07-06
+statsbomb,FIFA World Cup_2018,2018,Brazil,Adenor Leonardo Bacchi,547,train,3,2018-06-17,2018-06-27
+statsbomb,FIFA World Cup_2018,2018,Colombia,Jose Nestor Pekerman,634,holdout,2,2018-06-28,2018-07-03
+statsbomb,FIFA World Cup_2018,2018,Colombia,Jose Nestor Pekerman,634,train,2,2018-06-19,2018-06-24
+statsbomb,FIFA World Cup_2018,2018,Costa Rica,Oscar Antonio Ramirez Hernandez,646,train,3,2018-06-17,2018-06-27
+statsbomb,FIFA World Cup_2018,2018,Croatia,Zlatko Dalic,307,holdout,4,2018-07-01,2018-07-15
+statsbomb,FIFA World Cup_2018,2018,Croatia,Zlatko Dalic,307,train,3,2018-06-16,2018-06-26
+statsbomb,FIFA World Cup_2018,2018,Denmark,Age Fridtjof Hareide,641,holdout,1,2018-07-01,2018-07-01
+statsbomb,FIFA World Cup_2018,2018,Denmark,Age Fridtjof Hareide,641,train,3,2018-06-16,2018-06-26
+statsbomb,FIFA World Cup_2018,2018,Egypt,Hector Raul Cuper,486,train,3,2018-06-15,2018-06-25
+statsbomb,FIFA World Cup_2018,2018,England,Gareth Southgate,277,holdout,5,2018-06-28,2018-07-14
+statsbomb,FIFA World Cup_2018,2018,England,Gareth Southgate,277,train,2,2018-06-18,2018-06-24
+statsbomb,FIFA World Cup_2018,2018,France,Didier Deschamps,545,holdout,4,2018-06-30,2018-07-15
+statsbomb,FIFA World Cup_2018,2018,France,Didier Deschamps,545,train,3,2018-06-16,2018-06-26
+statsbomb,FIFA World Cup_2018,2018,Germany,Joachim Low,602,train,3,2018-06-17,2018-06-27
+statsbomb,FIFA World Cup_2018,2018,Iceland,Heimir Hallgrimsson,648,train,3,2018-06-16,2018-06-26
+statsbomb,FIFA World Cup_2018,2018,Iran,Carlos Manuel Brito Leal Queiroz,645,train,3,2018-06-15,2018-06-25
+statsbomb,FIFA World Cup_2018,2018,Japan,Akira Nishino,644,holdout,2,2018-06-28,2018-07-02
+statsbomb,FIFA World Cup_2018,2018,Japan,Akira Nishino,644,train,2,2018-06-19,2018-06-24
+statsbomb,FIFA World Cup_2018,2018,Mexico,Juan Carlos Osorio Arbelaez,632,holdout,1,2018-07-02,2018-07-02
+statsbomb,FIFA World Cup_2018,2018,Mexico,Juan Carlos Osorio Arbelaez,632,train,3,2018-06-17,2018-06-27
+statsbomb,FIFA World Cup_2018,2018,Morocco,Herve Renard,642,train,3,2018-06-15,2018-06-25
+statsbomb,FIFA World Cup_2018,2018,Nigeria,Gernot Rohr,636,train,3,2018-06-16,2018-06-26
+statsbomb,FIFA World Cup_2018,2018,Panama,Hernan Dario Gomez Jaramillo,654,holdout,1,2018-06-28,2018-06-28
+statsbomb,FIFA World Cup_2018,2018,Panama,Hernan Dario Gomez Jaramillo,654,train,2,2018-06-18,2018-06-24
+statsbomb,FIFA World Cup_2018,2018,Peru,Ricardo Alberto Gareca Nardi,629,train,3,2018-06-16,2018-06-26
+statsbomb,FIFA World Cup_2018,2018,Poland,Adam Nawaka,542,holdout,1,2018-06-28,2018-06-28
+statsbomb,FIFA World Cup_2018,2018,Poland,Adam Nawaka,542,train,2,2018-06-19,2018-06-24
+statsbomb,FIFA World Cup_2018,2018,Portugal,Fernando Manuel Fernandes da Costa Santos,607,holdout,1,2018-06-30,2018-06-30
+statsbomb,FIFA World Cup_2018,2018,Portugal,Fernando Manuel Fernandes da Costa Santos,607,train,3,2018-06-15,2018-06-25
+statsbomb,FIFA World Cup_2018,2018,Russia,Stanislav Cherchesov,365,holdout,2,2018-07-01,2018-07-07
+statsbomb,FIFA World Cup_2018,2018,Russia,Stanislav Cherchesov,365,train,3,2018-06-14,2018-06-25
+statsbomb,FIFA World Cup_2018,2018,Saudi Arabia,Juan Antonio Pizzi Torroja,638,train,3,2018-06-14,2018-06-25
+statsbomb,FIFA World Cup_2018,2018,Senegal,Aliou Cisse,635,holdout,1,2018-06-28,2018-06-28
+statsbomb,FIFA World Cup_2018,2018,Senegal,Aliou Cisse,635,train,2,2018-06-19,2018-06-24
+statsbomb,FIFA World Cup_2018,2018,Serbia,Mladen Krstajic,640,train,3,2018-06-17,2018-06-27
+statsbomb,FIFA World Cup_2018,2018,South Korea,Tae-Yong Shin,631,train,3,2018-06-18,2018-06-27
+statsbomb,FIFA World Cup_2018,2018,Spain,Fernando Ruiz Hierro,643,holdout,1,2018-07-01,2018-07-01
+statsbomb,FIFA World Cup_2018,2018,Spain,Fernando Ruiz Hierro,643,train,3,2018-06-15,2018-06-25
+statsbomb,FIFA World Cup_2018,2018,Sweden,Jan Olof Andersson,549,holdout,2,2018-07-03,2018-07-07
+statsbomb,FIFA World Cup_2018,2018,Sweden,Jan Olof Andersson,549,train,3,2018-06-18,2018-06-27
+statsbomb,FIFA World Cup_2018,2018,Switzerland,Vladimir Petkovic,492,holdout,1,2018-07-03,2018-07-03
+statsbomb,FIFA World Cup_2018,2018,Switzerland,Vladimir Petkovic,492,train,3,2018-06-17,2018-06-27
+statsbomb,FIFA World Cup_2018,2018,Tunisia,Nabil Maaloul,557,holdout,1,2018-06-28,2018-06-28
+statsbomb,FIFA World Cup_2018,2018,Tunisia,Nabil Maaloul,557,train,2,2018-06-18,2018-06-23
+statsbomb,FIFA World Cup_2018,2018,Uruguay,Oscar Washington Tabarez Silva,476,holdout,2,2018-06-30,2018-07-06
+statsbomb,FIFA World Cup_2018,2018,Uruguay,Oscar Washington Tabarez Silva,476,train,3,2018-06-15,2018-06-25
+statsbomb,La Liga_2008/2009,2008/2009,Almeria,Unknown,,holdout,1,2009-03-15,2009-03-15
+statsbomb,La Liga_2008/2009,2008/2009,Almeria,Unknown,,train,1,2008-10-25,2008-10-25
+statsbomb,La Liga_2008/2009,2008/2009,Athletic Club,Joaquin de Jesus Caparros Camino,497,holdout,1,2009-03-07,2009-03-07
+statsbomb,La Liga_2008/2009,2008/2009,Atletico Madrid,Abel Resino Gomez,4988,holdout,1,2009-03-01,2009-03-01
+statsbomb,La Liga_2008/2009,2008/2009,Atletico Madrid,Javier Aguirre Onaindia,3196,train,1,2008-10-04,2008-10-04
+statsbomb,La Liga_2008/2009,2008/2009,Barcelona,Pep Guardiola,36,holdout,9,2009-03-01,2009-05-10
+statsbomb,La Liga_2008/2009,2008/2009,Barcelona,Pep Guardiola,36,train,20,2008-08-31,2009-02-21
+statsbomb,La Liga_2008/2009,2008/2009,Barcelona,Unknown,,holdout,1,2009-03-15,2009-03-15
+statsbomb,La Liga_2008/2009,2008/2009,Barcelona,Unknown,,train,1,2008-10-25,2008-10-25
+statsbomb,La Liga_2008/2009,2008/2009,CD Numancia de Soria,Sergije Kresic Juric,5041,train,2,2008-08-31,2009-01-24
+statsbomb,La Liga_2008/2009,2008/2009,Espanyol,Bartolome Marquez Lopez,4981,train,1,2008-09-27,2008-09-27
+statsbomb,La Liga_2008/2009,2008/2009,Espanyol,Mauricio Roberto Pochettino Trossero,81,train,1,2009-02-21,2009-02-21
+statsbomb,La Liga_2008/2009,2008/2009,Getafe,Victor Munoz Manrique,5042,holdout,1,2009-04-18,2009-04-18
+statsbomb,La Liga_2008/2009,2008/2009,Malaga,Antonio Tapia Flores,4989,holdout,1,2009-03-22,2009-03-22
+statsbomb,La Liga_2008/2009,2008/2009,Malaga,Antonio Tapia Flores,4989,train,1,2008-11-01,2008-11-01
+statsbomb,La Liga_2008/2009,2008/2009,Osasuna,Jose Antonio Camacho Alfaro,4961,train,1,2009-01-11,2009-01-11
+statsbomb,La Liga_2008/2009,2008/2009,RC Deportivo La Coruna,Miguel Angel Lotina Oruecheberria,4519,train,1,2009-01-17,2009-01-17
+statsbomb,La Liga_2008/2009,2008/2009,Racing Santander,Juan Ramon Lopez Muniz,2,train,2,2008-09-13,2009-02-01
+statsbomb,La Liga_2008/2009,2008/2009,Real Betis,Francisco Chaparro Jara,4956,train,2,2008-09-24,2009-02-14
+statsbomb,La Liga_2008/2009,2008/2009,Real Madrid,Juan de la Cruz Ramos Cano,3899,holdout,1,2009-05-02,2009-05-02
+statsbomb,La Liga_2008/2009,2008/2009,Real Madrid,Juan de la Cruz Ramos Cano,3899,train,1,2008-12-13,2008-12-13
+statsbomb,La Liga_2008/2009,2008/2009,Real Valladolid,Jose Luis Mendilibar Etxebarria,221,holdout,1,2009-04-04,2009-04-04
+statsbomb,La Liga_2008/2009,2008/2009,Real Valladolid,Jose Luis Mendilibar Etxebarria,221,train,1,2008-11-08,2008-11-08
+statsbomb,La Liga_2008/2009,2008/2009,Recreativo Huelva,Luis Lucas Alcaraz Gonzalez,1612,holdout,1,2009-04-11,2009-04-11
+statsbomb,La Liga_2008/2009,2008/2009,Recreativo Huelva,Luis Lucas Alcaraz Gonzalez,1612,train,1,2008-11-16,2008-11-16
+statsbomb,La Liga_2008/2009,2008/2009,Sevilla,Manuel Enrique Jimenez Jimenez,1621,train,1,2008-11-29,2008-11-29
+statsbomb,La Liga_2008/2009,2008/2009,Sporting Gijon,Manuel Preciado Rebolledo,4959,train,2,2008-09-21,2009-02-08
+statsbomb,La Liga_2008/2009,2008/2009,Valencia,Unai Emery Etxegoien,21,holdout,1,2009-04-25,2009-04-25
+statsbomb,La Liga_2008/2009,2008/2009,Valencia,Unai Emery Etxegoien,21,train,1,2008-12-06,2008-12-06
+statsbomb,La Liga_2008/2009,2008/2009,Villarreal,Manuel Luis Pellegrini Ripamonti,733,holdout,1,2009-05-10,2009-05-10
+statsbomb,La Liga_2008/2009,2008/2009,Villarreal,Manuel Luis Pellegrini Ripamonti,733,train,1,2008-12-21,2008-12-21
+statsbomb,La Liga_2009/2010,2009/2010,Almeria,Juan Manuel Lillo Diez,4845,train,1,2010-03-06,2010-03-06
+statsbomb,La Liga_2009/2010,2009/2010,Almeria,Unknown,,train,1,2009-10-03,2009-10-03
+statsbomb,La Liga_2009/2010,2009/2010,Athletic Club,Joaquin de Jesus Caparros Camino,497,holdout,1,2010-04-03,2010-04-03
+statsbomb,La Liga_2009/2010,2009/2010,Athletic Club,Joaquin de Jesus Caparros Camino,497,train,1,2009-11-21,2009-11-21
+statsbomb,La Liga_2009/2010,2009/2010,Atletico Madrid,Abel Resino Gomez,4988,train,1,2009-09-19,2009-09-19
+statsbomb,La Liga_2009/2010,2009/2010,Atletico Madrid,Enrique Sanchez Flores,236,train,1,2010-02-14,2010-02-14
+statsbomb,La Liga_2009/2010,2009/2010,Barcelona,Pep Guardiola,36,holdout,11,2010-03-24,2010-05-16
+statsbomb,La Liga_2009/2010,2009/2010,Barcelona,Pep Guardiola,36,train,23,2009-09-12,2010-03-21
+statsbomb,La Liga_2009/2010,2009/2010,Barcelona,Unknown,,train,1,2009-10-03,2009-10-03
+statsbomb,La Liga_2009/2010,2009/2010,Espanyol,Mauricio Roberto Pochettino Trossero,81,holdout,1,2010-04-17,2010-04-17
+statsbomb,La Liga_2009/2010,2009/2010,Getafe,Jose Miguel Gonzalez Martin del Campo,505,train,2,2009-09-12,2010-02-06
+statsbomb,La Liga_2009/2010,2009/2010,Malaga,Juan Ramon Lopez Muniz,2,train,2,2009-09-26,2010-02-27
+statsbomb,La Liga_2009/2010,2009/2010,Mallorca,Gregorio Manzano Ballesteros,4994,holdout,1,2010-03-27,2010-03-27
+statsbomb,La Liga_2009/2010,2009/2010,Mallorca,Gregorio Manzano Ballesteros,4994,train,1,2009-11-07,2009-11-07
+statsbomb,La Liga_2009/2010,2009/2010,Osasuna,Jose Antonio Camacho Alfaro,4961,holdout,1,2010-03-24,2010-03-24
+statsbomb,La Liga_2009/2010,2009/2010,Osasuna,Jose Antonio Camacho Alfaro,4961,train,1,2009-10-31,2009-10-31
+statsbomb,La Liga_2009/2010,2009/2010,RC Deportivo La Coruna,Miguel Angel Lotina Oruecheberria,4519,holdout,1,2010-04-14,2010-04-14
+statsbomb,La Liga_2009/2010,2009/2010,RC Deportivo La Coruna,Miguel Angel Lotina Oruecheberria,4519,train,1,2009-12-05,2009-12-05
+statsbomb,La Liga_2009/2010,2009/2010,Racing Santander,Juan Carlos Mandia Lorenzo,4982,train,1,2009-09-22,2009-09-22
+statsbomb,La Liga_2009/2010,2009/2010,Racing Santander,Miguel Angel Portugal Vicario,4954,train,1,2010-02-20,2010-02-20
+statsbomb,La Liga_2009/2010,2009/2010,Real Madrid,Manuel Luis Pellegrini Ripamonti,733,holdout,1,2010-04-10,2010-04-10
+statsbomb,La Liga_2009/2010,2009/2010,Real Madrid,Manuel Luis Pellegrini Ripamonti,733,train,1,2009-11-29,2009-11-29
+statsbomb,La Liga_2009/2010,2009/2010,Real Valladolid,Javier Clemente Lazaro,4993,holdout,1,2010-05-16,2010-05-16
+statsbomb,La Liga_2009/2010,2009/2010,Real Valladolid,Jose Luis Mendilibar Etxebarria,221,train,1,2010-01-23,2010-01-23
+statsbomb,La Liga_2009/2010,2009/2010,Real Zaragoza,Jose Aurelio Gay Lopez,4958,train,1,2010-03-21,2010-03-21
+statsbomb,La Liga_2009/2010,2009/2010,Real Zaragoza,Marcelino Garcia Toral,211,train,1,2009-10-25,2009-10-25
+statsbomb,La Liga_2009/2010,2009/2010,Sevilla,Antonio Alvarez,5044,holdout,1,2010-05-08,2010-05-08
+statsbomb,La Liga_2009/2010,2009/2010,Sevilla,Manuel Enrique Jimenez Jimenez,1621,train,1,2010-01-16,2010-01-16
+statsbomb,La Liga_2009/2010,2009/2010,Sporting Gijon,Manuel Preciado Rebolledo,4959,train,1,2010-01-30,2010-01-30
+statsbomb,La Liga_2009/2010,2009/2010,Tenerife,Jose Luis Oltra Castaner,1606,holdout,1,2010-05-04,2010-05-04
+statsbomb,La Liga_2009/2010,2009/2010,Tenerife,Jose Luis Oltra Castaner,1606,train,1,2010-01-10,2010-01-10
+statsbomb,La Liga_2009/2010,2009/2010,Valencia,Unai Emery Etxegoien,21,train,2,2009-10-17,2010-03-14
+statsbomb,La Liga_2009/2010,2009/2010,Villarreal,Juan Carlos Garrido Fernandez,4201,holdout,1,2010-05-01,2010-05-01
+statsbomb,La Liga_2009/2010,2009/2010,Xerez,Jose Angel Ziganda Lacunza,210,train,1,2009-12-02,2009-12-02
+statsbomb,La Liga_2009/2010,2009/2010,Xerez,Nestor Raul Gorosito,2897,holdout,1,2010-04-24,2010-04-24
+statsbomb,La Liga_2010/2011,2010/2011,Almeria,Juan Manuel Lillo Diez,4845,train,1,2010-11-20,2010-11-20
+statsbomb,La Liga_2010/2011,2010/2011,Almeria,Unknown,,holdout,1,2011-04-09,2011-04-09
+statsbomb,La Liga_2010/2011,2010/2011,Athletic Club,Joaquin de Jesus Caparros Camino,497,train,1,2011-02-20,2011-02-20
+statsbomb,La Liga_2010/2011,2010/2011,Atletico Madrid,Enrique Sanchez Flores,236,train,2,2010-09-19,2011-02-05
+statsbomb,La Liga_2010/2011,2010/2011,Barcelona,Pep Guardiola,36,holdout,9,2011-03-05,2011-05-11
+statsbomb,La Liga_2010/2011,2010/2011,Barcelona,Pep Guardiola,36,train,23,2010-08-29,2011-03-02
+statsbomb,La Liga_2010/2011,2010/2011,Barcelona,Unknown,,holdout,1,2011-04-09,2011-04-09
+statsbomb,La Liga_2010/2011,2010/2011,Espanyol,Mauricio Roberto Pochettino Trossero,81,holdout,1,2011-05-08,2011-05-08
+statsbomb,La Liga_2010/2011,2010/2011,Espanyol,Mauricio Roberto Pochettino Trossero,81,train,1,2010-12-18,2010-12-18
+statsbomb,La Liga_2010/2011,2010/2011,Getafe,Jose Miguel Gonzalez Martin del Campo,505,holdout,1,2011-03-19,2011-03-19
+statsbomb,La Liga_2010/2011,2010/2011,Getafe,Jose Miguel Gonzalez Martin del Campo,505,train,1,2010-11-07,2010-11-07
+statsbomb,La Liga_2010/2011,2010/2011,Hercules,Esteban Vigo Benitez,4973,train,2,2010-09-11,2011-01-29
+statsbomb,La Liga_2010/2011,2010/2011,Levante UD,Luis Garcia Plaza,392,holdout,1,2011-05-11,2011-05-11
+statsbomb,La Liga_2010/2011,2010/2011,Malaga,Manuel Luis Pellegrini Ripamonti,733,train,1,2011-01-16,2011-01-16
+statsbomb,La Liga_2010/2011,2010/2011,Mallorca,Michael Laudrup,4991,train,2,2010-10-03,2011-02-26
+statsbomb,La Liga_2010/2011,2010/2011,Osasuna,Jose Antonio Camacho Alfaro,4961,train,1,2010-12-04,2010-12-04
+statsbomb,La Liga_2010/2011,2010/2011,Osasuna,Jose Luis Mendilibar Etxebarria,221,holdout,1,2011-04-23,2011-04-23
+statsbomb,La Liga_2010/2011,2010/2011,RC Deportivo La Coruna,Miguel Angel Lotina Oruecheberria,4519,train,1,2011-01-08,2011-01-08
+statsbomb,La Liga_2010/2011,2010/2011,Racing Santander,Miguel Angel Portugal Vicario,4954,train,2,2010-08-29,2011-01-22
+statsbomb,La Liga_2010/2011,2010/2011,Real Madrid,Jose Mourinho,383,holdout,1,2011-04-16,2011-04-16
+statsbomb,La Liga_2010/2011,2010/2011,Real Madrid,Jose Mourinho,383,train,1,2010-11-29,2010-11-29
+statsbomb,La Liga_2010/2011,2010/2011,Real Sociedad,Martin Lasarte Arrospide,5043,holdout,1,2011-04-30,2011-04-30
+statsbomb,La Liga_2010/2011,2010/2011,Real Sociedad,Martin Lasarte Arrospide,5043,train,1,2010-12-12,2010-12-12
+statsbomb,La Liga_2010/2011,2010/2011,Real Zaragoza,Javier Aguirre Onaindia,3196,holdout,1,2011-03-05,2011-03-05
+statsbomb,La Liga_2010/2011,2010/2011,Real Zaragoza,Jose Aurelio Gay Lopez,4958,train,1,2010-10-23,2010-10-23
+statsbomb,La Liga_2010/2011,2010/2011,Sevilla,Gregorio Manzano Ballesteros,4994,holdout,1,2011-03-13,2011-03-13
+statsbomb,La Liga_2010/2011,2010/2011,Sevilla,Gregorio Manzano Ballesteros,4994,train,1,2010-10-30,2010-10-30
+statsbomb,La Liga_2010/2011,2010/2011,Sporting Gijon,Manuel Preciado Rebolledo,4959,train,1,2011-02-12,2011-02-12
+statsbomb,La Liga_2010/2011,2010/2011,Valencia,Unai Emery Etxegoien,21,train,2,2010-10-16,2011-03-02
+statsbomb,La Liga_2010/2011,2010/2011,Villarreal,Juan Carlos Garrido Fernandez,4201,holdout,1,2011-04-02,2011-04-02
+statsbomb,La Liga_2010/2011,2010/2011,Villarreal,Juan Carlos Garrido Fernandez,4201,train,1,2010-11-13,2010-11-13
+statsbomb,La Liga_2011/2012,2011/2012,Athletic Club,Marcelo Alberto Bielsa Caldera,269,holdout,1,2012-03-31,2012-03-31
+statsbomb,La Liga_2011/2012,2011/2012,Athletic Club,Marcelo Alberto Bielsa Caldera,269,train,1,2011-11-06,2011-11-06
+statsbomb,La Liga_2011/2012,2011/2012,Atletico Madrid,Diego Pablo Simeone,230,train,1,2012-02-26,2012-02-26
+statsbomb,La Liga_2011/2012,2011/2012,Atletico Madrid,Gregorio Manzano Ballesteros,4994,train,1,2011-09-24,2011-09-24
+statsbomb,La Liga_2011/2012,2011/2012,Barcelona,Pep Guardiola,36,holdout,12,2012-03-17,2012-05-12
+statsbomb,La Liga_2011/2012,2011/2012,Barcelona,Pep Guardiola,36,train,25,2011-08-29,2012-03-11
+statsbomb,La Liga_2011/2012,2011/2012,Espanyol,Mauricio Roberto Pochettino Trossero,81,holdout,1,2012-05-05,2012-05-05
+statsbomb,La Liga_2011/2012,2011/2012,Espanyol,Mauricio Roberto Pochettino Trossero,81,train,1,2012-01-08,2012-01-08
+statsbomb,La Liga_2011/2012,2011/2012,Getafe,Luis Garcia Plaza,392,holdout,1,2012-04-10,2012-04-10
+statsbomb,La Liga_2011/2012,2011/2012,Getafe,Luis Garcia Plaza,392,train,1,2011-11-26,2011-11-26
+statsbomb,La Liga_2011/2012,2011/2012,Granada,Abel Resino Gomez,4988,holdout,1,2012-03-20,2012-03-20
+statsbomb,La Liga_2011/2012,2011/2012,Granada,Fabriciano Gonzalez Penelas,5048,train,1,2011-10-25,2011-10-25
+statsbomb,La Liga_2011/2012,2011/2012,Levante UD,Juan Ignacio Martinez Jimenez,4974,holdout,1,2012-04-14,2012-04-14
+statsbomb,La Liga_2011/2012,2011/2012,Levante UD,Juan Ignacio Martinez Jimenez,4974,train,1,2011-12-03,2011-12-03
+statsbomb,La Liga_2011/2012,2011/2012,Malaga,Manuel Luis Pellegrini Ripamonti,733,holdout,1,2012-05-02,2012-05-02
+statsbomb,La Liga_2011/2012,2011/2012,Malaga,Manuel Luis Pellegrini Ripamonti,733,train,1,2012-01-22,2012-01-22
+statsbomb,La Liga_2011/2012,2011/2012,Mallorca,Joaquin de Jesus Caparros Camino,497,holdout,1,2012-03-24,2012-03-24
+statsbomb,La Liga_2011/2012,2011/2012,Mallorca,Joaquin de Jesus Caparros Camino,497,train,1,2011-10-29,2011-10-29
+statsbomb,La Liga_2011/2012,2011/2012,Osasuna,Jose Luis Mendilibar Etxebarria,221,train,2,2011-09-17,2012-02-11
+statsbomb,La Liga_2011/2012,2011/2012,Racing Santander,Alvaro Cervera Diaz,1598,train,1,2012-03-11,2012-03-11
+statsbomb,La Liga_2011/2012,2011/2012,Racing Santander,Hector Raul Cuper,486,train,1,2011-10-15,2011-10-15
+statsbomb,La Liga_2011/2012,2011/2012,Rayo Vallecano,Jose Ramon Sandoval Huertas,1617,holdout,1,2012-04-29,2012-04-29
+statsbomb,La Liga_2011/2012,2011/2012,Rayo Vallecano,Jose Ramon Sandoval Huertas,1617,train,1,2011-11-29,2011-11-29
+statsbomb,La Liga_2011/2012,2011/2012,Real Betis,Jose Mel Perez,57,holdout,1,2012-05-12,2012-05-12
+statsbomb,La Liga_2011/2012,2011/2012,Real Betis,Jose Mel Perez,57,train,1,2012-01-15,2012-01-15
+statsbomb,La Liga_2011/2012,2011/2012,Real Madrid,Jose Mourinho,383,holdout,1,2012-04-21,2012-04-21
+statsbomb,La Liga_2011/2012,2011/2012,Real Madrid,Jose Mourinho,383,train,1,2011-12-10,2011-12-10
+statsbomb,La Liga_2011/2012,2011/2012,Real Sociedad,Philippe Jacques William Montanier,224,train,2,2011-09-10,2012-02-04
+statsbomb,La Liga_2011/2012,2011/2012,Real Zaragoza,Javier Aguirre Onaindia,3196,train,1,2011-11-19,2011-11-19
+statsbomb,La Liga_2011/2012,2011/2012,Real Zaragoza,Manuel Enrique Jimenez Jimenez,1621,holdout,1,2012-04-07,2012-04-07
+statsbomb,La Liga_2011/2012,2011/2012,Sevilla,Jose Miguel Gonzalez Martin del Campo,505,holdout,1,2012-03-17,2012-03-17
+statsbomb,La Liga_2011/2012,2011/2012,Sevilla,Marcelino Garcia Toral,211,train,1,2011-10-22,2011-10-22
+statsbomb,La Liga_2011/2012,2011/2012,Sporting Gijon,Manuel Preciado Rebolledo,4959,train,1,2011-10-02,2011-10-02
+statsbomb,La Liga_2011/2012,2011/2012,Valencia,Unai Emery Etxegoien,21,train,2,2011-09-21,2012-02-19
+statsbomb,La Liga_2011/2012,2011/2012,Villarreal,Jose Francisco Molina Jimenez ,5050,train,1,2012-01-28,2012-01-28
+statsbomb,La Liga_2011/2012,2011/2012,Villarreal,Juan Carlos Garrido Fernandez,4201,train,1,2011-08-29,2011-08-29
+statsbomb,Premier League_2003/2004,2003/2004,Arsenal,Arsene Wenger,577,holdout,11,2004-02-28,2004-05-15
+statsbomb,Premier League_2003/2004,2003/2004,Arsenal,Arsene Wenger,577,train,25,2003-08-16,2004-02-21
+statsbomb,Premier League_2003/2004,2003/2004,Arsenal,Unknown,,holdout,1,2004-04-09,2004-04-09
+statsbomb,Premier League_2003/2004,2003/2004,Arsenal,Unknown,,train,1,2003-10-04,2003-10-04
+statsbomb,Premier League_2003/2004,2003/2004,Aston Villa,David O''Leary,6094,train,2,2003-08-27,2004-01-18
+statsbomb,Premier League_2003/2004,2003/2004,Birmingham City,Steve Bruce,37,holdout,1,2004-05-01,2004-05-01
+statsbomb,Premier League_2003/2004,2003/2004,Birmingham City,Steve Bruce,37,train,1,2003-11-22,2003-11-22
+statsbomb,Premier League_2003/2004,2003/2004,Blackburn Rovers,Graeme Souness,3548,holdout,1,2004-03-13,2004-03-13
+statsbomb,Premier League_2003/2004,2003/2004,Blackburn Rovers,Graeme Souness,3548,train,1,2003-12-14,2003-12-14
+statsbomb,Premier League_2003/2004,2003/2004,Bolton Wanderers,Sam Allardyce,561,holdout,1,2004-03-20,2004-03-20
+statsbomb,Premier League_2003/2004,2003/2004,Bolton Wanderers,Sam Allardyce,561,train,1,2003-12-20,2003-12-20
+statsbomb,Premier League_2003/2004,2003/2004,Charlton Athletic,Alan Curbishley,3407,holdout,1,2004-02-28,2004-02-28
+statsbomb,Premier League_2003/2004,2003/2004,Charlton Athletic,Alan Curbishley,3407,train,1,2003-10-26,2003-10-26
+statsbomb,Premier League_2003/2004,2003/2004,Chelsea,Claudio Ranieri,60,train,2,2003-10-18,2004-02-21
+statsbomb,Premier League_2003/2004,2003/2004,Everton,David Moyes,86,train,2,2003-08-16,2004-01-07
+statsbomb,Premier League_2003/2004,2003/2004,Fulham,Chris Coleman,403,holdout,1,2004-05-09,2004-05-09
+statsbomb,Premier League_2003/2004,2003/2004,Fulham,Chris Coleman,403,train,1,2003-11-30,2003-11-30
+statsbomb,Premier League_2003/2004,2003/2004,Leeds United,Eddie Gray,3029,holdout,1,2004-04-16,2004-04-16
+statsbomb,Premier League_2003/2004,2003/2004,Leeds United,Peter Reid,3643,train,1,2003-11-01,2003-11-01
+statsbomb,Premier League_2003/2004,2003/2004,Leicester City,Micky Adams,2974,holdout,1,2004-05-15,2004-05-15
+statsbomb,Premier League_2003/2004,2003/2004,Leicester City,Micky Adams,2974,train,1,2003-12-06,2003-12-06
+statsbomb,Premier League_2003/2004,2003/2004,Liverpool,Unknown,,holdout,1,2004-04-09,2004-04-09
+statsbomb,Premier League_2003/2004,2003/2004,Liverpool,Unknown,,train,1,2003-10-04,2003-10-04
+statsbomb,Premier League_2003/2004,2003/2004,Manchester City,Kevin Joseph Keegan,4202,train,2,2003-08-31,2004-02-01
+statsbomb,Premier League_2003/2004,2003/2004,Manchester United,Alex Ferguson,790,holdout,1,2004-03-28,2004-03-28
+statsbomb,Premier League_2003/2004,2003/2004,Manchester United,Alex Ferguson,790,train,1,2003-09-21,2003-09-21
+statsbomb,Premier League_2003/2004,2003/2004,Middlesbrough,Steve McClaren,40,train,2,2003-08-24,2004-01-10
+statsbomb,Premier League_2003/2004,2003/2004,Newcastle United,Bobby Robson,3404,holdout,1,2004-04-11,2004-04-11
+statsbomb,Premier League_2003/2004,2003/2004,Newcastle United,Bobby Robson,3404,train,1,2003-09-26,2003-09-26
+statsbomb,Premier League_2003/2004,2003/2004,Portsmouth,Harry Redknapp,749,holdout,1,2004-05-04,2004-05-04
+statsbomb,Premier League_2003/2004,2003/2004,Portsmouth,Harry Redknapp,749,train,1,2003-09-13,2003-09-13
+statsbomb,Premier League_2003/2004,2003/2004,Southampton,Gordon Strachan,3722,train,2,2003-12-29,2004-02-10
+statsbomb,Premier League_2003/2004,2003/2004,Tottenham Hotspur,David Pleat,3533,holdout,1,2004-04-25,2004-04-25
+statsbomb,Premier League_2003/2004,2003/2004,Tottenham Hotspur,David Pleat,3533,train,1,2003-11-08,2003-11-08
+statsbomb,Premier League_2003/2004,2003/2004,Wolverhampton Wanderers,Dave Jones,3602,train,2,2003-12-26,2004-02-07
+statsbomb,Premier League_2015/2016,2015/2016,AFC Bournemouth,Eddie Howe,38,holdout,11,2016-03-01,2016-05-17
+statsbomb,Premier League_2015/2016,2015/2016,AFC Bournemouth,Eddie Howe,38,train,27,2015-08-08,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Arsenal,Arsene Wenger,577,holdout,12,2016-02-28,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Arsenal,Arsene Wenger,577,train,26,2015-08-09,2016-02-14
+statsbomb,Premier League_2015/2016,2015/2016,Aston Villa,Eric Black,5020,holdout,7,2016-04-02,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Aston Villa,Kevin MacDonald,330,train,1,2015-11-02,2015-11-02
+statsbomb,Premier League_2015/2016,2015/2016,Aston Villa,Remi Garde,92,holdout,4,2016-03-01,2016-03-19
+statsbomb,Premier League_2015/2016,2015/2016,Aston Villa,Remi Garde,92,train,16,2015-11-08,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Aston Villa,Tim Sherwood,5003,train,10,2015-08-08,2015-10-24
+statsbomb,Premier League_2015/2016,2015/2016,Chelsea,Guus Hiddink,3608,holdout,11,2016-03-01,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Chelsea,Guus Hiddink,3608,train,10,2015-12-26,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Chelsea,Jose Mourinho,383,train,16,2015-08-08,2015-12-14
+statsbomb,Premier League_2015/2016,2015/2016,Chelsea,Steve Holland,5019,train,1,2015-12-19,2015-12-19
+statsbomb,Premier League_2015/2016,2015/2016,Crystal Palace,Alan Pardew,382,holdout,11,2016-03-01,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Crystal Palace,Alan Pardew,382,train,27,2015-08-08,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Everton,David Unsworth,689,holdout,1,2016-05-15,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Everton,Roberto Martinez Montoliu,263,holdout,11,2016-03-01,2016-05-11
+statsbomb,Premier League_2015/2016,2015/2016,Everton,Roberto Martinez Montoliu,263,train,26,2015-08-08,2016-02-13
+statsbomb,Premier League_2015/2016,2015/2016,Leicester City,Claudio Ranieri,60,holdout,11,2016-03-01,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Leicester City,Claudio Ranieri,60,train,27,2015-08-08,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Liverpool,Brendan Rodgers,6,train,8,2015-08-09,2015-10-04
+statsbomb,Premier League_2015/2016,2015/2016,Liverpool,Jurgen Klopp,94,holdout,12,2016-03-02,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Liverpool,Jurgen Klopp,94,train,18,2015-10-17,2016-02-14
+statsbomb,Premier League_2015/2016,2015/2016,Manchester City,Manuel Luis Pellegrini Ripamonti,733,holdout,12,2016-03-02,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Manchester City,Manuel Luis Pellegrini Ripamonti,733,train,26,2015-08-10,2016-02-14
+statsbomb,Premier League_2015/2016,2015/2016,Manchester United,Louis van Gaal,788,holdout,12,2016-02-28,2016-05-17
+statsbomb,Premier League_2015/2016,2015/2016,Manchester United,Louis van Gaal,788,train,26,2015-08-08,2016-02-13
+statsbomb,Premier League_2015/2016,2015/2016,Newcastle United,Rafael Benitez Maudes,148,holdout,10,2016-03-14,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Newcastle United,Steve McClaren,40,holdout,2,2016-03-02,2016-03-05
+statsbomb,Premier League_2015/2016,2015/2016,Newcastle United,Steve McClaren,40,train,26,2015-08-09,2016-02-13
+statsbomb,Premier League_2015/2016,2015/2016,Norwich City,Alex Neil,41,holdout,11,2016-03-01,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Norwich City,Alex Neil,41,train,27,2015-08-08,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Southampton,Ronald Koeman,676,holdout,11,2016-03-01,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Southampton,Ronald Koeman,676,train,27,2015-08-09,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Stoke City,Mark Hughes,55,holdout,11,2016-03-02,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Stoke City,Mark Hughes,55,train,27,2015-08-09,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Sunderland,Dick Advocaat,453,train,8,2015-08-08,2015-10-03
+statsbomb,Premier League_2015/2016,2015/2016,Sunderland,Sam Allardyce,561,holdout,11,2016-03-01,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Sunderland,Sam Allardyce,561,train,19,2015-10-17,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,Swansea City,Alan Curtis,4711,train,7,2015-12-12,2016-01-18
+statsbomb,Premier League_2015/2016,2015/2016,Swansea City,Francesco Guidolin,3626,holdout,10,2016-02-28,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Swansea City,Francesco Guidolin,3626,train,4,2016-01-24,2016-02-13
+statsbomb,Premier League_2015/2016,2015/2016,Swansea City,Garry Monk,270,train,15,2015-08-08,2015-12-05
+statsbomb,Premier League_2015/2016,2015/2016,Swansea City,Unknown,,holdout,2,2016-03-05,2016-03-12
+statsbomb,Premier League_2015/2016,2015/2016,Tottenham Hotspur,Mauricio Roberto Pochettino Trossero,81,holdout,12,2016-02-28,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Tottenham Hotspur,Mauricio Roberto Pochettino Trossero,81,train,26,2015-08-08,2016-02-14
+statsbomb,Premier League_2015/2016,2015/2016,Watford,Enrique Sanchez Flores,236,holdout,11,2016-03-02,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,Watford,Enrique Sanchez Flores,236,train,27,2015-08-08,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,West Bromwich Albion,Tony Pulis,300,holdout,11,2016-03-01,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,West Bromwich Albion,Tony Pulis,300,train,27,2015-08-10,2016-02-27
+statsbomb,Premier League_2015/2016,2015/2016,West Ham United,Slaven Bilic,150,holdout,11,2016-03-02,2016-05-15
+statsbomb,Premier League_2015/2016,2015/2016,West Ham United,Slaven Bilic,150,train,27,2015-08-09,2016-02-27
+wyscout,England_2017/2018,2017/2018,AFC Bournemouth,Eddie Howe,8934,holdout,12,2018-02-11,2018-05-13
+wyscout,England_2017/2018,2017/2018,AFC Bournemouth,Eddie Howe,8934,train,25,2017-08-12,2018-02-03
+wyscout,England_2017/2018,2017/2018,AFC Bournemouth,Unknown,0,train,1,2018-01-01,2018-01-01
+wyscout,England_2017/2018,2017/2018,Arsenal,Arsene Wenger,7845,holdout,10,2018-03-01,2018-05-13
+wyscout,England_2017/2018,2017/2018,Arsenal,Arsene Wenger,7845,train,25,2017-08-11,2018-02-10
+wyscout,England_2017/2018,2017/2018,Arsenal,Unknown,0,holdout,1,2018-04-01,2018-04-01
+wyscout,England_2017/2018,2017/2018,Arsenal,Unknown,0,train,2,2017-12-02,2017-12-13
+wyscout,England_2017/2018,2017/2018,Brighton & Hove Albion,Chris Hughton,8093,holdout,11,2018-02-24,2018-05-13
+wyscout,England_2017/2018,2017/2018,Brighton & Hove Albion,Chris Hughton,8093,train,25,2017-08-12,2018-02-03
+wyscout,England_2017/2018,2017/2018,Brighton & Hove Albion,Unknown,0,train,2,2018-01-01,2018-02-10
+wyscout,England_2017/2018,2017/2018,Burnley,Sean Dyche,8880,holdout,11,2018-02-24,2018-05-13
+wyscout,England_2017/2018,2017/2018,Burnley,Sean Dyche,8880,train,26,2017-08-12,2018-02-10
+wyscout,England_2017/2018,2017/2018,Burnley,Unknown,0,train,1,2017-12-26,2017-12-26
+wyscout,England_2017/2018,2017/2018,Chelsea,Antonio Conte,20454,holdout,2,2018-02-12,2018-05-06
+wyscout,England_2017/2018,2017/2018,Chelsea,Antonio Conte,20454,train,1,2018-01-20,2018-01-20
+wyscout,England_2017/2018,2017/2018,Chelsea,Antonio Conte,272869,holdout,9,2018-02-25,2018-05-13
+wyscout,England_2017/2018,2017/2018,Chelsea,Antonio Conte,272869,train,24,2017-08-12,2018-02-05
+wyscout,England_2017/2018,2017/2018,Chelsea,Unknown,0,holdout,1,2018-04-14,2018-04-14
+wyscout,England_2017/2018,2017/2018,Chelsea,Unknown,0,train,1,2017-12-02,2017-12-02
+wyscout,England_2017/2018,2017/2018,Crystal Palace,Frank de Boer,268775,train,4,2017-08-12,2017-09-10
+wyscout,England_2017/2018,2017/2018,Crystal Palace,Roy Hodgson,8357,holdout,11,2018-02-25,2018-05-13
+wyscout,England_2017/2018,2017/2018,Crystal Palace,Roy Hodgson,8357,train,23,2017-09-16,2018-02-10
+wyscout,England_2017/2018,2017/2018,Everton,David Unsworth,434992,train,5,2017-10-29,2017-11-29
+wyscout,England_2017/2018,2017/2018,Everton,Ronald Koeman,268779,train,9,2017-08-12,2017-10-22
+wyscout,England_2017/2018,2017/2018,Everton,Sam Allardyce,8541,holdout,11,2018-02-24,2018-05-13
+wyscout,England_2017/2018,2017/2018,Everton,Sam Allardyce,8541,train,12,2017-12-02,2018-02-10
+wyscout,England_2017/2018,2017/2018,Everton,Unknown,0,train,1,2017-12-26,2017-12-26
+wyscout,England_2017/2018,2017/2018,Huddersfield Town,David Wagner,18572,holdout,11,2018-02-11,2018-05-13
+wyscout,England_2017/2018,2017/2018,Huddersfield Town,David Wagner,18572,train,26,2017-08-12,2018-02-03
+wyscout,England_2017/2018,2017/2018,Huddersfield Town,Unknown,0,holdout,1,2018-03-17,2018-03-17
+wyscout,England_2017/2018,2017/2018,Leicester City,Claude Puel,209010,holdout,11,2018-02-24,2018-05-13
+wyscout,England_2017/2018,2017/2018,Leicester City,Claude Puel,209010,train,17,2017-10-29,2018-02-10
+wyscout,England_2017/2018,2017/2018,Leicester City,Craig Shakespeare,333782,train,8,2017-08-11,2017-10-16
+wyscout,England_2017/2018,2017/2018,Leicester City,Michael  Appleton,8214,train,1,2017-10-21,2017-10-21
+wyscout,England_2017/2018,2017/2018,Leicester City,Unknown,0,train,1,2017-12-13,2017-12-13
+wyscout,England_2017/2018,2017/2018,Liverpool,Jurgen Klopp,14791,holdout,11,2018-02-11,2018-05-13
+wyscout,England_2017/2018,2017/2018,Liverpool,Jurgen Klopp,14791,train,24,2017-08-12,2018-01-30
+wyscout,England_2017/2018,2017/2018,Liverpool,Unknown,0,holdout,1,2018-04-28,2018-04-28
+wyscout,England_2017/2018,2017/2018,Liverpool,Unknown,0,train,2,2017-12-26,2018-02-04
+wyscout,England_2017/2018,2017/2018,Manchester City,Pep Guardiola,267136,holdout,11,2018-03-01,2018-05-13
+wyscout,England_2017/2018,2017/2018,Manchester City,Pep Guardiola,267136,train,27,2017-08-12,2018-02-10
+wyscout,England_2017/2018,2017/2018,Manchester United,Jose Mourinho,3295,holdout,12,2018-02-11,2018-05-13
+wyscout,England_2017/2018,2017/2018,Manchester United,Jose Mourinho,3295,train,24,2017-08-13,2018-02-03
+wyscout,England_2017/2018,2017/2018,Manchester United,Unknown,0,train,2,2017-12-02,2017-12-26
+wyscout,England_2017/2018,2017/2018,Newcastle United,Francisco de Miguel Moreno,531745,train,1,2017-09-10,2017-09-10
+wyscout,England_2017/2018,2017/2018,Newcastle United,Rafael Benitez Maudes,210700,holdout,12,2018-02-11,2018-05-13
+wyscout,England_2017/2018,2017/2018,Newcastle United,Rafael Benitez Maudes,210700,train,21,2017-08-13,2018-02-04
+wyscout,England_2017/2018,2017/2018,Newcastle United,Unknown,0,train,4,2017-12-02,2018-01-20
+wyscout,England_2017/2018,2017/2018,Southampton,Mark Hughes,9054,holdout,6,2018-04-08,2018-05-13
+wyscout,England_2017/2018,2017/2018,Southampton,Mauricio Pellegrino,254174,holdout,4,2018-02-11,2018-03-10
+wyscout,England_2017/2018,2017/2018,Southampton,Mauricio Pellegrino,254174,train,25,2017-08-12,2018-02-03
+wyscout,England_2017/2018,2017/2018,Southampton,Unknown,0,holdout,2,2018-03-31,2018-04-14
+wyscout,England_2017/2018,2017/2018,Southampton,Unknown,0,train,1,2017-12-13,2017-12-13
+wyscout,England_2017/2018,2017/2018,Stoke City,Mark Hughes,9054,train,21,2017-08-12,2018-01-01
+wyscout,England_2017/2018,2017/2018,Stoke City,Paul  Lambert,8329,holdout,9,2018-02-24,2018-05-13
+wyscout,England_2017/2018,2017/2018,Stoke City,Paul  Lambert,8329,train,3,2018-01-20,2018-02-03
+wyscout,England_2017/2018,2017/2018,Stoke City,Unknown,0,holdout,2,2018-04-01,2018-04-28
+wyscout,England_2017/2018,2017/2018,Stoke City,Unknown,0,train,3,2017-12-16,2018-02-10
+wyscout,England_2017/2018,2017/2018,Swansea City,Carlos Augusto Soares da Costa Faria Carvalhal,32573,holdout,10,2018-02-24,2018-05-13
+wyscout,England_2017/2018,2017/2018,Swansea City,Carlos Augusto Soares da Costa Faria Carvalhal,32573,train,7,2017-12-30,2018-02-10
+wyscout,England_2017/2018,2017/2018,Swansea City,Paul Clement,381291,train,18,2017-08-12,2017-12-18
+wyscout,England_2017/2018,2017/2018,Swansea City,Unknown,0,holdout,1,2018-04-28,2018-04-28
+wyscout,England_2017/2018,2017/2018,Swansea City,Unknown,0,train,2,2017-12-23,2017-12-26
+wyscout,England_2017/2018,2017/2018,Tottenham Hotspur,Mauricio Roberto Pochettino Trossero,292863,holdout,5,2018-02-25,2018-05-09
+wyscout,England_2017/2018,2017/2018,Tottenham Hotspur,Mauricio Roberto Pochettino Trossero,292863,train,22,2017-08-13,2018-01-31
+wyscout,England_2017/2018,2017/2018,Tottenham Hotspur,Unknown,0,train,2,2017-12-02,2018-02-04
+wyscout,England_2017/2018,2017/2018,Tottenham Hotspur,Unknown,3782,holdout,6,2018-04-01,2018-05-13
+wyscout,England_2017/2018,2017/2018,Tottenham Hotspur,Unknown,3782,train,3,2017-12-09,2018-02-10
+wyscout,England_2017/2018,2017/2018,Watford,Javier Gracia Carlos,93112,holdout,11,2018-02-24,2018-05-13
+wyscout,England_2017/2018,2017/2018,Watford,Javier Gracia Carlos,93112,train,3,2018-01-31,2018-02-10
+wyscout,England_2017/2018,2017/2018,Watford,Marco Alexandre Saraiva da Silva,71037,train,23,2017-08-12,2018-01-20
+wyscout,England_2017/2018,2017/2018,Watford,Unknown,0,train,1,2017-12-02,2017-12-02
+wyscout,England_2017/2018,2017/2018,West Bromwich Albion,Alan  Pardew,7973,holdout,6,2018-02-12,2018-03-31
+wyscout,England_2017/2018,2017/2018,West Bromwich Albion,Alan  Pardew,7973,train,11,2017-12-02,2018-02-03
+wyscout,England_2017/2018,2017/2018,West Bromwich Albion,Gary Megson,9454,train,2,2017-11-25,2017-11-28
+wyscout,England_2017/2018,2017/2018,West Bromwich Albion,Tony Pulis,149026,train,12,2017-08-12,2017-11-18
+wyscout,England_2017/2018,2017/2018,West Bromwich Albion,Unknown,0,holdout,6,2018-04-07,2018-05-13
+wyscout,England_2017/2018,2017/2018,West Bromwich Albion,Unknown,0,train,1,2017-12-26,2017-12-26
+wyscout,England_2017/2018,2017/2018,West Ham United,David  Moyes,8235,holdout,10,2018-02-24,2018-05-13
+wyscout,England_2017/2018,2017/2018,West Ham United,David  Moyes,8235,train,14,2017-11-19,2018-02-10
+wyscout,England_2017/2018,2017/2018,West Ham United,Slaven Bilic,269869,train,11,2017-08-13,2017-11-04
+wyscout,England_2017/2018,2017/2018,West Ham United,Unknown,0,holdout,1,2018-03-31,2018-03-31
+wyscout,England_2017/2018,2017/2018,West Ham United,Unknown,0,train,2,2017-12-13,2017-12-16
+wyscout,World_Cup_2018,2018,Argentina,Jorge Luis Sampaoli Moya,89543,holdout,1,2018-06-30,2018-06-30
+wyscout,World_Cup_2018,2018,Argentina,Jorge Luis Sampaoli Moya,89543,train,3,2018-06-16,2018-06-26
+wyscout,World_Cup_2018,2018,Australia,Bert van Marwijk,134090,train,3,2018-06-16,2018-06-26
+wyscout,World_Cup_2018,2018,Belgium,Roberto Martinez Montoliu,8605,holdout,4,2018-07-02,2018-07-14
+wyscout,World_Cup_2018,2018,Belgium,Roberto Martinez Montoliu,8605,train,2,2018-06-18,2018-06-23
+wyscout,World_Cup_2018,2018,Belgium,Unknown,0,holdout,1,2018-06-28,2018-06-28
+wyscout,World_Cup_2018,2018,Brazil,Adenor Leonardo Bacchi,40532,holdout,2,2018-07-02,2018-07-06
+wyscout,World_Cup_2018,2018,Brazil,Adenor Leonardo Bacchi,40532,train,3,2018-06-17,2018-06-27
+wyscout,World_Cup_2018,2018,Colombia,Jose Nestor Pekerman,137379,holdout,2,2018-06-28,2018-07-03
+wyscout,World_Cup_2018,2018,Colombia,Jose Nestor Pekerman,137379,train,2,2018-06-19,2018-06-24
+wyscout,World_Cup_2018,2018,Costa Rica,Oscar Antonio Ramirez Hernandez,484354,train,2,2018-06-17,2018-06-22
+wyscout,World_Cup_2018,2018,Costa Rica,Unknown,0,train,1,2018-06-27,2018-06-27
+wyscout,World_Cup_2018,2018,Croatia,Zlatko Dalic,122788,holdout,4,2018-07-01,2018-07-15
+wyscout,World_Cup_2018,2018,Croatia,Zlatko Dalic,122788,train,3,2018-06-16,2018-06-26
+wyscout,World_Cup_2018,2018,Denmark,Age Fridtjof Hareide,54577,holdout,1,2018-07-01,2018-07-01
+wyscout,World_Cup_2018,2018,Denmark,Age Fridtjof Hareide,54577,train,3,2018-06-16,2018-06-26
+wyscout,World_Cup_2018,2018,Egypt,Hector Raul Cuper,33204,train,3,2018-06-15,2018-06-25
+wyscout,World_Cup_2018,2018,England,Gareth Southgate,276858,holdout,5,2018-06-28,2018-07-14
+wyscout,World_Cup_2018,2018,England,Gareth Southgate,276858,train,2,2018-06-18,2018-06-24
+wyscout,World_Cup_2018,2018,France,Didier Deschamps,25549,holdout,4,2018-06-30,2018-07-15
+wyscout,World_Cup_2018,2018,France,Didier Deschamps,25549,train,3,2018-06-16,2018-06-26
+wyscout,World_Cup_2018,2018,Germany,Joachim Low,134365,train,3,2018-06-17,2018-06-27
+wyscout,World_Cup_2018,2018,Iceland,Heimir Hallgrimsson,57369,train,3,2018-06-16,2018-06-26
+wyscout,World_Cup_2018,2018,Iran,Carlos Manuel Brito Leal Queiroz,136612,train,2,2018-06-15,2018-06-20
+wyscout,World_Cup_2018,2018,Iran,Unknown,0,train,1,2018-06-25,2018-06-25
+wyscout,World_Cup_2018,2018,Japan,Akira Nishino,94654,holdout,2,2018-06-28,2018-07-02
+wyscout,World_Cup_2018,2018,Japan,Akira Nishino,94654,train,2,2018-06-19,2018-06-24
+wyscout,World_Cup_2018,2018,Korea Republic,Tae-Yong Shin,107408,train,3,2018-06-18,2018-06-27
+wyscout,World_Cup_2018,2018,Mexico,Juan Carlos Osorio Arbelaez,112633,holdout,1,2018-07-02,2018-07-02
+wyscout,World_Cup_2018,2018,Mexico,Juan Carlos Osorio Arbelaez,112633,train,3,2018-06-17,2018-06-27
+wyscout,World_Cup_2018,2018,Morocco,Herve Renard,140684,train,3,2018-06-15,2018-06-25
+wyscout,World_Cup_2018,2018,Nigeria,Gernot Rohr,142913,train,3,2018-06-16,2018-06-26
+wyscout,World_Cup_2018,2018,Panama,Hernan Dario Gomez Jaramillo,90948,holdout,1,2018-06-28,2018-06-28
+wyscout,World_Cup_2018,2018,Panama,Hernan Dario Gomez Jaramillo,90948,train,2,2018-06-18,2018-06-24
+wyscout,World_Cup_2018,2018,Peru,Ricardo Alberto Gareca Nardi,86604,train,3,2018-06-16,2018-06-26
+wyscout,World_Cup_2018,2018,Poland,Adam Nawaka,99428,holdout,1,2018-06-28,2018-06-28
+wyscout,World_Cup_2018,2018,Poland,Adam Nawaka,99428,train,2,2018-06-19,2018-06-24
+wyscout,World_Cup_2018,2018,Portugal,Fernando Manuel Fernandes da Costa Santos,137521,train,2,2018-06-15,2018-06-20
+wyscout,World_Cup_2018,2018,Portugal,Unknown,0,holdout,1,2018-06-30,2018-06-30
+wyscout,World_Cup_2018,2018,Portugal,Unknown,0,train,1,2018-06-25,2018-06-25
+wyscout,World_Cup_2018,2018,Russia,Stanislav Salamovich Cherchesov,264893,holdout,1,2018-07-07,2018-07-07
+wyscout,World_Cup_2018,2018,Russia,Stanislav Salamovich Cherchesov,264893,train,3,2018-06-14,2018-06-25
+wyscout,World_Cup_2018,2018,Russia,Unknown,0,holdout,1,2018-07-01,2018-07-01
+wyscout,World_Cup_2018,2018,Saudi Arabia,Juan Antonio Pizzi Torroja,86569,train,3,2018-06-14,2018-06-25
+wyscout,World_Cup_2018,2018,Senegal,Aliou Cisse,143326,holdout,1,2018-06-28,2018-06-28
+wyscout,World_Cup_2018,2018,Senegal,Aliou Cisse,143326,train,2,2018-06-19,2018-06-24
+wyscout,World_Cup_2018,2018,Serbia,Mladen Krstajic,546966,train,3,2018-06-17,2018-06-27
+wyscout,World_Cup_2018,2018,Spain,Fernando  Ruiz Hierro,333641,train,3,2018-06-15,2018-06-25
+wyscout,World_Cup_2018,2018,Spain,Unknown,0,holdout,1,2018-07-01,2018-07-01
+wyscout,World_Cup_2018,2018,Sweden,Janne Andersson,51239,holdout,2,2018-07-03,2018-07-07
+wyscout,World_Cup_2018,2018,Sweden,Janne Andersson,51239,train,3,2018-06-18,2018-06-27
+wyscout,World_Cup_2018,2018,Switzerland,Unknown,0,train,1,2018-06-27,2018-06-27
+wyscout,World_Cup_2018,2018,Switzerland,Vladimir Petkovic,210701,holdout,1,2018-07-03,2018-07-03
+wyscout,World_Cup_2018,2018,Switzerland,Vladimir Petkovic,210701,train,2,2018-06-17,2018-06-22
+wyscout,World_Cup_2018,2018,Tunisia,Nabil Maaloul,209364,holdout,1,2018-06-28,2018-06-28
+wyscout,World_Cup_2018,2018,Tunisia,Nabil Maaloul,209364,train,2,2018-06-18,2018-06-23
+wyscout,World_Cup_2018,2018,Uruguay,Oscar Washington Tabarez Silva,139142,holdout,1,2018-07-06,2018-07-06
+wyscout,World_Cup_2018,2018,Uruguay,Oscar Washington Tabarez Silva,139142,train,3,2018-06-15,2018-06-25
+wyscout,World_Cup_2018,2018,Uruguay,Unknown,0,holdout,1,2018-06-30,2018-06-30
