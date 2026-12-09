@@ -1,0 +1,42 @@
+{
+  "status": "declared_before_model_fitting_and_holdout_inspection",
+  "seed": 671,
+  "training_fraction": 0.7,
+  "training_feature_coverage": 0.8,
+  "minimum_observed_feature_fraction": 0.8,
+  "minimum_defensive_events": 5,
+  "forward_pass_tolerance_normalized_x": 1.0,
+  "long_pass_threshold_m": 30.0,
+  "wide_pitch_bands_normalized_y": [20, 80],
+  "controlled_interval_cap_seconds": 10.0,
+  "third_entry_rule": "at most one observed controlled-location entry per possession",
+  "set_piece_rule": "exclude entire corner/free-kick/penalty possession; exclude only restart action for throw-ins and goal kicks",
+  "coordinate_rule": "both providers already use acting-team attacking direction; normalize scales without halftime reflection",
+  "references": {
+    "wyscout": "England_2017/2018",
+    "statsbomb": "Premier League_2015/2016"
+  },
+  "clustering": {
+    "primary": "ward_euclidean",
+    "comparator": "kmeans_euclidean",
+    "kmeans_n_init": 20,
+    "candidate_groups": [2, 3, 4, 5, 6],
+    "minimum_group_size": 5,
+    "training_pipeline_bootstraps": 30,
+    "selection": "highest training silhouette among feasible groups; within 0.01 prefer higher median full-pipeline prototype-assignment ARI, then fewer groups",
+    "assignment": "nearest training medoid in fitted standardized space",
+    "rejection_distance_quantile": 0.99,
+    "rejection_threshold": "training nearest-medoid distance quantile, never tuned on holdout",
+    "rejection_reporting": "report out-of-support flags and both all-eligible and accepted-only results; never silently discard failures"
+  },
+  "ablations": ["attack_progression", "passing", "defense"],
+  "holdout_bootstraps": 2000,
+  "provider_parity": {
+    "cohort": "2018 World Cup common matches",
+    "minimum_paired_team_matches": 60,
+    "minimum_spearman": 0.7,
+    "maximum_median_bias_in_wyscout_training_sd": 0.25,
+    "interpretation": "engineering screening criteria, not universal equivalence tests; common multi-feature reference requires every retained feature to pass"
+  },
+  "interpretation": "Source-led candidate definitions and explicit engineering choices, not established tactical laws. Null results are retained. No model has been fitted at protocol creation."
+}
