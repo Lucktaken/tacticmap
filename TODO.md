@@ -2,6 +2,14 @@
 
 Owner is Yifei Xu. This plan starts on December 9, 2026 in America/New_York and works toward the December 11 final deliverable date in the syllabus. The exact Canvas submission time must be checked. The November schedule in the proposal is the original plan. All unchecked items below remain pending.
 
+## Modeling objective and intended outputs
+
+The ultimate objective is an evidence-grounded, parameterized model of football tactics that can support executable behavior in a football game. Material review, style measurement, and coach comparisons supply definitions and constraints for that model. The four-quadrant view is an interpretable summary of the richer representation.
+
+Connect the work in five steps: identify tactical concepts in the materials; define observable states, available actions, and context; specify interpretable parameters and their effects on action selection or movement; estimate the supported parts for team/coaching spells with uncertainty; evaluate observed behavior and, where spatial evidence permits, a short executable scenario.
+
+The course core must produce the fitted descriptive style model and a machine-readable tactical parameter specification that connects each supported concept to observable evidence and its intended behavioral effect. Distinguish an observed feature, an inferred decision preference, and an unestimated simulator control. Event frequencies alone do not identify a policy. The frozen proposal's short simulation remains conditional on evidence and time; a full match engine is a later development goal. State exactly which modeling layers have been implemented and validated.
+
 ## Evidence-led scope and frozen proposal
 
 The proposal is frozen. Leave its DOCX, PDF, and `docs/proposal.md` unchanged. Record implementation corrections here first and explain material deviations in the final report. The [evidence review](docs/evidence_review_zh.md) records the December 9 audit; the [reference catalog](data/reference_catalog.csv) distinguishes actual reading from metadata-only leads.
@@ -12,7 +20,7 @@ The frozen proposal's ten-second window, equal transition weights, league-median
 
 ## Priority and completion rules
 
-- P0 covers the reproducible core analysis, uncertainty, report, and five-minute video.
+- P0 covers the reproducible descriptive tactical model, the evidence-linked parameter specification, uncertainty, report, and five-minute video.
 - P1 expands historical and coaching succession comparisons toward the proposal's target of 8 to 12 profiles.
 - P2 covers a local simulation after the core results and written report are complete.
 - Mark an item complete only when its output exists and its acceptance criteria pass. Put the relevant commit, output path, or limitation in the progress log.
@@ -54,6 +62,7 @@ Depends on M0. Required before interpreting M2 axes or locking coach expectation
 - [ ] Compare with the closest existing representations, especially same-data topic modeling (R09) and SoccerMix (R06). Describe this project's contribution as material-led interpretation and empirical comparison; do not claim the first event-based model of style.
 - [ ] Extend `data/claim_evidence.csv` into a concept-to-indicator map: material claim, locator, interpretation, observable behavior, candidate numerator/denominator, data fields, possible alternative explanations, evidence status, and validation plan. Include counterexamples and conflicting sources.
 - [ ] Review all 16 candidate event features and the full simulation dictionary against that map. Mark each as source-defined, source-adapted, our proposed operationalization, or currently unobservable. Add units, source ID, estimation status, and limitations before using a parameter as a coach trait.
+- [ ] Specify the smallest supported tactical model: phases and context inputs, observable states, candidate actions or movement targets, parameter meanings, behavioral mappings, and measurable outputs. Select the formalism after reviewing materials and data. Record which parts are descriptive, executable, or still unidentifiable; do not fill missing mechanisms with unsupported rules.
 - [ ] Pilot the observable definitions on a small training-only sample of contextual sequences, including failed pressure attempts, slower progressions, different score states, and ambiguous cases. Select across contexts before inspecting desired coach positions. Record sample selection and coding rules.
 - [ ] For this individual project, recode a subset after a delay and report disagreements and rule changes. Do not label this as inter-rater reliability or expert agreement.
 - [ ] Review the ten-second windows, component weights, median cutoffs, and defensive-event proxy. Distinguish published definitions from our choices, show component measures separately, and record retained or revised settings before holdout inspection. Explain any deviation from the frozen proposal in `docs/method_decisions.md`.
@@ -97,6 +106,7 @@ Depends on M1 and M0A's concept-to-indicator review. The formulas below retain t
 - [ ] Fit means, standard deviations, missing-value handling, and quadrant cutoffs on training records only. Exclude axes with unsupported denominators from scoring and list exclusions.
 - [ ] Compute `transition_index = 0.5 * z(quick_progression_rate) + 0.5 * z(transition_shot_share)` using the saved training scaling parameters.
 - [ ] Export the two transition components separately and inspect their agreement and opportunity counts. A composite must not conceal opposing component behavior; use only the interpretation supported by the material review.
+- [ ] Save the fitted descriptive representation and spell-specific estimates separately from the parameter specification. Link every estimated quantity to source features and uncertainty, and every proposed control to its intended decision or movement effect. Leave unsupported estimates empty.
 - [ ] Set the defensive index to the median normalized x of the defined defensive actions. Save its raw scale and the training reference median.
 - [ ] Center both indices on the medians across eligible training team-match records for the whole England league. Save sample counts and weighting rules. Do not refit either cutoff on held-out or historical data.
 - [ ] Build coaching-spell rates from pooled counts and defensive locations, then apply the saved transformations. Report each spell's match and event counts.
@@ -167,6 +177,7 @@ Depends on the core M3 results. Planned final outputs are the runnable repositor
 - [ ] Add related work that compares definitions, evidence, and methods rather than listing citations. Address the closest same-data study and separate commentary claims, institutional definitions, published findings, and our design choices.
 - [ ] Explain reconstruction uncertainty, weak evidence about off-ball defense, cross-provider effects, small samples, and the role of commentary hypotheses where they affect conclusions.
 - [ ] Document the parameter dictionary's units, intended behavior, evidence level, and estimated status. Keep unestimated simulation controls distinct from calculated match features in file names and tables.
+- [ ] Describe how the delivered model connects material concepts, observed features, estimated profiles, and intended executable behavior. State which layers are implemented and validated and what evidence is still needed to run or calibrate the remaining layers.
 - [ ] Cite data versions, methods, the tactical framework, and AI assistance. Cite the exact repost/recording when that is what was reviewed; include paragraph or verified timestamp locators for principal claims. Audit every substantive claim against the cited passage, including disconfirming evidence. Do not cite unread originals as if reviewed.
 - [ ] Include a compact provenance appendix linking main concepts to materials, indicators, field availability, and decision-log entries. Report unresolved source and measurement gaps and deviations from the frozen proposal.
 - [ ] Outline and record the five-minute video. Allocate about 40 seconds to motivation, 50 to data, 70 to methods, 100 to findings, and 40 to limitations and follow-up.
@@ -208,3 +219,4 @@ Each later commit should record the evidence for any newly completed checklist i
 |---|---|---|
 | 2026-12-09 | Repository preparation and planning | Proposal files, README, TODO, configuration, and inventories in the initial revision |
 | 2026-12-09 | First-pass evidence and literature audit; implementation plan now requires principal-material provenance and construct checks | `docs/evidence_review_zh.md`, 22-source catalog, bibliography, initial claim ledger, and M0A. Video contents, full-paper method extraction, and data downloads remain pending. Proposal remains frozen. |
+| 2026-12-09 | Clarified the ultimate football-tactics modeling objective and its connection to course deliverables | Modeling objective above and M0A/M2/M4 tasks connect concepts, states/actions, parameter effects, fitted profiles, and validation. Full-match execution remains a later goal; proposal unchanged. |

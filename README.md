@@ -2,7 +2,7 @@
 
 Modeling Football Tactical Styles Across Coaches and Seasons
 
-SI 671 individual project by Yifei Xu. The project uses match events to describe attacking and defensive styles, compare coaching spells, and examine a four-quadrant interpretation of tactical schools.
+SI 671 individual project by Yifei Xu. The ultimate objective is an evidence-grounded, parameterized model of football tactics that can support football-game behavior. The course project builds a descriptive model from match events, compares coaching spells, and specifies how supported tactical parameters relate to behavior. A four-quadrant view summarizes the representation; executable short-horizon simulation depends on suitable evidence and time.
 
 ## Current status
 
