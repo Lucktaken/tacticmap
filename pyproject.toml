@@ -7,10 +7,11 @@ name = "tacticmap"
 version = "0.1.0"
 description = "Evidence-led, interpretable football tactical style mining"
 requires-python = ">=3.11"
-dependencies = ["numpy>=1.25", "pandas>=2.1", "scipy>=1.11", "scikit-learn>=1.4", "matplotlib>=3.8", "pyarrow>=14"]
+dependencies = ["numpy>=1.25", "pandas>=2.1", "scipy>=1.11", "scikit-learn>=1.4", "matplotlib>=3.8", "pyarrow>=14", "reportlab>=4"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+presentation = ["imageio-ffmpeg>=0.5"]
 
 [project.scripts]
 tacticmap = "tacticmap.cli:main"

@@ -200,7 +200,7 @@ def train_all(root: Path) -> dict:
             write_json(root / "artifacts/model" / f"{provider}_{key}.json", model)
         write_json(root / "artifacts/model/models.json", models)
     write_json(root / "artifacts/model/models.json", models)
-    write_json(root / "reports/model_spec.json", {"status": "fitted_on_training_only_holdout_not_evaluated", "protocol": protocol,
+    write_json(root / "reports/model_spec.json", {"status": "fitted_on_training_only_evaluation_reported_separately", "protocol": protocol,
         "sources": {"protocol_sha256": sha256(root / "configs/model_protocol.json"), "cohorts_sha256": sha256(root / "configs/cohorts.json")},
         "models": {p: {"reference": v["reference"], "axis_reference": v["axis_reference"],
                    "variants": {k: {q: m[q] for q in ["algorithm", "groups", "transform", "prototype_match_ids", "prototype_team_ids", "rejection_distance", "training_assignment_fidelity", "protocol_sha256"]} for k, m in v["variants"].items()}} for p, v in models.items()}})

@@ -11,20 +11,27 @@ from .storage import backup_file, download, extract_checked, read_json_url, utc_
 FIGSHARE = {"events": 7770599, "matches": 7770422, "teams": 7765310,
             "players": 7765196, "coaches": 8082650, "event_names": 11743836,
             "tag_names": 11743818}
+FIGSHARE_VERSIONS = {"events": 1, "matches": 1, "teams": 3, "players": 3,
+                     "coaches": 1, "event_names": 1, "tag_names": 1}
 STATSBOMB_REVISION = "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb"
 SB_BASE = f"https://raw.githubusercontent.com/hudl/open-data/{STATSBOMB_REVISION}"
+METRICA_REVISION = "e706dd506b360d69d9d123d5b8026e7294b13996"
 
 
 def acquire_wyscout(root: Path, backup_root: Path) -> dict:
     raw = root / "data/raw/wyscout"
     raw.mkdir(parents=True, exist_ok=True)
+    existing_manifest = root / "data/download_manifest.json"
+    pinned_hashes = {}
+    if existing_manifest.exists():
+        pinned_hashes = {r["provider_file_id"]: r["sha256"] for r in json.loads(existing_manifest.read_text(encoding="utf-8"))["files"]}
     def fetch_item(pair):
         name, article_id = pair
-        meta = read_json_url(f"https://api.figshare.com/v2/articles/{article_id}")
+        meta = read_json_url(f"https://api.figshare.com/v2/articles/{article_id}/versions/{FIGSHARE_VERSIONS[name]}")
         write_json(raw / f"{name}_metadata.json", meta)
         records = []
         for item in meta["files"]:
-            record = download(item["download_url"], raw / item["name"], item["size"], item.get("computed_md5"))
+            record = download(item["download_url"], raw / item["name"], item["size"], item.get("computed_md5"), pinned_hashes.get(item["id"]))
             record.update(provider="wyscout", article_id=article_id, article_version=meta["version"],
                           license=meta.get("license"), provider_file_id=item["id"])
             records.append(record)
@@ -98,4 +105,23 @@ def acquire_statsbomb_events(root: Path, backup_root: Path) -> dict:
         backup_file(path, root, backup_root)
     for path in [raw / "competitions.json", raw / "LICENSE.pdf", raw / "README.md", root / "data/statsbomb_download_manifest.json"]:
         backup_file(path, root, backup_root)
+    return result
+
+
+def acquire_tracking(root: Path, backup_root: Path) -> dict:
+    base = f"https://raw.githubusercontent.com/metrica-sports/sample-data/{METRICA_REVISION}"
+    records = []
+    for game in [1, 2]:
+        for suffix in ["RawEventsData.csv", "RawTrackingData_Home_Team.csv", "RawTrackingData_Away_Team.csv"]:
+            name = f"Sample_Game_{game}_{suffix}"
+            path = root / "data/raw/metrica" / name
+            record = download(base + f"/data/Sample_Game_{game}/" + name, path)
+            backup_file(path, root, backup_root)
+            record["path"] = path.relative_to(root).as_posix()
+            records.append(record)
+    download(base + "/README.md", root / "data/raw/metrica/README.md")
+    result = {"provider": "Metrica Sports sample data", "revision": METRICA_REVISION, "files": records,
+              "scope": "Anonymous synchronized examples; not named-coach data"}
+    write_json(root / "data/tracking_download_manifest.json", result)
+    backup_file(root / "data/tracking_download_manifest.json", root, backup_root)
     return result

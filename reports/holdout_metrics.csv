@@ -1,0 +1,15 @@
+provider,method,profiles,fractional_top1,top1_low,top1_high,mrr,mrr_low,mrr_high,valid_bootstraps
+wyscout,full_feature_profile,4,0.75,0.25,1.0,0.875,0.5625,1.0,2000
+wyscout,two_feature_baseline,4,0.75,0.25,1.0,0.875,0.5833333333333333,1.0,2000
+wyscout,full_hierarchical,4,0.25,0.0,0.5,0.5625,0.35416666666666663,0.7083333333333334,2000
+wyscout,full_kmeans,4,0.25,0.0,0.5,0.5625,0.35416666666666663,0.7083333333333334,2000
+wyscout,without_attack_progression_hierarchical,4,0.75,0.25,1.0,0.875,0.625,1.0,2000
+wyscout,without_passing_hierarchical,4,0.75,0.25,1.0,0.8333333333333333,0.5208333333333333,1.0,2000
+wyscout,without_defense_hierarchical,4,0.5,0.25,1.0,0.75,0.5625,1.0,2000
+statsbomb,full_feature_profile,8,0.75,0.375,0.875,0.875,0.61875,0.9375,2000
+statsbomb,two_feature_baseline,8,0.625,0.25,0.75,0.8125,0.53328125,0.875,2000
+statsbomb,full_hierarchical,8,0.3125,0.125,0.625,0.5252976190476191,0.3815252976190476,0.7596726190476191,2000
+statsbomb,full_kmeans,8,0.3125,0.125,0.625,0.5252976190476191,0.3815252976190476,0.7596726190476191,2000
+statsbomb,without_attack_progression_hierarchical,8,0.625,0.375,0.875,0.8125,0.625,0.9375,2000
+statsbomb,without_passing_hierarchical,8,0.5,0.125,0.75,0.7083333333333333,0.47916666666666663,0.8541666666666666,2000
+statsbomb,without_defense_hierarchical,8,0.75,0.375,0.875,0.875,0.5875,0.9375,2000

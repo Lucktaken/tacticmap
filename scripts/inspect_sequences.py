@@ -48,7 +48,7 @@ for m in metadata[:30]:
             categories.append("contested_duel")
         if p["closed_by"] == "goal":
             categories.append("goal_boundary")
-        if p["closed_by"] == "censored":
+        if p["closed_by"] in ["censored", "period_end"]:
             categories.append("period_or_unobserved_boundary")
         for category in categories:
             if category_counts.get(category, 0) >= 2 or (m["match_id"], p["possession_id"]) in used_positions:

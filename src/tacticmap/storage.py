@@ -53,13 +53,15 @@ def read_json_url(url: str) -> object:
 
 
 def download(url: str, destination: Path, expected_size: int | None = None,
-             expected_md5: str | None = None) -> dict:
+             expected_md5: str | None = None, expected_sha256: str | None = None) -> dict:
     destination.parent.mkdir(parents=True, exist_ok=True)
     receipt = destination.with_name(destination.name + ".download.json")
     saved = json.loads(receipt.read_text(encoding="utf-8")) if receipt.exists() else {}
     valid = destination.exists() and saved.get("url") == url and (expected_size is None or destination.stat().st_size == expected_size)
     if valid:
         valid = sha256(destination) == saved.get("sha256")
+    if valid and expected_sha256:
+        valid = sha256(destination) == expected_sha256
     if valid and expected_md5:
         valid = hashlib.md5(destination.read_bytes()).hexdigest() == expected_md5
     if not valid:
@@ -73,6 +75,8 @@ def download(url: str, destination: Path, expected_size: int | None = None,
                     raise ValueError("Download size mismatch: " + destination.name)
                 if expected_md5 and hashlib.md5(temporary.read_bytes()).hexdigest() != expected_md5:
                     raise ValueError("Provider MD5 mismatch: " + destination.name)
+                if expected_sha256 and sha256(temporary) != expected_sha256:
+                    raise ValueError("Pinned SHA-256 mismatch: " + destination.name)
                 os.replace(temporary, destination)
                 break
             except Exception:

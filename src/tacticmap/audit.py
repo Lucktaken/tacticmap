@@ -61,7 +61,11 @@ def run_audits(root: Path):
     parity = provider_parity(root, table)
     profiles = coverage(root, table)
     quality = pd.read_csv(root / "reports/data_quality.csv")
+    paired_inventory = pd.read_csv(root / "reports/provider_pair_inventory.csv")
+    shared_matches = int(paired_inventory.match_id_wy.nunique())
     summary = {"matches": int(quality.match_id.nunique()), "normalized_events": int(quality.events.sum()),
+               "provider_match_records": int(quality.match_id.nunique()), "matched_shared_fixtures": shared_matches,
+               "distinct_fixtures": int(quality.match_id.nunique()) - shared_matches,
                "score_mismatches": int((~quality.score_matches).sum()), "nonmonotonic_clocks": int((~quality.clock_monotonic).sum()),
                "duplicate_source_ids": int(quality.duplicate_source_ids.sum()),
                "eligible_declared_profiles": int(profiles.eligible.sum()), "declared_profiles": len(profiles),

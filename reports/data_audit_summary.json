@@ -1,6 +1,9 @@
 {
   "matches": 1096,
   "normalized_events": 3065879,
+  "provider_match_records": 1096,
+  "matched_shared_fixtures": 64,
+  "distinct_fixtures": 1032,
   "score_mismatches": 0,
   "nonmonotonic_clocks": 0,
   "duplicate_source_ids": 0,
