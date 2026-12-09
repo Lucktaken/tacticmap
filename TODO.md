@@ -10,6 +10,25 @@ Connect the work in five steps: identify tactical concepts in the materials; def
 
 The course core must produce the fitted descriptive style model and a machine-readable tactical parameter specification that connects each supported concept to observable evidence and its intended behavioral effect. Distinguish an observed feature, an inferred decision preference, and an unestimated simulator control. Event frequencies alone do not identify a policy. The frozen proposal's short simulation remains conditional on evidence and time; a full match engine is a later development goal. State exactly which modeling layers have been implemented and validated.
 
+## Research questions and data-mining contribution
+
+The organizing question is: **How can match data and documented tactical concepts support an interpretable, parameterized model of football tactics across coaches and seasons?** Material-led interpretation is the research method; mining match data is a required computational part of the model. These questions unpack the frozen proposal rather than revise it. RQ1 to RQ4 are the core questions; RQ5 retains the proposal's conditional simulation scope.
+
+| RQ | Research question | Computational approach | Evidence and evaluation | Proposal connection |
+|---|---|---|---|---|
+| RQ1 Representation | Which documented attacking and defensive tendencies can be represented by interpretable, measurable parameters? | Reconstruct possessions; build the supported 12 to 16 candidate features; fit training-only transformations and spell profiles | Concept-to-indicator correspondence, contextual sequence coding, field coverage, counts and uncertainty; this is representation construction, not by itself a mining algorithm | Representation and mining approach; parameter dictionary deliverable |
+| RQ2 Structure discovery | What tactical style structure does the data reveal, and how does it relate to the attributed four-quadrant framework? | Hierarchical clustering on the supported multi-feature representation, preferably training team-match records; summarize cluster characteristics and spell mixtures; compare with the proposed axes | Feasible cluster counts, silhouette, resampling stability, representative sequences, and qualified quadrant agreement; never force four clusters or use expected coach labels for selection | Hierarchical clustering and four-quadrant comparison |
+| RQ3 Continuity and adaptation | Which tendencies persist or change across a coach's spells and among coaches with documented professional ties? | Compare standardized profile distances and discovered style mixtures across eligible spells and matched contexts | Actual match counts, bootstrap differences, score/venue/opponent/player-count checks and provider parity; interpret associations without inferring causal inheritance | Cross-club, cross-season and coaching-relationship comparisons |
+| RQ4 Generalization | How stable and discriminative is the fitted representation on unseen matches, relative to a simple baseline? | Frozen whole-match chronological holdout; profile-distance identification and train/holdout comparisons; frozen cluster prototypes if assigning held-out records | Compare with possession-share/forward-pass-share on the same cases; bootstrap uncertainty, threshold/weight sensitivity, context checks; distinguish statistical stability from tactical construct validity | Holdout evaluation, baseline, uncertainty and sensitivity |
+| RQ5 Behavioral use, conditional | Can supported tactical parameters drive a short defensive-transition model that resembles observed behavior? | Implement a small parameter-controlled scenario and calibrate only identifiable controls using suitable training trajectories | Held-out movement direction and spatial occupancy against retreat-to-shape, plus parameter-response checks; with insufficient evidence, deliver the behavioral specification and explicit validation requirements | Optional five-to-ten-second simulation and parameter dictionary |
+
+The principal data-mining algorithm is hierarchical clustering, already specified in the proposal. It is a core model component, with fitted structure, interpretation, and quantitative evaluation. Coordinate cleaning, summary plots, manual quadrants, or a literature review alone do not complete the computational objective. Additional sequence mining or mixture models may be justified by a specific unresolved RQ and available time; they are not required merely to increase the algorithm count.
+
+Course basis: `SI_671_Syllabus_F26.pdf`, section 5.1.5, page 5, describes developing and implementing data-mining algorithms for a relevant problem and delivering software, a detailed write-up, and a presentation. The local proposal rubric labels itself a draft; it must not be represented as an additional official final-project specification.
+
+- [ ] Create `reports/rq_evidence.csv` with each RQ's data/version, implemented method, baseline where applicable, output paths, result, uncertainty, and unresolved limitations. An unanswered or infeasible RQ must be reported as such.
+- [ ] Confirm that the final software fits and exports an actual mining model and its evaluation, alongside interpretable parameter/profile outputs. Map each main report finding to an RQ and supporting materials.
+
 ## Evidence-led scope and frozen proposal
 
 The proposal is frozen. Leave its DOCX, PDF, and `docs/proposal.md` unchanged. Record implementation corrections here first and explain material deviations in the final report. The [evidence review](docs/evidence_review_zh.md) records the December 9 audit; the [reference catalog](data/reference_catalog.csv) distinguishes actual reading from metadata-only leads.
@@ -20,7 +39,7 @@ The frozen proposal's ten-second window, equal transition weights, league-median
 
 ## Priority and completion rules
 
-- P0 covers the reproducible descriptive tactical model, the evidence-linked parameter specification, uncertainty, report, and five-minute video.
+- P0 covers RQ1 to RQ4: the reproducible descriptive tactical model, implemented and evaluated hierarchical clustering, the evidence-linked parameter specification, uncertainty, report, and five-minute video. RQ3 breadth depends on verified historical coverage; report any reduction.
 - P1 expands historical and coaching succession comparisons toward the proposal's target of 8 to 12 profiles.
 - P2 covers a local simulation after the core results and written report are complete.
 - Mark an item complete only when its output exists and its acceptance criteria pass. Put the relevant commit, output path, or limitation in the progress log.
@@ -143,6 +162,8 @@ Depends on M2. Planned outputs are `reports/profile_summary.csv`, `reports/holdo
 - [ ] Compare tackle-only, interception-only, and combined defensive activity height where counts permit.
 - [ ] Compare drawing/eleven-versus-eleven records with the main sample, then home/away and opponent-strength groups where support is sufficient. Use opponent-strength information available before the match and document its source.
 - [ ] Fit hierarchical clustering on scaled training match features or training spell profiles, with the chosen unit stated. Compare 2 to 6 groups, with eligible sample counts determining the feasible range.
+- [ ] Prefer training team-match records to discover league-wide structure, then summarize each spell's distribution across styles. Finalize the unit, distance, linkage, and eligible features after M0A and before holdout inspection. Save transformations, the fitted hierarchy, selected grouping, and cluster feature summaries.
+- [ ] If assigning held-out records to discovered styles, predefine a training-prototype distance rule and save its prototypes. Do not rerun clustering on combined train/holdout data or imply that the assignment rule is a new fit of the hierarchy.
 - [ ] Use silhouette scores, resampling stability, and cluster feature summaries to select and interpret a solution. Keep quadrant labels out of fitting and cluster selection.
 - [ ] Export `reports/figures/cluster_heatmap.png`, `reports/figures/profile_comparison.png`, and `reports/figures/holdout_stability.png` with units and legends.
 - [ ] Inspect representative sequences from one supported, one uncertain, and one contrary case if those outcomes occur. Write down whether tactical interpretation or event coverage explains the pattern.
@@ -175,6 +196,7 @@ Depends on the core M3 results. Planned final outputs are the runnable repositor
 - [ ] Update README with working commands, actual data coverage, and a compact result overview.
 - [ ] Write the report around the research questions, data and exclusions, feature definitions, methods, results, interpretation, limitations, and follow-up work.
 - [ ] Add related work that compares definitions, evidence, and methods rather than listing citations. Address the closest same-data study and separate commentary claims, institutional definitions, published findings, and our design choices.
+- [ ] Organize the findings around RQ1 to RQ4 and, if attempted, RQ5. Explain how the implemented mining algorithm contributes to the tactical model; include algorithm settings, learned outputs, baseline comparisons, and limitations in the software/report.
 - [ ] Explain reconstruction uncertainty, weak evidence about off-ball defense, cross-provider effects, small samples, and the role of commentary hypotheses where they affect conclusions.
 - [ ] Document the parameter dictionary's units, intended behavior, evidence level, and estimated status. Keep unestimated simulation controls distinct from calculated match features in file names and tables.
 - [ ] Describe how the delivered model connects material concepts, observed features, estimated profiles, and intended executable behavior. State which layers are implemented and validated and what evidence is still needed to run or calibrate the remaining layers.
@@ -220,3 +242,4 @@ Each later commit should record the evidence for any newly completed checklist i
 | 2026-12-09 | Repository preparation and planning | Proposal files, README, TODO, configuration, and inventories in the initial revision |
 | 2026-12-09 | First-pass evidence and literature audit; implementation plan now requires principal-material provenance and construct checks | `docs/evidence_review_zh.md`, 22-source catalog, bibliography, initial claim ledger, and M0A. Video contents, full-paper method extraction, and data downloads remain pending. Proposal remains frozen. |
 | 2026-12-09 | Clarified the ultimate football-tactics modeling objective and its connection to course deliverables | Modeling objective above and M0A/M2/M4 tasks connect concepts, states/actions, parameter effects, fitted profiles, and validation. Full-match execution remains a later goal; proposal unchanged. |
+| 2026-12-09 | Decomposed the frozen proposal into four core RQs and a conditional behavioral RQ; made the implemented mining model an explicit core deliverable | RQ/method/evaluation table, M3 fitted-clustering outputs, and M4 RQ reporting; checked syllabus section 5.1.5 and distinguished the local draft rubric. Proposal unchanged. |

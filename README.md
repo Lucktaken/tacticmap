@@ -10,11 +10,15 @@ The repository contains the frozen proposal, an implementation checklist, propos
 
 ## Research questions
 
-1. Do transition reliance and defensive activity height place the four 2017/18 Premier League cases in their expected quadrants?
-2. Which similarities and differences appear across a coach's clubs and seasons and among coaches with documented professional ties?
-3. What additional structure does clustering reveal in a representation with 12 to 16 event features?
+The main question is how match data and documented tactical concepts can support an interpretable, parameterized model of football tactics across coaches and seasons. The frozen proposal is unpacked into four core RQs and one conditional extension:
 
-The core analysis includes match-level holdouts, uncertainty intervals, and sensitivity checks. A short simulation of defensive transition is an extension with its own data and time requirements.
+1. Which documented attacking and defensive tendencies can be represented by interpretable, measurable parameters?
+2. What tactical style structure does hierarchical clustering reveal, and how does it relate to the attributed four-quadrant framework?
+3. Which tendencies persist or change across a coach's spells and among coaches with documented professional ties?
+4. How stable and discriminative is the fitted representation on unseen matches, relative to a possession-share/forward-pass-share baseline?
+5. If suitable spatial data and time are available, can supported parameters drive a short defensive-transition model that resembles observed behavior?
+
+Material-led interpretation defines concepts and constrains claims. Implemented and evaluated hierarchical clustering supplies the principal data-mining component. The core analysis includes match-level holdouts, uncertainty intervals, and sensitivity checks. See the [RQ/method/evaluation plan](TODO.md#research-questions-and-data-mining-contribution) for outputs and scope.
 
 ## Repository guide
 
