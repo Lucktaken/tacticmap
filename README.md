@@ -2,7 +2,7 @@
 
 Modeling Football Tactical Styles Across Coaches and Seasons
 
-SI 671 individual project by Yifei Xu. The ultimate objective is an evidence-grounded, parameterized model of football tactics that can support football-game behavior. The course project builds a descriptive model from match events, compares coaching spells, and specifies how supported tactical parameters relate to behavior. A four-quadrant view summarizes the representation; executable short-horizon simulation depends on suitable evidence and time.
+SI 671 individual project by Yifei Xu. The ultimate objective is an evidence-grounded, parameterized model of football tactics that can support football-game behavior. The course project builds a descriptive model from match events, compares coaching spells, and specifies how supported tactical parameters relate to behavior. A four-quadrant view summarizes the representation; executable short-horizon simulation depends on suitable spatial evidence.
 
 ## Current status
 
@@ -16,7 +16,7 @@ The main question is how match data and documented tactical concepts can support
 2. What tactical style structure does hierarchical clustering reveal, and how does it relate to the attributed four-quadrant framework?
 3. Which tendencies persist or change across a coach's spells and among coaches with documented professional ties?
 4. How stable and discriminative is the fitted representation on unseen matches, relative to a possession-share/forward-pass-share baseline?
-5. If suitable spatial data and time are available, can supported parameters drive a short defensive-transition model that resembles observed behavior?
+5. If suitable spatial data are available, can supported parameters drive a short defensive-transition model that resembles observed behavior?
 
 Material-led interpretation defines concepts and constrains claims. Implemented and evaluated hierarchical clustering supplies the principal data-mining component. The core analysis includes match-level holdouts, uncertainty intervals, and sensitivity checks. See the [RQ/method/evaluation plan](TODO.md#research-questions-and-data-mining-contribution) for outputs and scope.
 
@@ -25,6 +25,8 @@ Material-led interpretation defines concepts and constrains claims. Implemented 
 | Path | Contents |
 |---|---|
 | [TODO.md](TODO.md) | Work packages, dependencies, acceptance criteria, and December 9 to 11 schedule |
+| [docs/model_contract.md](docs/model_contract.md) | Model inputs, fitted objects, inference, outputs, comparisons and validation boundaries |
+| [docs/method_decisions.md](docs/method_decisions.md) | Dated implementation decisions and deviations from the frozen proposal |
 | [docs/evidence_review_zh.md](docs/evidence_review_zh.md) | Chinese audit of principal materials, prior findings, data boundaries, and implementation implications |
 | [data/reference_catalog.csv](data/reference_catalog.csv) | Source IDs, findings, actual reading status, uses, and limitations |
 | [docs/references.bib](docs/references.bib) | Importable bibliography for the 22 cataloged sources; review status is retained |

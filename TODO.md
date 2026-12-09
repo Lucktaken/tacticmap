@@ -8,7 +8,9 @@ The ultimate objective is an evidence-grounded, parameterized model of football 
 
 Connect the work in five steps: identify tactical concepts in the materials; define observable states, available actions, and context; specify interpretable parameters and their effects on action selection or movement; estimate the supported parts for team/coaching spells with uncertainty; evaluate observed behavior and, where spatial evidence permits, a short executable scenario.
 
-The course core must produce the fitted descriptive style model and a machine-readable tactical parameter specification that connects each supported concept to observable evidence and its intended behavioral effect. Distinguish an observed feature, an inferred decision preference, and an unestimated simulator control. Event frequencies alone do not identify a policy. The frozen proposal's short simulation remains conditional on evidence and time; a full match engine is a later development goal. State exactly which modeling layers have been implemented and validated.
+The course core must produce the fitted descriptive style model and a machine-readable tactical parameter specification that connects each supported concept to observable evidence and its intended behavioral effect. Distinguish an observed feature, an inferred decision preference, and an unestimated simulator control. Event frequencies alone do not identify a policy. The frozen proposal's short simulation remains conditional on suitable spatial evidence; a full match engine is a later development goal. State exactly which modeling layers have been implemented and validated.
+
+The [model contract](docs/model_contract.md) specifies the inputs, learned objects, unseen-match assignment, outputs and separate validation layers. The [decision log](docs/method_decisions.md) records the tightened implementation design and differences from the proposal. No model has been fitted yet.
 
 ## Research questions and data-mining contribution
 
@@ -39,8 +41,8 @@ The frozen proposal's ten-second window, equal transition weights, league-median
 
 ## Priority and completion rules
 
-- P0 covers RQ1 to RQ4: the reproducible descriptive tactical model, implemented and evaluated hierarchical clustering, the evidence-linked parameter specification, uncertainty, report, and five-minute video. RQ3 breadth depends on verified historical coverage; report any reduction.
-- P1 expands historical and coaching succession comparisons toward the proposal's target of 8 to 12 profiles.
+- P0 covers RQ1 to RQ4: the reproducible descriptive tactical model, implemented and evaluated hierarchical clustering, the evidence-linked parameter specification, uncertainty, report, and five-minute video. RQ3 requires at least one eligible same-coach cross-spell pair and one eligible documented professional-tie pair. Missing evidence leaves that part unanswered; do not mark it complete.
+- P1 expands beyond the RQ3 core toward the proposal's target of 8 to 12 eligible profiles. Workload alone does not justify removing core requirements.
 - P2 covers a local simulation after the core results and written report are complete.
 - Mark an item complete only when its output exists and its acceptance criteria pass. Put the relevant commit, output path, or limitation in the progress log.
 - A coaching-spell profile requires at least 15 usable matches, with at least 10 training and 5 held-out appearances under the global split. Sparse cases can be described separately with their actual counts.
@@ -56,9 +58,9 @@ The frozen proposal's ten-second window, equal transition weights, league-median
 | M2 Core features and fixed analysis settings | December 10 morning | 4 to 5 hours | Match feature table, saved split, core edge-case checks |
 | M3 Profiles, uncertainty, clustering, historical cases | December 10 afternoon and evening | 5 to 7 hours | Figures, metric tables, sensitivity results, coverage decisions |
 | M4 Report and video | December 11, before the Canvas cutoff | 4 to 6 hours | Report, runnable code, video, final submission checklist |
-| M5 Optional simulation | After M1 to M4 are secure | Up to 2 hours for feasibility | A scoped result or a documented future-work plan |
+| M5 Conditional simulation | After model definitions and spatial-data verification | Feasibility review, then evidence-based estimate | A scoped validated result or explicit unanswered research requirements |
 
-These are work estimates, not completed work. M0A may overlap independent M1 downloads. If material review needs more time, reduce P1/P2 scope and record the limitation; do not skip the evidence gate. At each milestone, compare remaining time with remaining P0 tasks and reserve at least four hours for the report and video. Check the submission time during M1.
+These are coordination estimates, not quality thresholds or completed work. M0A may overlap independent M1 downloads. Keep core acceptance criteria intact regardless of workload. Track the actual submission cutoff separately; if evidence remains missing, report the affected RQ as unanswered and explain the deviation. Check the submission time during M1.
 
 ## M0 Repository preparation
 
@@ -165,17 +167,22 @@ Depends on M2. Planned outputs are `reports/profile_summary.csv`, `reports/holdo
 - [ ] Prefer training team-match records to discover league-wide structure, then summarize each spell's distribution across styles. Finalize the unit, distance, linkage, and eligible features after M0A and before holdout inspection. Save transformations, the fitted hierarchy, selected grouping, and cluster feature summaries.
 - [ ] If assigning held-out records to discovered styles, predefine a training-prototype distance rule and save its prototypes. Do not rerun clustering on combined train/holdout data or imply that the assignment rule is a new fit of the hierarchy.
 - [ ] Use silhouette scores, resampling stability, and cluster feature summaries to select and interpret a solution. Keep quadrant labels out of fitting and cluster selection.
+- [ ] Compare hierarchical clustering with seeded k-means on identical transformed training data, feasible group counts and a predeclared selection budget. Save both configurations; assess group structure and stability without choosing by desired coach positions.
+- [ ] Run feature-family ablations for attack/progression, passing and defense using a grouping declared from the concept map. Refit each variant on training only, freeze it, and compare common outcomes on the same eligible holdout cases. Do not compare raw distance magnitudes across different feature dimensions.
+- [ ] Distinguish frozen-model uncertainty from full training-pipeline discovery stability. Record whether each resampling run refits transforms, grouping and prototypes, and preserve whole-match dependencies.
 - [ ] Export `reports/figures/cluster_heatmap.png`, `reports/figures/profile_comparison.png`, and `reports/figures/holdout_stability.png` with units and legends.
 - [ ] Inspect representative sequences from one supported, one uncertain, and one contrary case if those outcomes occur. Write down whether tactical interpretation or event coverage explains the pattern.
 
 Acceptance requires fixed held-out comparisons, visible uncertainty, a baseline using the same sample, and traceable results for every hypothesis. All reported numbers and figures must be generated by saved scripts.
 
-## Historical and coaching succession comparisons P1
+## Historical and coaching succession comparisons: core P0, expansion P1
 
 Can begin during M1. Final analysis depends on M2 and on provider comparability.
 
+- [ ] P0: complete at least one same-coach cross-spell comparison and one documented professional-tie comparison, each with eligible profiles and provider/context checks. Record selection before looking at desired results. If no defensible pair is available, leave the corresponding RQ3 result unanswered and record the evidence gap.
+
 - [ ] Audit StatsBomb competition and match lists for Barcelona 2010/11, Arsenal 2003/04, and Leverkusen 2023/24. Record actual available matches, coach names, event fields, and 360 availability.
-- [ ] Seek further covered spells to reach 8 to 12 eligible profiles. A second covered Arsenal or Barcelona season is a candidate. Ancelotti and Arteta require a verified source and sufficient usable matches before inclusion.
+- [ ] P1: expand beyond the core pairs toward 8 to 12 eligible profiles. A second covered Arsenal or Barcelona season is a candidate. Ancelotti and Arteta require a verified source and sufficient usable matches before inclusion.
 - [ ] Pin the StatsBomb source revision and record event schema versions. Keep its adapter separate from Wyscout's adapter while exporting a shared event schema.
 - [ ] Compare event definitions, clock handling, recovery reconstruction, and defensive tags. Use jointly covered matches for a direct provider check if available. Otherwise report the remaining source confounding.
 - [ ] Apply the England reference only to fields with demonstrated mapping parity. Use source-specific descriptive plots when a common reference is unsupported, with the chosen reference clearly labeled.
@@ -183,7 +190,7 @@ Can begin during M1. Final analysis depends on M2 and on provider comparability.
 - [ ] Compare matched contexts for the same coach across clubs and different coaches with documented ties. Record changes in squad, competition, era, and provider alongside interpretation.
 - [ ] Export `reports/historical_coverage.csv`, `reports/figures/style_evolution.png`, and a short case-comparison section for the report.
 
-Acceptance requires transparent inclusion and exclusion reasons, match counts for each displayed profile, and a clear comparison population. Missing historical coverage is an explicit limitation.
+Core acceptance requires both relation types, transparent inclusion/exclusion reasons, match counts for each displayed profile, uncertainty and a clear comparison population. Expansion has its own coverage target. A coverage audit alone does not answer RQ3; missing historical evidence remains an explicit unanswered result.
 
 ## M4 Reproduction, report, and video P0
 
@@ -211,7 +218,7 @@ Acceptance requires a reproducible run, consistent figures and report values, co
 
 ## M5 Local simulation P2
 
-Start only after a complete core result and report draft exist and sufficient time remains before submission.
+Start after the core model definitions and parameter evidence are established and suitable tracking has been verified. The frozen proposal makes this extension conditional; workload alone is not an evidence-based reason to reject it. Keep course submission status distinct from the longer-term research backlog.
 
 - [ ] Check whether accessible tracking trajectories support 5 to 10 second defensive-transition segments. Record the source, permitted use, and sample count.
 - [ ] Review R08/R13 and the actual tracking cohort before selecting validation targets. Anonymous or unrelated-team samples can support method development but cannot validate a named coach's tactical parameters. Call an uncalibrated prototype a mechanism demonstration.
@@ -219,7 +226,7 @@ Start only after a complete core result and report draft exist and sufficient ti
 - [ ] Build a small seeded two-dimensional scenario with fixed players, initial state, and opponent policy. Add a retreat-to-shape baseline.
 - [ ] Compare held-out movement direction and spatial occupancy if real trajectories are available. Report parameter-response checks separately from comparisons with real data.
 - [ ] Save a small animation and metric table if the prototype reaches its acceptance criteria.
-- [ ] If the extension lacks adequate evidence or time, write its data and implementation requirements in future work and prioritize M4.
+- [ ] If the extension lacks adequate evidence, write its missing data and implementation requirements in future work. If unfinished at submission, state its actual status rather than claiming validation.
 
 ## Suggested commit sequence
 
@@ -243,3 +250,4 @@ Each later commit should record the evidence for any newly completed checklist i
 | 2026-12-09 | First-pass evidence and literature audit; implementation plan now requires principal-material provenance and construct checks | `docs/evidence_review_zh.md`, 22-source catalog, bibliography, initial claim ledger, and M0A. Video contents, full-paper method extraction, and data downloads remain pending. Proposal remains frozen. |
 | 2026-12-09 | Clarified the ultimate football-tactics modeling objective and its connection to course deliverables | Modeling objective above and M0A/M2/M4 tasks connect concepts, states/actions, parameter effects, fitted profiles, and validation. Full-match execution remains a later goal; proposal unchanged. |
 | 2026-12-09 | Decomposed the frozen proposal into four core RQs and a conditional behavioral RQ; made the implemented mining model an explicit core deliverable | RQ/method/evaluation table, M3 fitted-clustering outputs, and M4 RQ reporting; checked syllabus section 5.1.5 and distinguished the local draft rubric. Proposal unchanged. |
+| 2026-12-09 | Tightened the model contract, algorithm comparisons and validation layers; promoted minimum RQ3 cases to P0 | `docs/model_contract.md`, `docs/method_decisions.md`, M3 comparison/ablation tasks and RQ3 core acceptance. No experiments completed; proposal unchanged. |
