@@ -1,0 +1,140 @@
+{
+  "project": "tacticmap",
+  "status": "proposed_settings_pending_data_audit",
+  "seed": 671,
+  "schedule": {
+    "timezone": "America/New_York",
+    "plan_start": "2026-12-09",
+    "syllabus_deadline_date": "2026-12-11",
+    "canvas_cutoff_confirmed": false
+  },
+  "data": {
+    "reference_provider": "wyscout",
+    "reference_competition": "England first division",
+    "reference_season": "2017/2018",
+    "minimum_matches_per_profile": 15,
+    "minimum_training_appearances": 10,
+    "minimum_holdout_appearances": 5,
+    "coordinate_range": [
+      0,
+      100
+    ],
+    "attacking_direction": "positive_x",
+    "attacking_third_boundary": 66.66666666666667,
+    "open_play_axes": true
+  },
+  "split": {
+    "unit": "match_id",
+    "method": "chronological",
+    "training_fraction": 0.7,
+    "assignment_shared_by_both_teams": true,
+    "fit_scalers_and_cutoffs_on": "training_only"
+  },
+  "indices": {
+    "transition": {
+      "components": [
+        "quick_progression_rate",
+        "transition_shot_share"
+      ],
+      "component_standardization": "training_team_match_mean_and_population_standard_deviation",
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "window_seconds": 10,
+      "center": "median_eligible_training_team_match_index"
+    },
+    "defense": {
+      "feature": "defensive_activity_height",
+      "event_types": [
+        "tackle",
+        "interception"
+      ],
+      "center": "median_eligible_training_team_match_value"
+    },
+    "profile_aggregation": "pool eligible counts and defensive event locations within coaching spell before applying frozen transforms",
+    "unsupported_denominators": "missing_with_reason"
+  },
+  "evaluation": {
+    "bootstrap_unit": "whole_match",
+    "bootstrap_repetitions": 2000,
+    "interval_level": 0.95,
+    "interval_method": "percentile",
+    "reference_cutoffs_fixed_during_bootstrap": true,
+    "joint_fixture_resampling_for_cross_team_comparisons": true,
+    "support_rule": "both marginal intervals entirely on their hypothesized side",
+    "window_sensitivity_seconds": [
+      5,
+      10,
+      15
+    ],
+    "transition_weight_sensitivity": [
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.75,
+        0.25
+      ]
+    ],
+    "baseline_features": [
+      "possession_share",
+      "forward_pass_share"
+    ],
+    "clustering": {
+      "algorithm": "hierarchical",
+      "candidate_cluster_counts": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "scale_on": "training_only",
+      "labels_used_in_fitting": false
+    }
+  },
+  "hypotheses": [
+    {
+      "coach": "Pep Guardiola",
+      "team": "Manchester City",
+      "attack_sign": -1,
+      "defense_sign": 1
+    },
+    {
+      "coach": "Jurgen Klopp",
+      "team": "Liverpool",
+      "attack_sign": 1,
+      "defense_sign": 1
+    },
+    {
+      "coach": "Jose Mourinho",
+      "team": "Manchester United",
+      "attack_sign": 1,
+      "defense_sign": -1
+    },
+    {
+      "coach": "Arsene Wenger",
+      "team": "Arsenal",
+      "attack_sign": -1,
+      "defense_sign": -1
+    }
+  ],
+  "simulation": {
+    "priority": "P2",
+    "conditional_on": "core_analysis_report_draft_and_suitable_tracking",
+    "duration_seconds": [
+      5,
+      10
+    ],
+    "candidate_controls": [
+      "counterpress_duration",
+      "recovery_urgency"
+    ]
+  }
+}

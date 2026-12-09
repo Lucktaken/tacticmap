@@ -1,0 +1,41 @@
+# Course materials and examples outside the project deliverable
+/Sample-projects/
+/SI671_Project_Proposal_Rubric.pdf
+/proposal_content.json
+
+# Local data and generated intermediates
+/data/raw/
+/data/interim/
+/data/processed/
+/data/cache/
+/artifacts/
+/tmp/
+/logs/
+*.log
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+token*.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

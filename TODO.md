@@ -1,0 +1,174 @@
+# tacticmap implementation TODO
+
+Owner is Yifei Xu. This plan starts on December 9, 2026 in America/New_York and works toward the December 11 final deliverable date in the syllabus. The exact Canvas submission time must be checked. The November schedule in the proposal is the original plan. All unchecked items below remain pending.
+
+## Priority and completion rules
+
+- P0 covers the reproducible core analysis, uncertainty, report, and five-minute video.
+- P1 expands historical and coaching succession comparisons toward the proposal's target of 8 to 12 profiles.
+- P2 covers a local simulation after the core results and written report are complete.
+- Mark an item complete only when its output exists and its acceptance criteria pass. Put the relevant commit, output path, or limitation in the progress log.
+- A coaching-spell profile requires at least 15 usable matches, with at least 10 training and 5 held-out appearances under the global split. Sparse cases can be described separately with their actual counts.
+- If time or coverage limits the final sample, record the difference from the proposal and the reason in the report.
+
+## Milestones and available time
+
+| Milestone | Target in Eastern Time | Effort estimate | Completion evidence |
+|---|---|---|---|
+| M0 Repository and plan | December 9 | 1 hour | Initial commit, proposal, TODO, configuration, inventories |
+| M1 Verified data and event adapter | December 9 evening | 4 to 6 hours | Download records, normalized sample, coverage and quality tables |
+| M2 Core features and fixed analysis settings | December 10 morning | 4 to 5 hours | Match feature table, saved split, core edge-case checks |
+| M3 Profiles, uncertainty, clustering, historical cases | December 10 afternoon and evening | 5 to 7 hours | Figures, metric tables, sensitivity results, coverage decisions |
+| M4 Report and video | December 11, before the Canvas cutoff | 4 to 6 hours | Report, runnable code, video, final submission checklist |
+| M5 Optional simulation | After M1 to M4 are secure | Up to 2 hours for feasibility | A scoped result or a documented future-work plan |
+
+These are work estimates. At each milestone, compare remaining time with remaining P0 tasks and reserve at least four hours for the report and video. Check the submission time during M1.
+
+## M0 Repository preparation
+
+- [x] Read the latest proposal and retain its author information.
+- [x] Create the private GitHub repository `Lucktaken/tacticmap`.
+- [x] Add this plan, a repository guide, source inventory, feature definitions, and proposed settings.
+- [x] Complete the initial commit and verify that local `main` matches `origin/main`.
+- [ ] Record the exact submission time and submission fields from Canvas.
+
+## M1 Data acquisition and coverage audit P0
+
+Depends on M0. Planned outputs are `data/source_manifest.csv`, `data/download_manifest.json`, `data/coach_spells.csv`, `data/interim/events.parquet`, and `reports/data_quality.csv`.
+
+- [ ] Create a Python environment and a small dependency file for pandas, NumPy, SciPy, scikit-learn, matplotlib, PyArrow, and the chosen downloader. Record the tested versions after the first successful run.
+- [ ] Download Wyscout's 2017/18 England events, matches, teams, players, coaches, and event tag definitions. Locate the official dataset through the paper and record the final download URLs.
+- [ ] Cache each download and record source URL, retrieval time, file size, SHA-256, license or terms, and dataset version. Implement retries and skip files whose checksum already matches.
+- [ ] Build a list of all available league matches and identify Manchester City, Liverpool, Manchester United, and Arsenal using stable IDs.
+- [ ] Verify the coach for each match and coaching dates. Split a season at any change of coach.
+- [ ] Count usable matches by team and coaching spell, periods covered, missing coordinates, missing tags, duplicates, and excluded records.
+- [ ] Read the data's citation and redistribution terms. Commit the retrieval recipe and small audit outputs.
+- [ ] Produce a provider field map for passes, shots, accurate outcomes, tackles or defensive duels, interceptions, restarts, and live-ball recoveries. Decide from the tag definitions which events support each feature.
+- [ ] Normalize coordinates to 0 to 100 on both axes with the team in possession attacking toward positive x. Verify whether the provider already supplies team-relative coordinates before applying any reflection.
+- [ ] Preserve both raw coordinates and normalized coordinates with a recorded direction source.
+- [ ] Normalize period time into a monotonically increasing match clock. Preserve period, source event ID, event order, team, player, score before the action, and player-count state.
+- [ ] Reconstruct possessions from controlled actions and explicit restarts. Resolve contested duels without manufacturing a succession of possession changes.
+- [ ] Classify live-ball changes separately from corners, free kicks, throw-ins, kickoffs, and other restarts. A recovery requires a controlled change of team possession.
+- [ ] Inspect at least ten possession sequences, including a goal, a foul, a half-time boundary, an unsuccessful pass, and a contested duel.
+
+Acceptance requires every normalized event to map to a source event, valid coordinate bounds, reproducible event order, no possessions crossing periods, and an exclusion log. Confirm 380 scheduled England league fixtures against the downloaded match inventory and explain any discrepancy. The four focal spells must meet the profile threshold before M2 proceeds.
+
+## M2 Match features and quadrants P0
+
+Depends on M1. Planned outputs are `data/processed/team_match_features.parquet`, `data/processed/splits.csv`, `reports/feature_quality.csv`, and `reports/analysis_settings.json`.
+
+- [ ] Implement the 16 proposed features in `data/feature_dictionary.csv`. Store numerators and denominators alongside each rate.
+- [ ] Use open-play events for the two main axes. Exclude restarts and possession changes caused by the period ending.
+- [ ] An eligible quick progression begins with a live-ball recovery at x below 66.667. Count a success when controlled possession reaches x at or beyond 66.667 within 10 seconds and before possession ends.
+- [ ] Tag a transition shot only when it occurs within 10 seconds of the same possession's live-ball recovery. Preserve recoveries that begin inside the attacking third for the shot statistic.
+- [ ] Estimate defensive activity height from open-play tackle and interception locations. Resolve overlapping tags and duplicate records once per event. Keep tackle and interception distributions available separately.
+- [ ] Mark zero-denominator rates as missing with an explanatory flag. Define the minimum event count before inspecting results.
+- [ ] Split whole league matches chronologically into 70 percent training and 30 percent holdout. Both teams and all events from a match share the same assignment.
+- [ ] Check the 10 training and 5 holdout appearance rule. If it fails for a historical spell, document a time-blocked alternative before fitting and freeze that alternative.
+- [ ] Fit means, standard deviations, missing-value handling, and quadrant cutoffs on training records only. Exclude axes with unsupported denominators from scoring and list exclusions.
+- [ ] Compute `transition_index = 0.5 * z(quick_progression_rate) + 0.5 * z(transition_shot_share)` using the saved training scaling parameters.
+- [ ] Set the defensive index to the median normalized x of the defined defensive actions. Save its raw scale and the training reference median.
+- [ ] Center both indices on the medians across eligible training team-match records for the whole England league. Save sample counts and weighting rules. Do not refit either cutoff on held-out or historical data.
+- [ ] Build coaching-spell rates from pooled counts and defensive locations, then apply the saved transformations. Report each spell's match and event counts.
+- [ ] Add focused checks for direction changes, exact 10-second boundaries, half-time, restarts, a recovery already in the attacking third, duplicate defensive tags, a zero denominator, and shared-match split assignment.
+
+Acceptance requires traceable formulas, fixed training transformations, interpretable missing values, and the same input/configuration producing the same feature table and split.
+
+### Expected quadrants to record before evaluation
+
+Positive x on the figure means more reliance on quick transition attack. Positive y means defensive activity higher up the pitch. The following are hypotheses derived from the commentary framework.
+
+| Coach and 2017/18 team | Expected attack index | Expected defensive activity height |
+|---|---|---|
+| Guardiola, Manchester City | Below league cutoff | Above league cutoff |
+| Klopp, Liverpool | Above league cutoff | Above league cutoff |
+| Mourinho, Manchester United | Above league cutoff | Below league cutoff |
+| Wenger, Arsenal | Below league cutoff | Below league cutoff |
+
+Each axis is a proxy for a tactical tendency. Preserve an uncertain or contrary result in the results table.
+
+## M3 Evaluation and clustering P0
+
+Depends on M2. Planned outputs are `reports/profile_summary.csv`, `reports/holdout_metrics.csv`, `reports/sensitivity.csv`, and the figures listed below.
+
+- [ ] Draw `reports/figures/quadrants.png` and a vector PDF with the full league context, four named cases, fixed axes and cutoffs, sample counts, and the figure's sign convention.
+- [ ] Bootstrap whole held-out matches 2,000 times with the configured seed. Recompute each profile from its resampled events or sufficient statistics, keeping the fitted training transformation and cutoffs fixed.
+- [ ] Resample league fixtures jointly when estimating comparisons involving opposing teams. This preserves the dependency between their observations.
+- [ ] Export marginal 95 percent percentile intervals for both indices and the fraction of bootstrap samples in each quadrant. State that the marginal intervals are separate intervals.
+- [ ] Label a case as clear support under the proposal rule only when both marginal intervals stay on their expected sides. Label boundary-crossing intervals as uncertain and opposite-side results as contrary evidence.
+- [ ] Count supported, uncertain, and contrary cases out of four. Avoid describing the four cases as independent classifier accuracy.
+- [ ] Compare distances between training and held-out spell profiles on the full feature set. Use training scaling and identical eligible spells for the possession-share/forward-pass-share baseline. Rank whether each held-out profile is nearest its own training counterpart and report uncertainty.
+- [ ] Check quick progression and recovery windows of 5, 10, and 15 seconds. Check transition component weights of 0.25/0.75, 0.5/0.5, and 0.75/0.25. Refit variant training transformations using training data only, then evaluate each frozen variant.
+- [ ] Compare tackle-only, interception-only, and combined defensive activity height where counts permit.
+- [ ] Compare drawing/eleven-versus-eleven records with the main sample, then home/away and opponent-strength groups where support is sufficient. Use opponent-strength information available before the match and document its source.
+- [ ] Fit hierarchical clustering on scaled training match features or training spell profiles, with the chosen unit stated. Compare 2 to 6 groups, with eligible sample counts determining the feasible range.
+- [ ] Use silhouette scores, resampling stability, and cluster feature summaries to select and interpret a solution. Keep quadrant labels out of fitting and cluster selection.
+- [ ] Export `reports/figures/cluster_heatmap.png`, `reports/figures/profile_comparison.png`, and `reports/figures/holdout_stability.png` with units and legends.
+- [ ] Inspect representative sequences from one supported, one uncertain, and one contrary case if those outcomes occur. Write down whether tactical interpretation or event coverage explains the pattern.
+
+Acceptance requires fixed held-out comparisons, visible uncertainty, a baseline using the same sample, and traceable results for every hypothesis. All reported numbers and figures must be generated by saved scripts.
+
+## Historical and coaching succession comparisons P1
+
+Can begin during M1. Final analysis depends on M2 and on provider comparability.
+
+- [ ] Audit StatsBomb competition and match lists for Barcelona 2010/11, Arsenal 2003/04, and Leverkusen 2023/24. Record actual available matches, coach names, event fields, and 360 availability.
+- [ ] Seek further covered spells to reach 8 to 12 eligible profiles. A second covered Arsenal or Barcelona season is a candidate. Ancelotti and Arteta require a verified source and sufficient usable matches before inclusion.
+- [ ] Pin the StatsBomb source revision and record event schema versions. Keep its adapter separate from Wyscout's adapter while exporting a shared event schema.
+- [ ] Compare event definitions, clock handling, recovery reconstruction, and defensive tags. Use jointly covered matches for a direct provider check if available. Otherwise report the remaining source confounding.
+- [ ] Apply the England reference only to fields with demonstrated mapping parity. Use source-specific descriptive plots when a common reference is unsupported, with the chosen reference clearly labeled.
+- [ ] Verify coaching relationships using primary club or interview sources. Save relation type, dates, and a source URL in `data/coach_relations.csv`.
+- [ ] Compare matched contexts for the same coach across clubs and different coaches with documented ties. Record changes in squad, competition, era, and provider alongside interpretation.
+- [ ] Export `reports/historical_coverage.csv`, `reports/figures/style_evolution.png`, and a short case-comparison section for the report.
+
+Acceptance requires transparent inclusion and exclusion reasons, match counts for each displayed profile, and a clear comparison population. Missing historical coverage is an explicit limitation.
+
+## M4 Reproduction, report, and video P0
+
+Depends on the core M3 results. Planned final outputs are the runnable repository, `reports/final_report.pdf`, final figures/tables, and a five-minute presentation video or submission link.
+
+- [ ] Organize implementation into `src/tacticmap/` with provider adapters, possessions, features, indices, evaluation, clustering, and plotting modules as needed. Add CLI entry points after their implementations work.
+- [ ] Provide one documented sequence that downloads or locates cached inputs, builds features, fits profiles, evaluates, and renders figures. Fail with actionable messages when data are missing.
+- [ ] Save dependency versions, source checksums, seed, split file, configuration, and run timestamp with every final result set.
+- [ ] Run the documented workflow from a fresh environment or a clean clone and compare summary results. Verify there are no absolute user-specific paths in the workflow.
+- [ ] Update README with working commands, actual data coverage, and a compact result overview.
+- [ ] Write the report around the research questions, data and exclusions, feature definitions, methods, results, interpretation, limitations, and follow-up work.
+- [ ] Explain reconstruction uncertainty, weak evidence about off-ball defense, cross-provider effects, small samples, and the role of commentary hypotheses where they affect conclusions.
+- [ ] Document the parameter dictionary's units, intended behavior, evidence level, and estimated status. Keep unestimated simulation controls distinct from calculated match features in file names and tables.
+- [ ] Cite data, methods, the tactical framework, and AI assistance. Verify the original framework source if possible and accurately identify a transcript when that is the available source.
+- [ ] Outline and record the five-minute video. Allocate about 40 seconds to motivation, 50 to data, 70 to methods, 100 to findings, and 40 to limitations and follow-up.
+- [ ] Check the rendered report, audio, duration, figure labels, links, and required submission fields.
+- [ ] Commit final source and small outputs, tag the submitted version, and verify the remote commit. Confirm the report and video refer to that version.
+- [ ] Submit the required artifacts before the verified Canvas cutoff and retain the receipt locally.
+
+Acceptance requires a reproducible run, consistent figures and report values, complete attribution, a playable video, and a recorded submitted version.
+
+## M5 Local simulation P2
+
+Start only after a complete core result and report draft exist and sufficient time remains before submission.
+
+- [ ] Check whether accessible tracking trajectories support 5 to 10 second defensive-transition segments. Record the source, permitted use, and sample count.
+- [ ] Choose two controls such as counterpress duration and recovery urgency and explicitly define how each changes player movement or task assignment.
+- [ ] Build a small seeded two-dimensional scenario with fixed players, initial state, and opponent policy. Add a retreat-to-shape baseline.
+- [ ] Compare held-out movement direction and spatial occupancy if real trajectories are available. Report parameter-response checks separately from comparisons with real data.
+- [ ] Save a small animation and metric table if the prototype reaches its acceptance criteria.
+- [ ] If the extension lacks adequate evidence or time, write its data and implementation requirements in future work and prioritize M4.
+
+## Suggested commit sequence
+
+1. `Initial commit with proposal and implementation plan`
+2. `Add data inventory and reproducible downloads`
+3. `Normalize events and reconstruct possession sequences`
+4. `Add match features and frozen training splits`
+5. `Fit tactical indices and produce quadrant profiles`
+6. `Evaluate holdouts uncertainty and sensitivity`
+7. `Add historical comparisons and clustering`
+8. `Complete report video materials and reproduction guide`
+
+Each later commit should record the evidence for any newly completed checklist items.
+
+## Progress log
+
+| Date in Eastern Time | Work completed | Evidence |
+|---|---|---|
+| 2026-12-09 | Repository preparation and planning | Proposal files, README, TODO, configuration, and inventories in the initial revision |
