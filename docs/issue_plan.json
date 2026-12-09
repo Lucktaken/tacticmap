@@ -1,12 +1,12 @@
 {
   "repository": "Lucktaken/tacticmap",
   "created_on": "2026-12-09",
-  "status": "research_implemented_course_submission_unverified",
+  "status": "planned_not_completed",
   "issues": [
     {
       "key": "MAT-01",
-      "title": "[M0A][P0] Verify Angry Paul source provenance and code located tactical claims",
-      "milestone": "M0A - Sources and research basis",
+      "title": "[M0A][P0] 核实愤怒保罗主要材料并建立可定位的主张记录",
+      "milestone": "M0A · 材料与研究依据",
       "priority": "P0",
       "rqs": [
         "RQ1",
@@ -14,25 +14,25 @@
       ],
       "depends": [],
       "anchor": "m0a-principal-materials-and-prior-research-p0",
-      "goal": "Establish the meaning, scope, and provenance of the principal tactical materials.",
+      "goal": "确认研究框架的原意、适用范围和版本身份，为战术概念提供可追溯依据。",
       "tasks": [
-        "Trace AP01-AP03 to original publications, full recordings, or explicitly identified secondary versions; record unsuccessful searches.",
-        "Read or watch the relevant content and record actual paragraph or start/end timestamps, context, coach/team/period, and exceptions.",
-        "Separate source claims, uploader interpretation, and our operational definitions; preserve contradictions."
+        "沿 AP01–AP03 查找本人原发、完整录屏及转载关系，记录无法恢复的原件与检索过程。",
+        "实际阅读或观看相关内容，记录段落或开始/结束时间戳、上下文、教练/球队/时期及例外；不根据标题补写内容。",
+        "区分原始主张、转载者解释和研究者操作化，保留冲突与反例。"
       ],
       "outputs": [
         "data/material_codes.csv",
-        "Updated provenance and review status in data/reference_catalog.csv"
+        "data/reference_catalog.csv 的来源与阅读状态更新"
       ],
       "accept": [
-        "Every principal claim used has a reviewed version and precise locator; unrecoverable originals are identified transparently.",
-        "Determine whether named coaches illustrate ideal types or specific team-spells; unverified claims remain provisional."
+        "使用到的每条核心材料主张均有实际查阅的版本和精确定位；原件缺失时明确二手版本身份。",
+        "明确四类对应的是理想类型、特定球队还是特定时期，未核实部分保持待确认。"
       ]
     },
     {
       "key": "LIT-01",
-      "title": "[M0A][P0] Review prior methods, map constructs, and pilot sequence coding",
-      "milestone": "M0A - Sources and research basis",
+      "title": "[M0A][P0] 完成相关研究、概念映射与训练样本编码试验",
+      "milestone": "M0A · 材料与研究依据",
       "priority": "P0",
       "rqs": [
         "RQ1",
@@ -44,28 +44,28 @@
         "DATA-02"
       ],
       "anchor": "m0a-principal-materials-and-prior-research-p0",
-      "goal": "Connect principal materials and published methods to observable tactical evidence.",
+      "goal": "将材料定义、前人方法和可观测证据连接起来，确定有依据的战术指标。",
       "tasks": [
-        "Read methods actually reused, prioritizing R02/R06/R08/R09/R10; extract samples, variables, findings, locators, and limitations.",
-        "Complete concept-behavior-field-formula-alternative-explanation-validation mappings for the 16 candidates and the full parameter dictionary.",
-        "Inspect and reinspect training-only structural event boundaries after rule correction; record slow progressions and ambiguous control. Failed pressure intent is unavailable from sparse event logs; do not invent labels or independent reliability.",
-        "Record the ten-second window, weights, and median thresholds as our decisions unless an exact source establishes them."
+        "精读实际复用的方法，优先 R02/R06/R08/R09/R10，提取样本、变量、结论、方法定位与限制。",
+        "补全概念—行为—字段—公式—替代解释—验证方案映射，审查 16 个候选特征及完整参数字典。",
+        "确定训练样本后执行有情境的序列编码试验，覆盖失败施压、慢推进及歧义；隔时复核部分单人编码。",
+        "记录十秒窗口、权重、中位数分界等自主选择，不能虚称其已被材料或论文确立。"
       ],
       "outputs": [
-        "Expanded data/claim_evidence.csv",
-        "Training-only coding pilot and within-coder review",
-        "docs/method_decisions.md updates"
+        "data/claim_evidence.csv 扩展",
+        "训练样本编码记录与单人复核说明",
+        "docs/method_decisions.md 方法决策"
       ],
       "accept": [
-        "Every main axis and retained feature has an evidence/meaning/feasibility/limitation record.",
-        "The actual training-only pilot is completed; literature search alone does not close this issue."
+        "每条主轴及保留特征都有依据、含义、数据可行性和局限；实际引用与阅读状态一致。",
+        "试验在训练数据中进行；未做编码试验时此项不能关闭。"
       ],
-      "notes": "Literature review can start independently, but the actual training coding pilot requires DATA-02 candidate sequences."
+      "notes": "文献审读和概念映射可先开展；实际编码试验依赖 DATA-02 形成的训练候选序列。"
     },
     {
       "key": "DATA-01",
-      "title": "[M1][P0] Acquire Wyscout reference data and audit matches and coaching spells",
-      "milestone": "M1 - Data and event adapters",
+      "title": "[M1][P0] 获取 Wyscout 基准数据并审计场次与教练任期",
+      "milestone": "M1 · 数据与事件适配",
       "priority": "P0",
       "rqs": [
         "RQ1",
@@ -74,11 +74,12 @@
       ],
       "depends": [],
       "anchor": "m1-data-acquisition-and-coverage-audit-p0",
-      "goal": "Establish versioned, checksummed inputs with verified coverage.",
+      "goal": "建立有版本、校验值和真实覆盖记录的共同赛季数据基础。",
       "tasks": [
-        "Retrieve official England 2017/18 events, matches, teams, players, coaches, and tag definitions.",
-        "Record URLs, retrieval dates, versions, sizes, SHA-256, terms, and a repeatable download/cache command.",
-        "Reconcile the 380-match inventory, focal teams, per-match coaches, coaching changes, missing fields, duplicates, and exclusions."
+        "从官方论文和数据集下载 England 2017/18 events、matches、teams、players、coaches 与标签定义。",
+        "记录 URL、时间、版本、文件大小、SHA-256、许可/使用要求及可复用下载命令。",
+        "核对全联赛 380 场清单、四个焦点球队、逐场教练及任期变化，统计缺失/重复/排除。",
+        "记录课程实际提交截止时间；与长期研究任务分开管理。"
       ],
       "outputs": [
         "data/download_manifest.json",
@@ -87,14 +88,14 @@
         "reports/data_quality.csv"
       ],
       "accept": [
-        "Inputs can be retrieved or restored from verified caches; every inventory discrepancy is explained.",
-        "Focal match counts and coaching spells are traceable; candidate data are not described as acquired data."
+        "输入可重获或从校验一致缓存恢复，380 场差异均有说明。",
+        "焦点样本场次与教练任期可追溯；不把候选名单写成已取得数据。"
       ]
     },
     {
       "key": "DATA-02",
-      "title": "[M1][P0] Normalize events and reconstruct possession and transition sequences",
-      "milestone": "M1 - Data and event adapters",
+      "title": "[M1][P0] 统一事件坐标与时钟并重建控球和转换序列",
+      "milestone": "M1 · 数据与事件适配",
       "priority": "P0",
       "rqs": [
         "RQ1",
@@ -104,26 +105,26 @@
         "DATA-01"
       ],
       "anchor": "m1-data-acquisition-and-coverage-audit-p0",
-      "goal": "Produce source-traceable events and possessions with correct transition boundaries.",
+      "goal": "产生可回溯到原事件的统一事件与控球序列，避免转换识别错误传播到模型。",
       "tasks": [
-        "Map provider fields; verify coordinate direction; retain raw positions, IDs, period, ordering, and normalized clock.",
-        "Reconstruct controlled possession while separating contested duels, restarts, and live-ball recoveries; retain score/player-count context.",
-        "Inspect at least ten sequences covering goals, fouls, halftime, unsuccessful passes, and contested duels."
+        "建立 provider 字段映射；核实坐标方向，保留原坐标、事件 ID、period、顺序及统一比赛时钟。",
+        "重建受控球权，区分争抢、死球重启和 live-ball recovery，保存比分/人数情境。",
+        "检查至少十段序列及中场、犯规、失误传球、争抢和进球等边界情况。"
       ],
       "outputs": [
-        "Event adapters and possession implementation in src/tacticmap/",
-        "data/interim/{provider}/*.parquet (private per-match cache)",
-        "Sequence inspection and exclusion logs"
+        "src/tacticmap/ 中事件适配与 possessions 实现",
+        "data/interim/events.parquet",
+        "序列检查和排除日志"
       ],
       "accept": [
-        "No cross-period possessions, invalid coordinates, or unexplained ordering; normalized events retain source links.",
-        "Provide training-candidate sequences for LIT-01 without waiting for its coding pilot."
+        "无跨节控球，方向和坐标界限正确，事件顺序可重复，每条规范事件可追溯。",
+        "提供 LIT-01 所需的训练候选序列；该交付不等待 LIT-01 完成，避免依赖循环。"
       ]
     },
     {
       "key": "MODEL-01",
-      "title": "[M2][P0] Build tactical features and freeze training splits and model interfaces",
-      "milestone": "M2 - Representation and parameters",
+      "title": "[M2][P0] 构建战术特征与固定训练划分，落实模型输入输出契约",
+      "milestone": "M2 · 战术表示与参数",
       "priority": "P0",
       "rqs": [
         "RQ1",
@@ -134,29 +135,29 @@
         "DATA-02"
       ],
       "anchor": "m2-match-features-and-quadrants-p0",
-      "goal": "Turn supported concepts into estimable representations without using holdout information.",
+      "goal": "把有依据的概念转换为可估计的战术表示，并形成不使用留出信息的训练输入。",
       "tasks": [
-        "Implement supported candidates with counts, units, applicability, and missingness reasons according to model_contract.md.",
-        "Split whole fixtures chronologically 70/30 with shared team assignments; audit 15-match and 10-train/5-holdout profile rules.",
-        "Fit eligibility, missing-value handling, scaling, and axis cutoffs on training only; document design decisions and proposal deviations.",
-        "Export transition components and tackle/interception distributions separately from composite axes."
+        "按 model_contract.md 实现获支持的候选特征，保留分子/分母、单位、适用性与缺失原因。",
+        "按整场比赛做时间顺序 70/30 划分，两队共享赋值；核对每画像至少 15 场及 10 train/5 holdout 条件。",
+        "只在训练记录确定特征资格、缺失处理、缩放与主轴分界；记录自主设计及偏离提案的理由。",
+        "分别输出转换指数分量、抢断/拦截位置和聚合轴，不将事件高度解释成整条防线。"
       ],
       "outputs": [
         "data/processed/team_match_features.parquet",
         "data/processed/splits.csv",
         "reports/feature_quality.csv",
         "reports/analysis_settings.json",
-        "Initial reports/model_spec.json"
+        "reports/model_spec.json 初版"
       ],
       "accept": [
-        "Identical inputs/configuration reproduce features and split; meaningful boundary checks pass.",
-        "Holdout records are excluded from feature selection, preprocessing, threshold setting, and fitting."
+        "同样输入/配置重现同样表与划分，边界情况通过有针对性的检查。",
+        "留出记录未用于选特征、处理缺失、定阈值或拟合变换；模型契约的输入和输出可实际生成。"
       ]
     },
     {
       "key": "MODEL-02",
-      "title": "[M3][P0] Fit hierarchical style discovery and training prototypes",
-      "milestone": "M3 - Model discovery and validation",
+      "title": "[M3][P0] 拟合层次聚类与训练原型，输出球队风格分布",
+      "milestone": "M3 · 模型挖掘与验证",
       "priority": "P0",
       "rqs": [
         "RQ2",
@@ -167,29 +168,29 @@
         "MODEL-01"
       ],
       "anchor": "m3-evaluation-and-clustering-p0",
-      "goal": "Implement the principal mining model and a fixed inference rule for unseen matches.",
+      "goal": "实现作为核心数据挖掘算法的风格发现模型，支持未见比赛的固定规则赋值。",
       "tasks": [
-        "Fit transformed training team-match records; record distance/linkage, feasible 2-6 group counts, and training-only selection protocol.",
-        "Save the hierarchy, selected grouping, cluster summaries, and actual training medoids.",
-        "Implement nearest-medoid assignment and predeclared missing-feature/out-of-support rejection without reclustering train plus holdout.",
-        "Aggregate contextual coach/team/spell style distributions and observed features; keep coach names and quadrant expectations out of fitting."
+        "在训练 team-match 表上确定并保存距离、linkage、可行 2–6 组及训练内选择方案；保留可解释性与稳定性依据。",
+        "保存拟合变换、层次结构、最终分组、每组特征概要和真实训练 medoid。",
+        "实现 nearest-medoid 的未见记录赋值扩展及缺失/超出支持范围的拒绝规则；不在 train+holdout 上重聚类。",
+        "聚合 coach/team/spell 风格分布及可观测特征；四象限和教练名字不参与拟合与选择。"
       ],
       "outputs": [
-        "Rebuildable artifacts/model/ cache",
+        "artifacts/model/ 可重建拟合缓存",
         "reports/model_spec.json",
         "reports/cluster_summary.csv",
         "reports/profile_summary.csv",
-        "Representative training matches/sequences"
+        "代表性训练比赛和序列"
       ],
       "accept": [
-        "Versioned inputs support fitting, saving, reloading, and fixed inference on new records.",
-        "Distinguish prototype assignment from fitting a hierarchy; never force four groups or claim unestimated policy coefficients."
+        "可从固定版本输入拟合、保存并重载；未见比赛通过相同变换和保存原型得到输出。",
+        "明确 prototype assignment 与层次聚类拟合的区别，不强迫得到四类，不虚构教练策略系数。"
       ]
     },
     {
       "key": "EVAL-01",
-      "title": "[M3][P0] Compare algorithms and run feature ablations and discovery stability",
-      "milestone": "M3 - Model discovery and validation",
+      "title": "[M3][P0] 增加算法比较、特征消融与发现稳定性实验",
+      "milestone": "M3 · 模型挖掘与验证",
       "priority": "P0",
       "rqs": [
         "RQ2",
@@ -199,28 +200,28 @@
         "MODEL-02"
       ],
       "anchor": "m3-evaluation-and-clustering-p0",
-      "goal": "Test what the algorithm and representation contribute beyond running a single clustering routine.",
+      "goal": "检验算法与表示各自带来的结构，避免仅凭运行聚类或单一分离度宣称有效。",
       "tasks": [
-        "Compare seeded k-means using identical transformed training inputs, admissible group counts, selection budgets, samples, and reporting.",
-        "Predeclare attack/progression, passing, and defense feature families from the concept map; remove each family and refit training variants.",
-        "Separate full-pipeline discovery resampling from frozen-model uncertainty while preserving whole-match dependencies.",
-        "Report null or inferior findings; do not choose the final method by holdout outcomes."
+        "与 seeded k-means 比较，固定相同训练输入、可行组数、选择预算、样本与报告口径。",
+        "依据概念映射预先固定 attack/progression、passing、defense 特征家族，逐组移除并训练变体。",
+        "区分全训练流水线重拟合的发现稳定性与固定模型的估计不确定性；保持整场依赖。",
+        "记录不支持或不优于比较方法的结果，不能按留出表现选择最终方法。"
       ],
       "outputs": [
         "reports/model_comparison.csv",
         "reports/ablation.csv",
         "reports/cluster_stability.csv",
-        "Frozen candidate configurations"
+        "已冻结的候选模型配置"
       ],
       "accept": [
-        "Comparisons reproduce under a common protocol finalized before holdout inspection.",
-        "Interpret uncertainty and dimension changes; do not compare raw distances across differently dimensioned spaces or require superiority to finish."
+        "相同评价口径的比较可复现，设置在查看留出结果之前固定。",
+        "说明指标变化的含义和不确定性，不跨维度比较原始距离大小，不要求必须赢过所有基线。"
       ]
     },
     {
       "key": "EVAL-02",
-      "title": "[M3][P0] Assess quadrant correspondence and tactical construct validity",
-      "milestone": "M3 - Model discovery and validation",
+      "title": "[M3][P0] 检验四象限对应关系与战术概念有效性",
+      "milestone": "M3 · 模型挖掘与验证",
       "priority": "P0",
       "rqs": [
         "RQ1",
@@ -232,27 +233,27 @@
         "MODEL-01"
       ],
       "anchor": "expected-quadrants-to-record-before-evaluation",
-      "goal": "Assess whether operational measures correspond to the tactical concepts in the reviewed materials.",
+      "goal": "检验测量是否对应材料所指的战术概念，以及观测结果如何支持或限制四象限解释。",
       "tasks": [
-        "Verify coach/team/period expectations from reviewed sources; unverified signs remain provisional.",
-        "Connect the training coding pilot and representative/ambiguous/counterexamples to indicators, separating intent, attempts, success, and outcomes.",
-        "Prepare league-reference quadrant/component displays and explicitly limited support/uncertainty/contrary interpretation rules."
+        "依据已查阅材料核实四位教练与具体时期的预期，未核实的符号仅作暂定假设。",
+        "将训练序列试验、典型/歧义/反例与各指标对应，区分意图、动作、成功与结果。",
+        "输出全联赛参照的四象限及独立分量，并定义 supported/uncertain/contrary 的有限含义。"
       ],
       "outputs": [
         "reports/construct_validation.csv",
-        "reports/figures/quadrants.png and PDF",
-        "Case explanations with source IDs and locators"
+        "reports/figures/quadrants.png 与 PDF",
+        "带 source ID/locator 的案例解释"
       ],
       "accept": [
-        "Construct correspondence is assessed separately from clustering and holdout stability.",
-        "Opposite quadrants alone do not refute the commentary framework; agreement alone does not validate a complete tactical model."
+        "概念对应与聚类/留出稳定性分开评价。",
+        "相反象限不直接宣判材料框架被否证，相符也不直接证明完整战术模型真实。"
       ],
-      "notes": "EVAL-03 generates final held-out intervals and quadrant outcomes; this issue first freezes source correspondence, the training pilot, and interpretation rules."
+      "notes": "最终留出区间及四象限标签由 EVAL-03 的冻结流程生成；本任务先完成材料对应、训练试验及解释规则。"
     },
     {
       "key": "CASE-01",
-      "title": "[M3][P0] Complete core cross-spell and coaching-relationship comparisons",
-      "milestone": "M3 - Model discovery and validation",
+      "title": "[M3][P0] 完成 RQ3 核心跨时期与师承案例比较",
+      "milestone": "M3 · 模型挖掘与验证",
       "priority": "P0",
       "rqs": [
         "RQ3"
@@ -263,12 +264,12 @@
         "MODEL-02"
       ],
       "anchor": "historical-and-coaching-succession-comparisons-core-p0-expansion-p1",
-      "goal": "Provide actual comparison evidence for core RQ3.",
+      "goal": "给核心 RQ3 实际可验收的比较证据，消除核心问题与可选实施之间的不一致。",
       "tasks": [
-        "Audit historical coverage and select at least one eligible same-coach cross-spell pair and one eligible documented professional-tie pair.",
-        "Build and check separate adapters for additional providers, including event semantics, clock, possession, defense fields, match counts, coaches, and terms.",
-        "Use common references only for demonstrated field parity; otherwise report source-specific comparisons and provider confounding.",
-        "Source relationship types/dates; compare contexts and note squad, era, opponent, and game-state differences without causal inheritance claims."
+        "覆盖审计候选历史球队并选择至少一组同教练跨任期对照和一组有原始来源支持的专业关系对照。",
+        "对新增 provider 建立独立适配器并验证事件语义、时钟、球权与防守字段；保存实际场次/教练与许可。",
+        "仅对语义可比字段使用共同参照，否则分 provider 报告并明确来源混杂；情境匹配后比较画像与风格分布。",
+        "关系类型/日期/来源写入 coach_relations，记录阵容、时代、对手和比赛状态差异；不推断因果继承。"
       ],
       "outputs": [
         "data/coach_relations.csv",
@@ -277,14 +278,14 @@
         "reports/figures/style_evolution.png"
       ],
       "accept": [
-        "Each relation type has at least one actual eligible, traceable comparison with uncertainty and minimum match counts.",
-        "If evidence is unavailable, leave that RQ component unanswered; completing a search is not completing the research question."
+        "两类关系各至少一组真实、合格、可追溯画像比较，符合最少场次规则并有不确定性。",
+        "如果证据无法取得，应将对应研究问题标为未回答；仅完成数据检索不构成完成该 RQ。"
       ]
     },
     {
       "key": "CASE-02",
-      "title": "[M3][P1] Expand historical and successor coverage toward 8-12 profiles",
-      "milestone": "M3 - Model discovery and validation",
+      "title": "[M3][P1] 扩展历史与继承者样本至提案目标 8–12 个画像",
+      "milestone": "M3 · 模型挖掘与验证",
       "priority": "P1",
       "rqs": [
         "RQ3"
@@ -293,25 +294,24 @@
         "CASE-01"
       ],
       "anchor": "historical-and-coaching-succession-comparisons-core-p0-expansion-p1",
-      "goal": "Broaden covered representative periods, evolution, and documented cross-influences beyond the core pairs.",
+      "goal": "在核心对照之外扩大样本，覆盖可核查的代表时期、演化及交叉影响。",
       "tasks": [
-        "Audit actual coverage for Guardiola, Klopp, Mourinho, Wenger, Ancelotti, Arteta, Alonso, and justified candidates.",
-        "Choose representative/peak periods using cited public evidence before inspecting desired results; retain different periods of the same coach.",
-        "Extend toward 8-12 eligible profiles under the same parity rules and record every inclusion/exclusion."
+        "继续核查 Guardiola、Klopp、Mourinho、Wenger、Ancelotti、Arteta、Alonso 等候选的实际数据。",
+        "代表或巅峰时期的选择需公开依据并在分析结果前确定；保留同教练不同阶段。",
+        "按同一可比性规则扩展 toward 8–12 eligible profiles，逐例记录包含/排除和原始场次。"
       ],
       "outputs": [
-        "Expanded coverage/profile tables",
-        "Contextual comparisons and limitations"
+        "扩展覆盖清单、画像表、情境比较和限制"
       ],
       "accept": [
-        "Report actual eligible profile counts and evidence/comparability reasons for missing cases.",
-        "Famous names or single finals do not override match thresholds; non-equivalent fields are not pooled to enlarge the sample."
+        "达到目标时记录实际画像数量；未达到时报告缺失数据或可比性原因。",
+        "不因人物知名或单场决赛而跳过最少场次，不为增加样本量混用不等价字段。"
       ]
     },
     {
       "key": "PARAM-01",
-      "title": "[M2][P0] Specify evidence-linked tactical parameters and behavioral interfaces",
-      "milestone": "M2 - Representation and parameters",
+      "title": "[M2][P0] 建立证据关联的战术参数规范与行为接口",
+      "milestone": "M2 · 战术表示与参数",
       "priority": "P0",
       "rqs": [
         "RQ1",
@@ -322,26 +322,26 @@
         "MODEL-01"
       ],
       "anchor": "modeling-objective-and-intended-outputs",
-      "goal": "Connect the descriptive model to eventual executable tactics with explicit behavior and evidence requirements.",
+      "goal": "让风格模型与长期可执行战术目标建立明确接口，防止把统计值直接当作游戏控制参数。",
       "tasks": [
-        "Review the full parameter dictionary; define concepts, locators, units/ranges, state inputs, and concrete decision/movement effects.",
-        "Separate observed features, inferred preferences, and unestimated controls; fill team estimates only when an estimator is supported.",
-        "Link feature IDs, profile outputs, uncertainty, identifiability limits, and tracking/video requirements."
+        "审查完整现有参数字典，为保留项定义概念、来源定位、单位/范围、状态输入及对动作选择或移动目标的具体影响。",
+        "区分 observed feature、inferred preference、unestimated control；只有有估计依据的量才填入球队参数。",
+        "连接 feature ID、profile 输出和估计不确定性，记录不可识别性和所需 tracking/video 证据。"
       ],
       "outputs": [
         "reports/parameter_spec.json",
-        "Parameter-behavior-data-estimator mapping"
+        "参数—行为—数据—估计器关联说明"
       ],
       "accept": [
-        "Machine-readable entries validate; unsupported estimates remain null and evidence states are distinct.",
-        "Each retained control has a concrete behavior and data requirement; frequencies/percentiles do not masquerade as policy probabilities or physical quantities."
+        "机器可读规范可校验，未估计值保持空值，状态不混淆。",
+        "每个保留控制都有具体行为含义和证据要求；不以分位数或事件频率冒充物理量或策略概率。"
       ],
-      "notes": "The parameter schema can precede fitting; final delivery must align with actual MODEL-02 outputs."
+      "notes": "Parameter schema can precede fitting; final delivery must align with actual MODEL-02 outputs."
     },
     {
       "key": "EVAL-03",
-      "title": "[M3][P0] Run frozen holdout, context, uncertainty, and sensitivity evaluation",
-      "milestone": "M3 - Model discovery and validation",
+      "title": "[M3][P0] 执行冻结留出评价、情境检查与敏感性分析",
+      "milestone": "M3 · 模型挖掘与验证",
       "priority": "P0",
       "rqs": [
         "RQ2",
@@ -354,29 +354,29 @@
         "CASE-01"
       ],
       "anchor": "m3-evaluation-and-clustering-p0",
-      "goal": "Evaluate stability, discrimination, and dependence on design choices using untouched matches.",
+      "goal": "在未用于设计选择的比赛上评价稳定性、区分能力和结论对人为设置的依赖。",
       "tasks": [
-        "Freeze transformations, groups, prototypes, variants, and interpretation rules before whole-match chronological holdout evaluation.",
-        "Compare profile identification and train/holdout stability with the possession-share/forward-pass-share baseline on identical eligible cases.",
-        "Run whole-match bootstrap and joint-fixture comparisons; report marginal 95% intervals and quadrant proportions with clear estimands.",
-        "Evaluate timing/weight/defensive-event variants and score, player-count, venue, and pre-match-opponent context checks."
+        "冻结所有候选变换、分组、原型和解释规则后运行 whole-match chronological holdout。",
+        "在同样的合格画像上与 possession-share/forward-pass-share 基线比较 profile identification 和训练/留出稳定性。",
+        "执行整场 bootstrap、双方联合 fixture 重采样、主轴 95% marginal intervals 和象限占比，明确统计口径。",
+        "运行时间窗/权重/防守事件定义变体，以及比分、人数、主客场、赛前对手强度检查；保留不确定与相反结果。"
       ],
       "outputs": [
         "reports/holdout_metrics.csv",
         "reports/sensitivity.csv",
-        "Held-out profile results",
-        "Holdout stability/profile comparison figures",
-        "Frozen run record and RQ results"
+        "reports/profile_summary.csv 的留出结果",
+        "holdout_stability/profile_comparison 图",
+        "冻结运行记录与 RQ 结果"
       ],
       "accept": [
-        "No holdout-driven tuning or variant selection; baseline and main comparisons use identical cases and outcomes.",
-        "Four focal cases are not independent classification accuracy; marginal intervals are not joint intervals; stability is not construct or simulation validity."
+        "无留出调参或变体挑选，基线和主体使用一致案例与评价指标。",
+        "明确 4 个焦点不是独立分类准确率、marginal CI 不是联合置信区间、统计稳定不是概念或仿真真实性。"
       ]
     },
     {
       "key": "SIM-01",
-      "title": "[M5][P2] Verify spatial evidence and implement local defensive-transition simulation",
-      "milestone": "M5 - Local behavioral validation",
+      "title": "[M5][P2] 验证空间数据并实现局部防守转换仿真",
+      "milestone": "M5 · 局部行为验证",
       "priority": "P2",
       "rqs": [
         "RQ5"
@@ -386,27 +386,27 @@
         "MODEL-02"
       ],
       "anchor": "m5-local-simulation-p2",
-      "goal": "Conditionally test whether supported controls reproduce observed short-horizon behavior.",
+      "goal": "在具备证据的条件下检验参数能否驱动接近观测行为的短时战术机制。",
       "tasks": [
-        "Audit actual Metrica/SkillCorner/TacSIm files, terms, trajectory quality, and cohorts; separate method-development samples from named-coach validation.",
-        "Define 5-10 second post-loss states, player capabilities, opponent policy, movement/tasks, and calibrate identifiable controls.",
-        "Compare held-out movement direction and occupancy against retreat-to-shape; report parameter-response checks separately."
+        "核查 Metrica/SkillCorner/TacSIm 等实际文件、许可、轨迹质量与数据群体；区分方法开发样本和具名教练验证样本。",
+        "定义丢球后 5–10 秒状态、球员能力、对手规则与运动/任务机制，并校准可识别控制。",
+        "加入 retreat-to-shape baseline，使用训练/留出轨迹比较移动方向与空间占用，并单独做参数响应检查。"
       ],
       "outputs": [
-        "Reproducible scenario code/configuration and trajectory inventory",
+        "可复现局部仿真代码、配置、轨迹覆盖记录",
         "reports/simulation_metrics.csv",
-        "Animation and validation/limitation record"
+        "短动画与验证/证据限制说明"
       ],
       "accept": [
-        "Actual mechanisms, fixed conditions, and independent trajectory comparisons support claims; plausible animation alone does not.",
-        "Missing evidence or unfinished work leaves RQ5 explicitly unanswered; do not fabricate estimates or assign anonymous samples to famous coaches."
+        "有实际机制、固定初始条件与独立轨迹评价，不能仅凭合理动画声称验证。",
+        "若证据不足或尚未完成，记录未回答的 RQ5 和缺失条件；不虚构估计或将匿名样本归到名帅。"
       ],
-      "notes": "This retains the frozen proposal's evidence-conditional extension scope. Priority indicates research dependencies and does not lower validation standards."
+      "notes": "保留冻结提案的条件性扩展身份。P2 表示研究层次与依赖，不能以工作量为由降低验证标准。"
     },
     {
       "key": "DELIV-01",
-      "title": "[M4][P0] Deliver reproducible software, RQ report, attribution audit, and presentation",
-      "milestone": "M4 - Reproduction and final deliverables",
+      "title": "[M4][P0] 完成可复现软件、RQ 报告、引用审计与展示",
+      "milestone": "M4 · 复现与最终成果",
       "priority": "P0",
       "rqs": [
         "RQ1",
@@ -422,24 +422,24 @@
         "EVAL-03"
       ],
       "anchor": "m4-reproduction-report-and-video-p0",
-      "goal": "Deliver a verifiable record of the actual model, algorithms, findings, and limitations.",
+      "goal": "将实际完成的模型、算法和证据组织成可复查的课程交付物。",
       "tasks": [
-        "Document a full fixed-input-to-output workflow with dependencies, versions, checksums, split, and seed; reproduce from a clean environment.",
-        "Report RQ1-4 methods, comparisons, results, uncertainty, and limitations, adding RQ5 if attempted.",
-        "Complete rq_evidence and provenance appendices; audit claims/citations/locators, explain proposal deviations, and disclose AI use.",
-        "Produce/check the five-minute presentation, report layout/audio, submission version/cutoff, and retain submission evidence."
+        "提供从固定输入到所有最终输出的一套运行命令，记录依赖、版本、校验值、划分与种子，并从干净环境复现。",
+        "按 RQ1–4 汇报模型、方法、比较、结果、不确定性和局限；RQ5 如开展则如实加入。",
+        "填充 rq_evidence 与来源附录，审查主张/引用/材料定位，解释偏离冻结提案的决策并披露 AI 使用。",
+        "完成五分钟视频、版面/音频检查、提交版本和准确截止时间核对，保留提交记录。"
       ],
       "outputs": [
         "reports/rq_evidence.csv",
         "reports/final_report.pdf",
-        "Reproducible software and working README commands",
-        "Five-minute presentation and version/submission record"
+        "可复现软件与 README 命令",
+        "五分钟视频、最终版本 tag 与提交记录"
       ],
       "accept": [
-        "Every core RQ has actual evidence or an explicit unanswered component; saved scripts generate consistent figures and numbers.",
-        "Deliver implemented clustering, comparisons, ablations, and parameter specification; do not describe plans, searches, or future work as results."
+        "全部核心 RQ 有真实结果或明确未回答项，数值/图表由保存脚本生成且相互一致。",
+        "层次聚类、方法比较、特征消融与参数规范均有实际交付；不得把计划、检索或未来工作写成结果。"
       ],
-      "notes": "Include CASE-02 and SIM-01 findings when available; unfinished extensions must not obscure core gaps."
+      "notes": "CASE-02 扩展和 SIM-01 若有成果应纳入，但不以未完成扩展掩盖核心缺口。"
     }
   ]
 }
