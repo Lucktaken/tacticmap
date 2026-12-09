@@ -7,6 +7,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 README = """# tacticmap
 
+**Review status:** Main was restored to its pre-merge contents through [rollback #16](https://github.com/Lucktaken/tacticmap/pull/16). The implementation is now in [draft PR #17](https://github.com/Lucktaken/tacticmap/pull/17), awaiting explicit author approval. Do not merge or enable auto-merge before that approval. Research artifacts and data remain preserved.
+
 An evidence-grounded model of football tactical styles across coaches and seasons. SI 671 individual project by Yifei Xu.
 
 The project connects attributed tactical concepts to 16 observable match indicators, fits hierarchical style models, compares 12 coaching spells, and implements a two-control defensive-transition movement model. The ultimate objective is executable football tactics. The delivered learned model is descriptive; no learned coach-to-controller transfer is established.
@@ -120,6 +122,8 @@ Raw provider files are not committed. Respect StatsBomb research/noncommercial a
 """
 
 TODO = """# tacticmap implementation TODO
+
+**Review status:** Main was restored to its pre-merge contents through [rollback #16](https://github.com/Lucktaken/tacticmap/pull/16). The implementation is now in [draft PR #17](https://github.com/Lucktaken/tacticmap/pull/17), awaiting explicit author approval. Do not merge or enable auto-merge before that approval. Research artifacts and data remain preserved.
 
 Owner: Yifei Xu. Research release: December 9, 2026 (America/New_York). The syllabus gives December 11 as the hard deadline; exact Canvas cutoff and submission receipt remain unverified. The proposal DOCX, PDF and extracted text remain frozen. This file records implementation corrections and actual evidence, including uncertain results.
 

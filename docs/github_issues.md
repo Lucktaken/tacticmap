@@ -1,6 +1,6 @@
 # GitHub issue map
 
-Created and verified on 2026-12-09. Research outcomes and evidence links are recorded in each issue and PR #15. Issues 1-13 close through the implementation PR; issue 14 retains the unverified course submission step. Dependencies below are issue-body prerequisites; they do not impose a single serial workflow. See [TODO](../TODO.md), [model contract](model_contract.md), and [machine-readable work packages](issue_plan.json).
+Created on 2026-12-09. The implementation merge was reverted through #16 at the author's request. Issues 1-13 and their milestones are reopened for review in [draft PR #17](https://github.com/Lucktaken/tacticmap/pull/17). Issue 14 also retains the unverified course-submission step. No further merge is authorized without explicit author approval. Dependencies below remain the research work-package prerequisites.
 
 | Work package | GitHub issue | Priority | Milestone | RQs | Prerequisites |
 |---|---|---|---|---|---|

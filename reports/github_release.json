@@ -1,8 +1,8 @@
 {
-  "stage": "pre_merge_verified",
+  "stage": "awaiting_author_review_after_rollback",
   "repository": "Lucktaken/tacticmap",
   "pull_request": "https://github.com/Lucktaken/tacticmap/pull/15",
-  "pr_ready_for_review": true,
+  "pr_ready_for_review": false,
   "research_tag": "tacticmap-research-v1",
   "tag_target": "5209caaed528733bae67e1c7d5dc24e399bceca7",
   "artifact_commit": "5209caaed528733bae67e1c7d5dc24e399bceca7",
@@ -20,5 +20,10 @@
   "frozen_proposal_language_dependency_checks": "passed",
   "issue_evidence_records_updated": 14,
   "course_submission": "not performed; exact Canvas cutoff and author review unverified",
-  "merge_status": "Use the live PR as authoritative; this receipt records successful pre-merge research release checks."
+  "merge_status": "The original PR15 merge was reverted. Main is restored to its pre-merge tree. Draft PR17 must remain unmerged until explicit author approval. Prior tag, CI and numerical results are preserved historical research evidence, not author acceptance.",
+  "review_pr": "https://github.com/Lucktaken/tacticmap/pull/17",
+  "review_pr_draft": true,
+  "auto_merge": false,
+  "author_approval_required": true,
+  "rollback_pr": "https://github.com/Lucktaken/tacticmap/pull/16"
 }

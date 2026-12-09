@@ -1,5 +1,7 @@
 # tacticmap implementation TODO
 
+**Review status:** Main was restored to its pre-merge contents through [rollback #16](https://github.com/Lucktaken/tacticmap/pull/16). The implementation is now in [draft PR #17](https://github.com/Lucktaken/tacticmap/pull/17), awaiting explicit author approval. Do not merge or enable auto-merge before that approval. Research artifacts and data remain preserved.
+
 Owner: Yifei Xu. Research release: December 9, 2026 (America/New_York). The syllabus gives December 11 as the hard deadline; exact Canvas cutoff and submission receipt remain unverified. The proposal DOCX, PDF and extracted text remain frozen. This file records implementation corrections and actual evidence, including uncertain results.
 
 ## Modeling objective and intended outputs

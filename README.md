@@ -1,5 +1,7 @@
 # tacticmap
 
+**Review status:** Main was restored to its pre-merge contents through [rollback #16](https://github.com/Lucktaken/tacticmap/pull/16). The implementation is now in [draft PR #17](https://github.com/Lucktaken/tacticmap/pull/17), awaiting explicit author approval. Do not merge or enable auto-merge before that approval. Research artifacts and data remain preserved.
+
 An evidence-grounded model of football tactical styles across coaches and seasons. SI 671 individual project by Yifei Xu.
 
 The project connects attributed tactical concepts to 16 observable match indicators, fits hierarchical style models, compares 12 coaching spells, and implements a two-control defensive-transition movement model. The ultimate objective is executable football tactics. The delivered learned model is descriptive; no learned coach-to-controller transfer is established.
