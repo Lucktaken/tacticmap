@@ -1,56 +1,55 @@
 # tacticmap
 
-An evidence-grounded model of football tactical styles across coaches and seasons. SI 671 individual project by Yifei Xu.
+Modeling Football Tactical Styles Across Coaches and Seasons
 
-The project connects attributed tactical concepts to 16 observable match indicators, fits hierarchical style models, compares 12 coaching spells, and implements a two-control defensive-transition movement model. The ultimate objective is executable football tactics. The delivered learned model is descriptive; no learned coach-to-controller transfer is established.
+SI 671 individual project by Yifei Xu. The ultimate objective is an evidence-grounded, parameterized model of football tactics that can support football-game behavior. The course project builds a descriptive model from match events, compares coaching spells, and specifies how supported tactical parameters relate to behavior. A four-quadrant view summarizes the representation; executable short-horizon simulation depends on suitable spatial evidence.
 
-## Research release
+## Current status
 
-Implementation and review: [PR #15](https://github.com/Lucktaken/tacticmap/pull/15). The proposal DOCX/PDF/text remain frozen. [TODO](TODO.md) records completed work, evidence boundaries and remaining course administration.
+The repository contains the frozen proposal, an implementation checklist, proposed settings, and an initial evidence audit. The [research review](docs/evidence_review_zh.md) records 22 sources and their reading/provenance limits. Original-material verification, data acquisition, feature extraction, and experiments are pending. Checkboxes in [TODO.md](TODO.md) record actual progress. Main indicators require the material and prior-work review in M0A before interpretation.
 
-- [Final report](reports/final_report.pdf): questions, related work, data, methods, results and limitations.
-- [Five-minute video](reports/project_presentation.mp4), [captions](reports/presentation_captions.srt), [narration script](reports/presentation_script.md).
-- [RQ evidence map](reports/rq_evidence.csv), [24-source catalog](data/reference_catalog.csv), [decision log](docs/method_decisions.md).
-- [Reproduction guide](docs/reproduction.md), [issue map](docs/github_issues.md), [model contract](docs/model_contract.md).
+## Research questions
 
-## Findings
+The main question is how match data and documented tactical concepts can support an interpretable, parameterized model of football tactics across coaches and seasons. The frozen proposal is unpacked into four core RQs and one conditional extension:
 
-The event analysis covers 1,096 provider-match records, 1,032 distinct fixtures and 3,065,879 provider events. Sixty-four World Cup fixtures are shared between Wyscout and StatsBomb. Only five of 16 indicators pass the declared parity screen, so each provider retains a separate reference league. Fourteen unknown-coach target appearances are excluded from named profiles.
+1. Which documented attacking and defensive tendencies can be represented by interpretable, measurable parameters?
+2. What tactical style structure does hierarchical clustering reveal, and how does it relate to the attributed four-quadrant framework?
+3. Which tendencies persist or change across a coach's spells and among coaches with documented professional ties?
+4. How stable and discriminative is the fitted representation on unseen matches, relative to a possession-share/forward-pass-share baseline?
+5. If suitable spatial data are available, can supported parameters drive a short defensive-transition model that resembles observed behavior?
 
-Both full Ward hierarchical models select two groups. All four focal quadrant cases are uncertain under the declared interval rule. Full-feature held-out profile identification is 0.75 for each provider, compared with baseline 0.75 (Wyscout) and 0.625 (StatsBomb). Paired intervals cross zero; superiority is not established. Group mixtures summarize styles but lose fine profile identity. Same-coach and documented professional-tie comparisons are descriptive and confounded by squad, competition and era.
+Material-led interpretation defines concepts and constrains claims. Implemented and evaluated hierarchical clustering supplies the principal data-mining component. The core analysis includes match-level holdouts, uncertainty intervals, and sensitivity checks. See the [RQ/method/evaluation plan](TODO.md#research-questions-and-data-mining-contribution) for outputs and scope.
 
-The anonymous tracking extension uses 82 training and 71 held-out continuous five-second segments. Calibrated movement ADE is 5.084 m, versus 6.368 m for fixed retreat and 5.585 m for constant velocity. Its paired ADE advantage over constant velocity is uncertain; occupancy does not improve over that baseline. The 56-entry specification contains proposed controls, not 56 estimated coach parameters; only two run in this calibrated prototype.
+## Repository guide
 
-## Run
+| Path | Contents |
+|---|---|
+| [TODO.md](TODO.md) | Work packages, dependencies, acceptance criteria, and December 9 to 11 schedule |
+| [docs/model_contract.md](docs/model_contract.md) | Model inputs, fitted objects, inference, outputs, comparisons and validation boundaries |
+| [docs/method_decisions.md](docs/method_decisions.md) | Dated implementation decisions and deviations from the frozen proposal |
+| [docs/evidence_review_zh.md](docs/evidence_review_zh.md) | Chinese audit of principal materials, prior findings, data boundaries, and implementation implications |
+| [data/reference_catalog.csv](data/reference_catalog.csv) | Source IDs, findings, actual reading status, uses, and limitations |
+| [docs/references.bib](docs/references.bib) | Importable bibliography for the 22 cataloged sources; review status is retained |
+| [data/claim_evidence.csv](data/claim_evidence.csv) | Initial claim ledger, unsupported equivalences, and required follow-up evidence |
+| [SI671_Project_Proposal.docx](SI671_Project_Proposal.docx) | Latest local proposal with the author's name |
+| [SI671_Project_Proposal.pdf](SI671_Project_Proposal.pdf) | Existing proposal PDF |
+| [docs/proposal.md](docs/proposal.md) | Searchable text extracted from the DOCX at initialization |
+| [configs/analysis.json](configs/analysis.json) | Proposed thresholds, split policy, and analysis settings |
+| [data/source_manifest.csv](data/source_manifest.csv) | Candidate coaching spells and data audit status |
+| [data/feature_dictionary.csv](data/feature_dictionary.csv) | Sixteen proposed observable features and their definitions |
+| [tactical_parameters_v0.json](tactical_parameters_v0.json) | Earlier simulation parameter design with unestimated values |
+| [tactical_model_design_zh.md](tactical_model_design_zh.md) | Earlier exploratory design notes |
 
-From the repository root with Python 3.12, create and activate a virtual environment. For the tested versions:
+The proposal defines the frozen proposed scope; TODO records subsequent implementation reviews and deviations. Existing numerical settings and the earlier design notes are proposed choices pending evidence review. The simulation dictionary records proposed controls and evidence requirements. Estimated coach profiles will be stored separately when experiments produce them.
 
-```text
-python -m pip install -r requirements-tested.txt
-python -m pip install -e ".[dev]"
-tacticmap acquire --backup-root ../research_backups/tacticmap-data
-tacticmap acquire-tracking --backup-root ../research_backups/tacticmap-data
-tacticmap build
-tacticmap audit
-tacticmap train
-tacticmap evaluate
-tacticmap analyze
-tacticmap simulate
-tacticmap plot
-tacticmap report
-python -m pytest -q
-python scripts/check_repo.py
-tacticmap backup --backup-root ../research_backups/tacticmap-data
-```
+## Reproduction plan
 
-Source acquisition is resumable and checksum-verified. A fresh reproduction root should have no old evaluation lock; existing locks intentionally reject changed models/inputs. Do not tune the frozen protocol using held-out outcomes. Full instructions, inference and restoration are in [docs/reproduction.md](docs/reproduction.md).
+The implementation will provide a sequence of commands for downloading data, normalizing events, building features, fitting profiles, evaluating held-out matches, and exporting figures. The exact commands and dependency versions will be documented here as each stage becomes runnable.
 
-Raw data, intermediate events and environments are ignored by Git. Small result tables, figures, report and video are versioned. Important data have a SHA-256-verified backup in a separate persistent local tree; this same-drive copy is not offsite protection. Colab was not required.
+Downloaded raw data, processed event tables, environment files, and temporary outputs are ignored by Git. The download manifest will record source versions, checksums, retrieval dates, and applicable terms. Small final summary tables and figures can be committed under `reports/` after review.
 
-## Attribution and interpretation
+## Attribution
 
-The principal conceptual source is the indexed repost of the framework attributed to Angry Paul. Recording metadata were verified, but original authorship, speech content and timestamps remain unverified; inaccessible audio was not bypassed. The framework supplies provisional hypotheses. The source catalog records actual reading scope, including reviewed methods and metadata-only leads.
+The four-quadrant idea is attributed to the commentator Angry Paul through the repost cited in the proposal. His articles and videos are the principal materials for interpreting the framework. The [source audit](docs/evidence_review_zh.md) distinguishes this attribution from verified original publication: recording metadata has been checked, but speech content and timestamps remain pending. Research papers supply comparison methods and prior findings; event datasets supply empirical observations. Each source's scope and each dataset's citation and distribution requirements must be recorded before use or redistribution.
 
-Wyscout/Figshare, Hudl StatsBomb Open Data and Metrica Sports sample data are acknowledged in the report and manifests. Raw files are not redistributed. StatsBomb research/noncommercial and brand terms apply; relevant figures include its logo. See [assets/README.md](assets/README.md).
-
-OpenAI ChatGPT/Codex assisted with planning, sources, code, analysis and writing. The sequence pilot was AI-assisted event-log inspection, not expert video coding. The video uses standard synthetic English narration. Yifei Xu is the author responsible for reviewing the submission.
+OpenAI ChatGPT and Codex assisted with project planning, proposal drafting, and repository preparation. The project author reviews the work and is responsible for the submitted material.

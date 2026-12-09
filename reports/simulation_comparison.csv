@@ -1,9 +1,0 @@
-metric,baseline,segments,mean_calibrated_minus_baseline,low,high,interval_scope
-ade_m,retreat_to_shape,71,-1.2842567918002477,-1.5115764208704336,-1.0692739273722178,paired segment bootstrap conditional on held-out game 2
-ade_m,constant_velocity,71,-0.5018455777324737,-1.042636486820437,0.07390873705691735,paired segment bootstrap conditional on held-out game 2
-fde_m,retreat_to_shape,71,-0.38367398328920627,-0.5700030796303902,-0.1981717000300139,paired segment bootstrap conditional on held-out game 2
-fde_m,constant_velocity,71,-3.174313579966084,-4.409174318335418,-1.863128632449245,paired segment bootstrap conditional on held-out game 2
-direction_cosine,retreat_to_shape,71,0.002633420689228559,-0.01907662994952272,0.024431987628219364,paired segment bootstrap conditional on held-out game 2
-direction_cosine,constant_velocity,71,0.11584287694904903,-0.06422325579536105,0.28580992530295407,paired segment bootstrap conditional on held-out game 2
-occupancy_js_distance,retreat_to_shape,71,-0.023786514740644197,-0.03476243921581208,-0.0126770094846191,paired segment bootstrap conditional on held-out game 2
-occupancy_js_distance,constant_velocity,71,0.006519406536640217,-0.01687997535459547,0.029178139724597926,paired segment bootstrap conditional on held-out game 2

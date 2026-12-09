@@ -1,8 +1,0 @@
-{
-  "eligible_profiles": 12,
-  "focal_proxy_outcomes": {
-    "uncertain": 4
-  },
-  "bootstraps": 2000,
-  "inference": "Descriptive support under specified proxies; no global theory validation, causal coach identification, or simulation claim."
-}

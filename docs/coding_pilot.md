@@ -1,7 +1,0 @@
-# Training sequence pilot
-
-Sixteen distinct sequences from eight early England fixtures were selected by structural category, with at most two cases per fixture. All precede the chronological training cutoff. Selection deliberately covers boundary conditions rather than estimating their prevalence. The exported private source snippets remain in artifacts/pilot_sequences.json; the published analysis record is reports/pilot_coding.csv.
-
-AI-assisted event-log inspection covered quick and slow progression, high-origin recoveries, disputed duels, restarts, goals and period boundaries. Review of the first version exposed two consequential ambiguities: interception touches can simply deflect out, and unannotated central kickoffs should not be counted as ordinary passes. The revised implementation requires follow-up control for interception touches and flags inferred central kickoffs. Regression tests cover both cases.
-
-A second inspection after rule revision checked the resulting sequence examples. This is a within-process engineering review by the same AI-assisted reviewer, with access to earlier observations. It is not inter-rater reliability, an independent holdout, a human expert evaluation, or complete video coding. No agreement percentage is presented. The source snippets cannot reveal collective pressing intent or off-ball defensive shape. This pilot supports the consistency of observable rules while leaving broader tactical construct validity provisional.
