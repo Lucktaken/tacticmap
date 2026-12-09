@@ -43,6 +43,7 @@ def provider_parity(root: Path, table: pd.DataFrame) -> pd.DataFrame:
 def coverage(root: Path, table: pd.DataFrame) -> pd.DataFrame:
     declared = json.loads((root / "configs/cohorts.json").read_text(encoding="utf-8"))["profiles"]
     all_rows = table[table.context == "all"]
+    all_rows[["provider", "match_id", "date", "competition_season", "team", "coach", "split"]].to_csv(root / "data/coach_spells.csv", index=False)
     rows = []
     for spec in declared:
         selected = all_rows[(all_rows.provider == spec["provider"]) & (all_rows.competition_season == spec["competition_season"]) & (all_rows.team == spec["team"]) & (all_rows.coach == spec["coach"])]

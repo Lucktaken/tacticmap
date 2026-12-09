@@ -1,0 +1,22 @@
+{
+  "review_date": "2026-12-09",
+  "reviewer": "OpenAI Codex visual inspection",
+  "report": {
+    "pages_rendered": 13,
+    "renderer": "Poppler pdftoppm, 1100px page scale",
+    "pages_inspected": [1,2,3,4,5,6,7,8,9,10,11,12,13],
+    "checks": ["Pagination and margins", "No orphan overflow pages", "Tables and figure captions", "Scientific units and uncertainty", "Provenance appendix and source access"],
+    "result": "Passed after compacting the feature table, limiting focal results to the declared four cases, balancing references, and resizing the simulation figure."
+  },
+  "figures": {
+    "inspected": ["quadrants", "provider_parity", "cluster_selection", "cluster_heatmap", "holdout_stability", "style_evolution", "profile_comparison", "simulation_fidelity"],
+    "correction": "Separated the adjacent Guardiola 2009 and Alonso 2023 labels; preserved all numerical values."
+  },
+  "video": {
+    "decoded_scene_frames_inspected": 8,
+    "resolution": "1280x720",
+    "result": "All scene titles, figures, footer attribution and numbering present without clipping.",
+    "audio_check": "Full AAC decode and nonzero waveform RMS for all eight narrated scenes; no claim of an independent human listening review."
+  },
+  "scope": "Layout/media review, not independent expert tactical validation or author approval."
+}

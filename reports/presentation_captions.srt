@@ -1,0 +1,195 @@
+1
+00:00:00,990 --> 00:00:05,373
+Football tactics are often described through famous coaches and broad schools.
+
+2
+00:00:06,363 --> 00:00:11,746
+My project asks how those descriptions can become an interpretable model grounded in match evidence.
+
+3
+00:00:12,736 --> 00:00:16,845
+The starting point is a four quadrant framework attributed to Angry Paul.
+
+4
+00:00:17,835 --> 00:00:23,558
+Its original provenance is still incomplete, so I treat it as a source of provisional hypotheses.
+
+5
+00:00:24,548 --> 00:00:34,010
+The project connects documented concepts to observable indicators, discovers match styles with hierarchical clustering, and explores a limited executable movement model.
+
+6
+00:00:36,016 --> 00:00:42,094
+The event analysis includes Wyscout and StatsBomb records, with twelve eligible coaching spell profiles.
+
+7
+00:00:43,110 --> 00:00:47,028
+Sixty four World Cup fixtures are covered by both providers.
+
+8
+00:00:48,044 --> 00:00:52,288
+That overlap lets me check whether the same indicators agree across sources.
+
+9
+00:00:53,303 --> 00:00:57,037
+Only five of sixteen pass the declared comparability screen.
+
+10
+00:00:58,053 --> 00:01:01,671
+I therefore retain separate provider reference populations.
+
+11
+00:01:02,687 --> 00:01:07,016
+Unknown coach identities are excluded from named profiles rather than guessed.
+
+12
+00:01:08,031 --> 00:01:13,984
+The data include multiple Guardiola, Wenger and Klopp seasons, plus Alonso at Leverkusen.
+
+13
+00:01:15,368 --> 00:01:21,287
+Each team match has sixteen interpretable features describing progression, passing and defensive activity.
+
+14
+00:01:21,655 --> 00:01:25,784
+Fixtures are split chronologically, keeping both teams together.
+
+15
+00:01:26,152 --> 00:01:29,341
+Imputation and scaling use training data only.
+
+16
+00:01:29,710 --> 00:01:35,998
+Ward hierarchical clustering evaluates two through six groups, using silhouette and refitted bootstrap stability.
+
+17
+00:01:36,367 --> 00:01:38,341
+K means is the comparator.
+
+18
+00:01:38,709 --> 00:01:41,893
+Both full hierarchical models select two groups.
+
+19
+00:01:42,262 --> 00:01:48,565
+Saved training medoids assign new matches, with a fixed distance threshold that flags unsupported observations.
+
+20
+00:01:48,933 --> 00:01:54,632
+These groups summarize observed ball use; they are not automatically the four named tactical schools.
+
+21
+00:01:55,579 --> 00:02:02,597
+For evaluation, each held out coaching spell profile is ranked against the eligible training profiles from the same provider.
+
+22
+00:02:03,176 --> 00:02:08,855
+Full feature profiles achieve top one identification of seventy five percent in both datasets.
+
+23
+00:02:09,434 --> 00:02:16,417
+The simple possession and forward pass baseline matches that result in Wyscout and reaches sixty two point five percent in StatsBomb.
+
+24
+00:02:16,996 --> 00:02:20,305
+Paired bootstrap intervals for the differences cross zero.
+
+25
+00:02:20,884 --> 00:02:24,153
+The evidence therefore does not establish superiority.
+
+26
+00:02:24,732 --> 00:02:29,421
+Distributions over just two learned groups also lose detailed profile identity.
+
+27
+00:02:30,695 --> 00:02:35,588
+The quadrant view combines a quick transition index with recorded defensive activity height.
+
+28
+00:02:36,283 --> 00:02:39,527
+The cutoffs come from the training league and remain fixed.
+
+29
+00:02:40,222 --> 00:02:46,730
+All four focal cases are uncertain under the declared rule requiring both marginal intervals to stay on their expected sides.
+
+30
+00:02:47,425 --> 00:02:50,199
+Every attacking interval crosses the boundary.
+
+31
+00:02:50,894 --> 00:02:58,027
+Klopp shows higher recorded defensive activity, but that does not identify the whole defensive line or establish the full quadrant.
+
+32
+00:02:58,722 --> 00:03:04,305
+This result motivates better construct validation rather than moving the cutoffs to fit the expected story.
+
+33
+00:03:06,136 --> 00:03:15,209
+The historical analysis includes Wenger across Arsenal seasons and Guardiola compared with Alonso, whose professional connection at Bayern is documented by UEFA.
+
+34
+00:03:16,345 --> 00:03:20,039
+All sixteen feature differences and their uncertainty are exported.
+
+35
+00:03:21,176 --> 00:03:27,524
+Wenger's later sample has fewer long passes and more passes per possession, but many differences remain uncertain.
+
+36
+00:03:28,660 --> 00:03:32,519
+Squad, era, opponent and competition are confounded.
+
+37
+00:03:33,655 --> 00:03:38,639
+Historical observations also often fall outside the reference model's training support.
+
+38
+00:03:39,775 --> 00:03:43,864
+Similarity cannot establish that a coach inherited a tactical system.
+
+39
+00:03:46,604 --> 00:03:50,197
+The behavioral extension uses two anonymous Metrica games.
+
+40
+00:03:51,801 --> 00:03:56,564
+A small defensive transition model controls pursuit duration and recovery urgency.
+
+41
+00:03:58,168 --> 00:04:04,011
+It is calibrated on eighty two continuous training segments and tested on seventy one segments from another game.
+
+42
+00:04:05,615 --> 00:04:14,257
+Average displacement error is five point zero eight meters, compared with six point three seven for fixed retreat and five point five nine for constant velocity.
+
+43
+00:04:15,861 --> 00:04:21,224
+The paired advantage over constant velocity remains uncertain, and occupancy is not better.
+
+44
+00:04:22,828 --> 00:04:28,396
+This validates a restricted movement mechanism, not famous coach presets or a full match engine.
+
+45
+00:04:30,741 --> 00:04:38,609
+The repository saves source versions, checksums, splits, configurations, fitted models and numerical results.
+
+46
+00:04:39,351 --> 00:04:42,589
+Important data have persistent verified backups.
+
+47
+00:04:43,331 --> 00:04:51,579
+The remaining scientific gaps are authenticated original commentary, expert tactical validation and tracking from known coaches across repeated games.
+
+48
+00:04:52,320 --> 00:04:55,314
+This walkthrough uses synthetic English narration.
+
+49
+00:04:56,055 --> 00:04:59,259
+All conclusions should be read within those evidence limits.

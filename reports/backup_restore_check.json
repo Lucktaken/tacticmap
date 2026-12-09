@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "restored_files": 1438,
+  "verified_bytes": 2218618348,
+  "manifest_sha256": "97a82721f7b62d6f09b73ea180858d8124ff917e955bd82f44d2bb5d58df2210",
+  "procedure": "Restore into a previously absent destination; verify source and target SHA-256 for every copied file; refuse differing existing files.",
+  "tested_snapshot": "artifacts/restore_manifest_tested.json, preserved locally",
+  "backup_location": "../research_backups/tacticmap-data",
+  "scope": "Same-drive persistent copy; no offsite protection claim."
+}

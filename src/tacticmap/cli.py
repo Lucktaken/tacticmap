@@ -6,7 +6,7 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser(description="Evidence-led tactical style mining")
-    parser.add_argument("command", choices=["acquire", "acquire-tracking", "build", "audit", "train", "evaluate", "analyze", "simulate", "plot", "backup", "restore", "predict"])
+    parser.add_argument("command", choices=["acquire", "acquire-tracking", "build", "audit", "train", "evaluate", "analyze", "simulate", "plot", "report", "backup", "restore", "predict"])
     parser.add_argument("--root", type=Path, default=Path("."))
     parser.add_argument("--backup-root", type=Path)
     parser.add_argument("--providers", nargs="+", default=["wyscout", "statsbomb"])
@@ -58,7 +58,10 @@ def main():
         import json
         import pandas as pd
         from .model import assign
-        models = json.loads((root / "artifacts/model/models.json").read_text(encoding="utf-8"))
+        fitted_path = root / "artifacts/model/models.json"
+        if not fitted_path.exists():
+            fitted_path = root / "models/fitted_models.json"
+        models = json.loads(fitted_path.read_text(encoding="utf-8"))
         data = pd.read_parquet(args.input) if args.input.suffix == ".parquet" else pd.read_csv(args.input)
         if "provider" in data and not data.provider.eq(args.provider).all():
             parser.error("Input provider does not match the selected model; do not mix providers")
@@ -78,6 +81,9 @@ def main():
         path.parent.mkdir(parents=True, exist_ok=True)
         output.to_csv(path, index=False)
         print(f"Saved {len(output)} predictions with support flags to {path}")
+    elif args.command == "report":
+        from .report import render_report
+        render_report(root)
     elif args.command == "plot":
         import os
         os.environ.setdefault("MPLCONFIGDIR", str(root / "artifacts/matplotlib-cache"))

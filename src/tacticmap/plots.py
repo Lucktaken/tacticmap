@@ -139,7 +139,8 @@ def render_figures(root: Path):
         for i, (_, row) in enumerate(r.iterrows()):
             ax.scatter(row.transition_index, row.defensive_index, s=35, c=COLORS[i % 4])
             label = row.coach.split()[-1] + " " + row.id.rsplit("_", 1)[-1]
-            ax.annotate(label, (row.transition_index, row.defensive_index), xytext=(4, 4 + (i % 2) * 6), textcoords="offset points", fontsize=7)
+            offset = {"guardiola_barcelona_2009": (4, -16), "alonso_leverkusen_2023": (4, 10)}.get(row.id, (4, 4 + (i % 2) * 6))
+            ax.annotate(label, (row.transition_index, row.defensive_index), xytext=offset, textcoords="offset points", fontsize=7)
         if provider == "statsbomb":
             pep = r[r.coach.eq("Pep Guardiola")].sort_values("id")
             ax.plot(pep.transition_index, pep.defensive_index, color=COLORS[0], alpha=.35, lw=1)

@@ -1,0 +1,7 @@
+match_id,team_id,team,provider,candidate_cluster,prototype_distance,within_training_support,style_group
+wy_2499719,1609,Arsenal,wyscout,1,2.8730387301283264,True,1
+wy_2499719,1631,Leicester City,wyscout,0,3.7363256754108245,True,0
+wy_2499720,1651,Brighton & Hove Albion,wyscout,0,5.384320274575875,True,0
+wy_2499720,1625,Manchester City,wyscout,1,5.181922017061674,True,1
+wy_2499721,1646,Burnley,wyscout,0,4.574347895862934,True,0
+wy_2499721,1610,Chelsea,wyscout,1,3.109270013894063,True,1
