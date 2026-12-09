@@ -203,8 +203,8 @@ Evidence: coach relations, `reports/core_case_comparison.csv`, `context_checks.c
 - [x] Produce the five-minute narrated English walkthrough, captions, script and timing receipt.
 - [x] Complete independent clean-clone numerical reproduction: 4384 feature rows, 12 core tables and byte-identical fitted JSON; see reproduction receipt.
 - [x] Complete 13-page visual review, full 300.02-second video decode/audio checks and verified restore of 1438 files; see delivery and backup/restore receipts.
-- [ ] Push final branch, verify CI, update issue evidence and mark PR ready.
-- [ ] Tag and verify the research release on GitHub.
+- [x] Push final branch, verify both CI workflows, update 14 issue evidence records and mark PR ready; final merge is recorded by PR #15.
+- [x] Tag and verify tacticmap-research-v1 at research-artifact commit 5209caa; remote annotated tag and target checked.
 - [ ] Verify Canvas cutoff/fields, submit author-reviewed artifacts and retain actual receipt.
 
 The last item is course administration. No Canvas submission or human authorship review is claimed without observed evidence.

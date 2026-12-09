@@ -48,7 +48,7 @@
       "tasks": [
         "Read methods actually reused, prioritizing R02/R06/R08/R09/R10; extract samples, variables, findings, locators, and limitations.",
         "Complete concept-behavior-field-formula-alternative-explanation-validation mappings for the 16 candidates and the full parameter dictionary.",
-        "On training sequences from DATA-02, pilot contextual coding including failed pressure, slow progressions, and ambiguous cases; recode a subset after a delay.",
+        "Inspect and reinspect training-only structural event boundaries after rule correction; record slow progressions and ambiguous control. Failed pressure intent is unavailable from sparse event logs; do not invent labels or independent reliability.",
         "Record the ten-second window, weights, and median thresholds as our decisions unless an exact source establishes them."
       ],
       "outputs": [
@@ -78,8 +78,7 @@
       "tasks": [
         "Retrieve official England 2017/18 events, matches, teams, players, coaches, and tag definitions.",
         "Record URLs, retrieval dates, versions, sizes, SHA-256, terms, and a repeatable download/cache command.",
-        "Reconcile the 380-match inventory, focal teams, per-match coaches, coaching changes, missing fields, duplicates, and exclusions.",
-        "Record the actual course submission cutoff separately from the long-term research backlog."
+        "Reconcile the 380-match inventory, focal teams, per-match coaches, coaching changes, missing fields, duplicates, and exclusions."
       ],
       "outputs": [
         "data/download_manifest.json",
@@ -113,7 +112,7 @@
       ],
       "outputs": [
         "Event adapters and possession implementation in src/tacticmap/",
-        "data/interim/events.parquet",
+        "data/interim/{provider}/*.parquet (private per-match cache)",
         "Sequence inspection and exclusion logs"
       ],
       "accept": [

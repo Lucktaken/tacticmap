@@ -1,6 +1,6 @@
 # GitHub issue map
 
-Created and verified on 2026-12-09. Open issues track planned work, not completed research. Dependencies below are issue-body prerequisites; they do not impose a single serial workflow. See [TODO](../TODO.md), [model contract](model_contract.md), and [machine-readable work packages](issue_plan.json).
+Created and verified on 2026-12-09. Research outcomes and evidence links are recorded in each issue and PR #15. Issues 1-13 close through the implementation PR; issue 14 retains the unverified course submission step. Dependencies below are issue-body prerequisites; they do not impose a single serial workflow. See [TODO](../TODO.md), [model contract](model_contract.md), and [machine-readable work packages](issue_plan.json).
 
 | Work package | GitHub issue | Priority | Milestone | RQs | Prerequisites |
 |---|---|---|---|---|---|
