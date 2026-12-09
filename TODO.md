@@ -2,6 +2,10 @@
 
 Owner is Yifei Xu. This plan starts on December 9, 2026 in America/New_York and works toward the December 11 final deliverable date in the syllabus. The exact Canvas submission time must be checked. The November schedule in the proposal is the original plan. All unchecked items below remain pending.
 
+## Execution and issue tracking
+
+Use the [GitHub issue map](docs/github_issues.md) for the 14 work packages, six milestones, priorities, RQs and prerequisites. All GitHub-facing text is English. Implementation proceeds through a feature branch and pull request; attach actual checks and evidence before marking tasks complete. Preserve important raw data and results in persistent local storage with versioned manifests and SHA-256 verification; any Colab session is a compute environment rather than the sole data store.
+
 ## Modeling objective and intended outputs
 
 The ultimate objective is an evidence-grounded, parameterized model of football tactics that can support executable behavior in a football game. Material review, style measurement, and coach comparisons supply definitions and constraints for that model. The four-quadrant view is an interpretable summary of the richer representation.
@@ -33,7 +37,7 @@ Course basis: `SI_671_Syllabus_F26.pdf`, section 5.1.5, page 5, describes develo
 
 ## Evidence-led scope and frozen proposal
 
-The proposal is frozen. Leave its DOCX, PDF, and `docs/proposal.md` unchanged. Record implementation corrections here first and explain material deviations in the final report. The [evidence review](docs/evidence_review_zh.md) records the December 9 audit; the [reference catalog](data/reference_catalog.csv) distinguishes actual reading from metadata-only leads.
+The proposal is frozen. Leave its DOCX, PDF, and `docs/proposal.md` unchanged. Record implementation corrections here first and explain material deviations in the final report. The [evidence review](docs/evidence_review.md) records the December 9 audit; the [reference catalog](data/reference_catalog.csv) distinguishes actual reading from metadata-only leads.
 
 Angry Paul's articles and videos are the principal materials for interpreting his framework. Research papers supply prior findings and methods, and actual match records supply empirical evidence. Build claims from those materials and preserve disagreements. A proposed index or simulation control is our operational choice until its source, observable meaning, and limitations are documented.
 
@@ -72,7 +76,7 @@ These are coordination estimates, not quality thresholds or completed work. M0A 
 
 ## M0A Principal materials and prior research P0
 
-Depends on M0. Required before interpreting M2 axes or locking coach expectations. M1 acquisition can proceed independently. Outputs are `data/reference_catalog.csv`, `docs/references.bib`, `docs/evidence_review_zh.md`, `data/claim_evidence.csv`, and, after actual review, `data/material_codes.csv` and `docs/method_decisions.md`.
+Depends on M0. Required before interpreting M2 axes or locking coach expectations. M1 acquisition can proceed independently. Outputs are `data/reference_catalog.csv`, `docs/references.bib`, `docs/evidence_review.md`, `data/claim_evidence.csv`, and, after actual review, `data/material_codes.csv` and `docs/method_decisions.md`.
 
 - [x] Complete a first-pass search and register 22 sources with reading status, relevant findings, limitations, and follow-up needs: three principal-material leads, thirteen research works, four data sources, and two FIFA materials. This does not mark full papers or video contents as reviewed.
 - [x] Audit the four existing proposal references and identify unsupported equivalences and unverified method choices in the evidence review and initial claim ledger.
@@ -237,7 +241,7 @@ Start after the core model definitions and parameter evidence are established an
 5. `Add match features and frozen training splits`
 6. `Fit tactical indices and produce quadrant profiles`
 7. `Evaluate holdouts uncertainty and sensitivity`
-8. `Add historical comparisons and clustering`
+8. `Add core historical comparisons and behavioral parameter specification`
 9. `Complete report video materials and reproduction guide`
 
 Each later commit should record the evidence for any newly completed checklist items.
@@ -247,7 +251,7 @@ Each later commit should record the evidence for any newly completed checklist i
 | Date in Eastern Time | Work completed | Evidence |
 |---|---|---|
 | 2026-12-09 | Repository preparation and planning | Proposal files, README, TODO, configuration, and inventories in the initial revision |
-| 2026-12-09 | First-pass evidence and literature audit; implementation plan now requires principal-material provenance and construct checks | `docs/evidence_review_zh.md`, 22-source catalog, bibliography, initial claim ledger, and M0A. Video contents, full-paper method extraction, and data downloads remain pending. Proposal remains frozen. |
+| 2026-12-09 | First-pass evidence and literature audit; implementation plan now requires principal-material provenance and construct checks | `docs/evidence_review.md`, 22-source catalog, bibliography, initial claim ledger, and M0A. Video contents, full-paper method extraction, and data downloads remain pending. Proposal remains frozen. |
 | 2026-12-09 | Clarified the ultimate football-tactics modeling objective and its connection to course deliverables | Modeling objective above and M0A/M2/M4 tasks connect concepts, states/actions, parameter effects, fitted profiles, and validation. Full-match execution remains a later goal; proposal unchanged. |
 | 2026-12-09 | Decomposed the frozen proposal into four core RQs and a conditional behavioral RQ; made the implemented mining model an explicit core deliverable | RQ/method/evaluation table, M3 fitted-clustering outputs, and M4 RQ reporting; checked syllabus section 5.1.5 and distinguished the local draft rubric. Proposal unchanged. |
 | 2026-12-09 | Tightened the model contract, algorithm comparisons and validation layers; promoted minimum RQ3 cases to P0 | `docs/model_contract.md`, `docs/method_decisions.md`, M3 comparison/ablation tasks and RQ3 core acceptance. No experiments completed; proposal unchanged. |

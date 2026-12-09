@@ -6,7 +6,7 @@ SI 671 individual project by Yifei Xu. The ultimate objective is an evidence-gro
 
 ## Current status
 
-The repository contains the frozen proposal, an implementation checklist, proposed settings, and an initial evidence audit. The [research review](docs/evidence_review_zh.md) records 22 sources and their reading/provenance limits. Original-material verification, data acquisition, feature extraction, and experiments are pending. Checkboxes in [TODO.md](TODO.md) record actual progress. Main indicators require the material and prior-work review in M0A before interpretation.
+The repository contains the frozen proposal, an implementation checklist, proposed settings, and an initial evidence audit. The [research review](docs/evidence_review.md) records 22 sources and their reading/provenance limits. Original-material verification, data acquisition, feature extraction, and experiments are pending. Checkboxes in [TODO.md](TODO.md) record actual progress. Main indicators require the material and prior-work review in M0A before interpretation.
 
 ## Research questions
 
@@ -25,9 +25,10 @@ Material-led interpretation defines concepts and constrains claims. Implemented 
 | Path | Contents |
 |---|---|
 | [TODO.md](TODO.md) | Work packages, dependencies, acceptance criteria, and December 9 to 11 schedule |
+| [docs/github_issues.md](docs/github_issues.md) | Live issue links, milestones, RQs, priorities and dependencies |
 | [docs/model_contract.md](docs/model_contract.md) | Model inputs, fitted objects, inference, outputs, comparisons and validation boundaries |
 | [docs/method_decisions.md](docs/method_decisions.md) | Dated implementation decisions and deviations from the frozen proposal |
-| [docs/evidence_review_zh.md](docs/evidence_review_zh.md) | Chinese audit of principal materials, prior findings, data boundaries, and implementation implications |
+| [docs/evidence_review.md](docs/evidence_review.md) | Audit of principal materials, prior findings, data boundaries, and implementation implications |
 | [data/reference_catalog.csv](data/reference_catalog.csv) | Source IDs, findings, actual reading status, uses, and limitations |
 | [docs/references.bib](docs/references.bib) | Importable bibliography for the 22 cataloged sources; review status is retained |
 | [data/claim_evidence.csv](data/claim_evidence.csv) | Initial claim ledger, unsupported equivalences, and required follow-up evidence |
@@ -38,7 +39,7 @@ Material-led interpretation defines concepts and constrains claims. Implemented 
 | [data/source_manifest.csv](data/source_manifest.csv) | Candidate coaching spells and data audit status |
 | [data/feature_dictionary.csv](data/feature_dictionary.csv) | Sixteen proposed observable features and their definitions |
 | [tactical_parameters_v0.json](tactical_parameters_v0.json) | Earlier simulation parameter design with unestimated values |
-| [tactical_model_design_zh.md](tactical_model_design_zh.md) | Earlier exploratory design notes |
+| [tactical_model_design.md](tactical_model_design.md) | Earlier exploratory design notes |
 
 The proposal defines the frozen proposed scope; TODO records subsequent implementation reviews and deviations. Existing numerical settings and the earlier design notes are proposed choices pending evidence review. The simulation dictionary records proposed controls and evidence requirements. Estimated coach profiles will be stored separately when experiments produce them.
 
@@ -50,6 +51,6 @@ Downloaded raw data, processed event tables, environment files, and temporary ou
 
 ## Attribution
 
-The four-quadrant idea is attributed to the commentator Angry Paul through the repost cited in the proposal. His articles and videos are the principal materials for interpreting the framework. The [source audit](docs/evidence_review_zh.md) distinguishes this attribution from verified original publication: recording metadata has been checked, but speech content and timestamps remain pending. Research papers supply comparison methods and prior findings; event datasets supply empirical observations. Each source's scope and each dataset's citation and distribution requirements must be recorded before use or redistribution.
+The four-quadrant idea is attributed to the commentator Angry Paul through the repost cited in the proposal. His articles and videos are the principal materials for interpreting the framework. The [source audit](docs/evidence_review.md) distinguishes this attribution from verified original publication: recording metadata has been checked, but speech content and timestamps remain pending. Research papers supply comparison methods and prior findings; event datasets supply empirical observations. Each source's scope and each dataset's citation and distribution requirements must be recorded before use or redistribution.
 
 OpenAI ChatGPT and Codex assisted with project planning, proposal drafting, and repository preparation. The project author reviews the work and is responsible for the submitted material.
