@@ -1,0 +1,13 @@
+id,provider,competition_season,team,coach,role,matches,training_matches,heldout_matches,eligible,first_date,last_date
+guardiola_city_2017,wyscout,England_2017/2018,Manchester City,Pep Guardiola,focal_quadrant,38,27,11,True,2017-08-12,2018-05-13
+klopp_liverpool_2017,wyscout,England_2017/2018,Liverpool,Jurgen Klopp,focal_quadrant,35,24,11,True,2017-08-12,2018-05-13
+mourinho_united_2017,wyscout,England_2017/2018,Manchester United,Jose Mourinho,focal_quadrant,36,24,12,True,2017-08-13,2018-05-13
+wenger_arsenal_2017,wyscout,England_2017/2018,Arsenal,Arsene Wenger,focal_quadrant,35,25,10,True,2017-08-11,2018-05-13
+guardiola_barcelona_2008,statsbomb,La Liga_2008/2009,Barcelona,Pep Guardiola,cross_spell,29,20,9,True,2008-08-31,2009-05-10
+guardiola_barcelona_2009,statsbomb,La Liga_2009/2010,Barcelona,Pep Guardiola,cross_spell,34,23,11,True,2009-09-12,2010-05-16
+guardiola_barcelona_2010,statsbomb,La Liga_2010/2011,Barcelona,Pep Guardiola,core_relation_comparison,32,23,9,True,2010-08-29,2011-05-11
+guardiola_barcelona_2011,statsbomb,La Liga_2011/2012,Barcelona,Pep Guardiola,cross_spell,37,25,12,True,2011-08-29,2012-05-12
+wenger_arsenal_2003,statsbomb,Premier League_2003/2004,Arsenal,Arsene Wenger,core_cross_spell,36,25,11,True,2003-08-16,2004-05-15
+wenger_arsenal_2015,statsbomb,Premier League_2015/2016,Arsenal,Arsene Wenger,core_cross_spell,38,26,12,True,2015-08-09,2016-05-15
+klopp_liverpool_2015,statsbomb,Premier League_2015/2016,Liverpool,Jurgen Klopp,cross_spell,30,18,12,True,2015-10-17,2016-05-15
+alonso_leverkusen_2023,statsbomb,1. Bundesliga_2023/2024,Bayer Leverkusen,Xabi Alonso,core_relation_comparison,34,23,11,True,2023-08-19,2024-05-18
