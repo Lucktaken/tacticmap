@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
+import numbers
 import os
 import shutil
 import time
@@ -26,9 +28,21 @@ def sha256(path: Path) -> str:
 
 
 def write_json(path: Path, value: object) -> None:
+    def clean(obj):
+        if isinstance(obj, dict):
+            return {str(k): clean(v) for k, v in obj.items()}
+        if isinstance(obj, (list, tuple)):
+            return [clean(v) for v in obj]
+        if isinstance(obj, bool):
+            return obj
+        if isinstance(obj, numbers.Integral):
+            return int(obj)
+        if isinstance(obj, numbers.Real):
+            return float(obj) if math.isfinite(obj) else None
+        return obj
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_name(path.name + ".partial")
-    temp.write_text(json.dumps(value, ensure_ascii=True, indent=2) + "\n", encoding="utf-8")
+    temp.write_text(json.dumps(clean(value), ensure_ascii=True, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     os.replace(temp, path)
 
 

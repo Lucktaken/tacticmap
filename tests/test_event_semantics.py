@@ -105,3 +105,38 @@ def test_delayed_keeper_copy_does_not_duplicate_an_already_recorded_goal():
                                wy(2, 20, 2, 9, 91, x=10, tags=(101,))], meta)
     assert meta["score_matches"] and frame.goal.sum() == 1
     assert frame.goal_inferred.sum() == 0
+
+
+def test_plain_touch_is_not_assumed_to_be_a_controlled_recovery():
+    events = [wy(1, 0, 1), wy(2, 1, 2, 7, 72, x=95, tags=()), wy(3, 3, 1)]
+    frame, possessions = reconstruct(normalize_wyscout(events, metadata()))
+    assert len(possessions) == 1 and not possessions[0]["recovery"]
+    assert not frame.loc[frame.source_event_id.eq("2"), "controlled"].item()
+
+
+def test_center_kickoff_is_excluded_and_flagged_without_a_false_recovery():
+    frame, possessions = reconstruct(normalize_wyscout([wy(1, 0, 1, x=50), wy(2, 3, 1, x=40)], metadata()))
+    assert frame.loc[0, "restart_inferred"] and not frame.loc[0, "open_play"]
+    assert frame.loc[1, "open_play"] and not possessions[0]["recovery"]
+
+
+def test_direct_free_kick_rebound_remains_in_set_piece_possession():
+    meta = metadata("statsbomb")
+    base = {"period": 1, "team": {"id": 1}, "location": [100, 40]}
+    events = [{**base, "id": "a", "index": 1, "timestamp": "00:00:01.000", "type": {"name": "Shot"},
+               "shot": {"type": {"name": "Free Kick"}, "outcome": {"name": "Saved"}}},
+              {**base, "id": "b", "index": 2, "timestamp": "00:00:03.000", "type": {"name": "Shot"},
+               "shot": {"type": {"name": "Open Play"}, "outcome": {"name": "Saved"}}}]
+    frame, possessions = reconstruct(normalize_statsbomb(events, meta))
+    assert possessions[0]["set_piece"] and not frame.open_play.any()
+
+
+def test_interception_deflection_out_is_not_control_but_followup_pass_confirms_it():
+    deflection = [wy(1, 0, 1), wy(2, 1, 2, 7, 72, x=94, tags=(1401,)), wy(3, 2, 1, 5, 50, tags=())]
+    frame, possessions = reconstruct(normalize_wyscout(deflection, metadata()))
+    assert not frame.loc[frame.source_event_id.eq("2"), "controlled"].item()
+    assert len(possessions) == 1
+    confirmed = [wy(1, 0, 1), wy(2, 1, 2, 7, 72, x=40, tags=(1401,)), wy(3, 3, 2)]
+    frame, possessions = reconstruct(normalize_wyscout(confirmed, metadata()))
+    assert frame.loc[frame.source_event_id.eq("2"), "controlled"].item()
+    assert possessions[1]["recovery"] and possessions[1]["start"] == 1

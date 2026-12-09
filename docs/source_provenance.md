@@ -10,3 +10,5 @@ Reviewed on 2026-12-09. The project uses the framework attributed to Angry Paul 
 The seven coded entries record only the available textual version and include the unresolved original-source and season-applicability gaps. The primary conceptual material remains the attributed framework. Empirical analysis tests observable proxies and does not promote unverified source attribution or tactical intent into ground truth.
 
 This provenance gap is a reportable limitation. Work on observable event models can proceed with this qualification; claims to have validated the complete original theory or watched uncaptained recordings cannot be made. A later verified original should be added with exact paragraph/timestamp locators and a version comparison.
+
+The public recording metadata exposed audio-stream metadata, but the actual CDN request returned HTTP 403. Automated transcription therefore did not run. This restriction was not bypassed, and no transcript or speech timestamps are claimed. The available indexed text remains the provisional conceptual source.

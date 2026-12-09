@@ -2,7 +2,7 @@ import zipfile
 
 import pytest
 
-from tacticmap.storage import backup_file, download, extract_checked, sha256
+from tacticmap.storage import backup_file, download, extract_checked, sha256, write_json
 
 
 def test_download_detects_modified_cache(tmp_path):
@@ -36,3 +36,10 @@ def test_backup_verifies_and_restores_changed_destination(tmp_path):
     (backup / source.name).write_text("corrupted", encoding="utf-8")
     backup_file(source, root, backup)
     assert sha256(backup / source.name) == record["sha256"] == sha256(source)
+
+
+def test_missing_numeric_values_are_standard_json_null(tmp_path):
+    import json
+    path = tmp_path / "stats.json"
+    write_json(path, {"a": float("nan"), "b": [float("inf")]})
+    assert json.loads(path.read_text(encoding="utf-8")) == {"a": None, "b": [None]}

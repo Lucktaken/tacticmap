@@ -9,6 +9,8 @@
   "long_pass_threshold_m": 30.0,
   "wide_pitch_bands_normalized_y": [20, 80],
   "controlled_interval_cap_seconds": 10.0,
+  "wyscout_touch_control": "plain touches do not establish control; interception touches require the next deliberate controlled action by the same team before any restart/stoppage/period break; an accurate touch can directly establish control",
+  "kickoff_inference": "Wyscout first controlled post-goal or period pass near the center is a flagged inferred kickoff; other ambiguous starts are not relabeled",
   "third_entry_rule": "at most one observed controlled-location entry per possession",
   "set_piece_rule": "exclude entire corner/free-kick/penalty possession; exclude only restart action for throw-ins and goal kicks",
   "coordinate_rule": "both providers already use acting-team attacking direction; normalize scales without halftime reflection",

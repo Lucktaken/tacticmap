@@ -13,13 +13,28 @@ def reconstruct(frame: pd.DataFrame, gap_cap: float = 10.0) -> tuple[pd.DataFram
     previous_period = None
     live_owner = None
     set_piece = False
+    awaiting_kickoff = True
     for i, row in enumerate(rows):
+        row["restart_inferred"] = False
         if row["period"] != previous_period:
+            if active:
+                active["closed_by"] = "period_end"
             active = None
             live_owner = None
             set_piece = False
             previous_period = row["period"]
+            awaiting_kickoff = True
+        if row["controlled"] and awaiting_kickoff:
+            if (not row["restart"] and row["kind"] == "pass" and row["provider"] == "wyscout" and
+                    45 <= row["x"] <= 55 and 40 <= row["y"] <= 60):
+                row["restart"] = True
+                row["restart_type"] = "kick_off"
+                row["restart_inferred"] = True
+            awaiting_kickoff = False
         if row["restart"]:
+            if active:
+                active["closed_by"] = "restart"
+                active["end"] = row["clock"]
             active = None
             live_owner = None
             set_piece = row["restart_type"] in ["corner", "free_kick", "penalty"]
@@ -57,5 +72,8 @@ def reconstruct(frame: pd.DataFrame, gap_cap: float = 10.0) -> tuple[pd.DataFram
             active = None
             live_owner = None
             set_piece = False
+            awaiting_kickoff = bool(row["goal"])
+    if active:
+        active["closed_by"] = "period_end"
     result = pd.DataFrame(rows)
     return result, possessions

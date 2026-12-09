@@ -6,7 +6,7 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser(description="Evidence-led tactical style mining")
-    parser.add_argument("command", choices=["acquire", "build", "audit", "train"])
+    parser.add_argument("command", choices=["acquire", "build", "audit", "train", "evaluate", "simulate"])
     parser.add_argument("--root", type=Path, default=Path("."))
     parser.add_argument("--backup-root", type=Path)
     parser.add_argument("--providers", nargs="+", default=["wyscout", "statsbomb"])
@@ -29,6 +29,12 @@ def main():
     elif args.command == "train":
         from .model import train_all
         train_all(root)
+    elif args.command == "evaluate":
+        from .evaluate import evaluate
+        print(evaluate(root))
+    elif args.command == "simulate":
+        from .simulation import run_simulation
+        run_simulation(root)
 
 
 if __name__ == "__main__":

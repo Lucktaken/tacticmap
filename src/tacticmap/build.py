@@ -13,7 +13,7 @@ from .features import sufficient_statistics
 from .possessions import reconstruct
 from .storage import write_json
 
-BUILD_VERSION = {"wyscout": "0.1.4", "statsbomb": "0.1.2"}
+BUILD_VERSION = {"wyscout": "0.1.7", "statsbomb": "0.1.5"}
 
 
 def build(root: Path, providers: tuple[str, ...] = ("wyscout", "statsbomb")) -> pd.DataFrame:
@@ -44,6 +44,7 @@ def build(root: Path, providers: tuple[str, ...] = ("wyscout", "statsbomb")) -> 
              "possessions": len(possessions), "recoveries": sum(p["recovery"] for p in possessions),
              "clock_monotonic": bool(frame.clock.is_monotonic_increasing), "score_matches": metadata["score_matches"],
              "inferred_score_events": int(frame.get("goal_inferred", pd.Series(False, index=frame.index)).sum()),
+             "inferred_kickoffs": int(frame.restart_inferred.sum()),
              "source_score": ":".join(str(v["final_score"]) for v in metadata["teams"].values()),
              "reconstructed_score": ":".join(str(metadata["reconstructed_score"][t]) for t in metadata["teams"])}
         metadata.update(build_version=BUILD_VERSION[provider], quality=q)

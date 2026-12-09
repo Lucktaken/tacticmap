@@ -6,7 +6,7 @@ SI 671 individual project by Yifei Xu. The ultimate objective is an evidence-gro
 
 ## Current status
 
-The repository contains the frozen proposal, an implementation checklist, proposed settings, and an initial evidence audit. The [research review](docs/evidence_review.md) records 22 sources and their reading/provenance limits. Original-material verification, data acquisition, feature extraction, and experiments are pending. Checkboxes in [TODO.md](TODO.md) record actual progress. Main indicators require the material and prior-work review in M0A before interpretation.
+Implementation is in progress through [PR #15](https://github.com/Lucktaken/tacticmap/pull/15). Official Wyscout inputs, 652 StatsBomb event files, and two anonymous Metrica tracking games have been downloaded and checksum-backed up. Adapters, controlled-possession reconstruction, feature generation, training/evaluation code, and a scoped movement prototype are implemented. Full data rebuilding and the main mining experiments are underway. The source catalog distinguishes reviewed material from metadata-only leads; original-framework provenance remains limited. Checkboxes in [TODO.md](TODO.md) record actual progress.
 
 ## Research questions
 
@@ -45,7 +45,18 @@ The proposal defines the frozen proposed scope; TODO records subsequent implemen
 
 ## Reproduction plan
 
-The implementation will provide a sequence of commands for downloading data, normalizing events, building features, fitting profiles, evaluating held-out matches, and exporting figures. The exact commands and dependency versions will be documented here as each stage becomes runnable.
+Current commands, from the repository root with Python 3.12:
+
+```text
+python -m pip install -e ".[dev]"
+tacticmap acquire --backup-root ../research_backups/tacticmap-data
+tacticmap build
+tacticmap audit
+tacticmap train
+tacticmap evaluate
+```
+
+Run source/construct review and declare protocol decisions before `train`, then freeze models before `evaluate`. Acquisition and normalization have been exercised; the main training/evaluation stages are implemented and still being verified. `requirements-tested.txt` records the local tested environment. The separate `simulate` command requires the Metrica tracking inputs; a public acquisition entry point and final end-to-end reproduction instructions are being completed.
 
 Downloaded raw data, processed event tables, environment files, and temporary outputs are ignored by Git. The download manifest will record source versions, checksums, retrieval dates, and applicable terms. Small final summary tables and figures can be committed under `reports/` after review.
 

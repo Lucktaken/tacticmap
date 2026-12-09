@@ -99,9 +99,9 @@ Acceptance requires traceable material claims for the framework used, a source-a
 
 Depends on M0. Planned outputs are `data/source_manifest.csv`, `data/download_manifest.json`, `data/coach_spells.csv`, `data/interim/events.parquet`, and `reports/data_quality.csv`.
 
-- [ ] Create a Python environment and a small dependency file for pandas, NumPy, SciPy, scikit-learn, matplotlib, PyArrow, and the chosen downloader. Record the tested versions after the first successful run.
-- [ ] Download Wyscout's 2017/18 England events, matches, teams, players, coaches, and event tag definitions. Locate the official dataset through the paper and record the final download URLs.
-- [ ] Cache each download and record source URL, retrieval time, file size, SHA-256, license or terms, and dataset version. Implement retries and skip files whose checksum already matches.
+- [x] Create a Python environment and a small dependency file for pandas, NumPy, SciPy, scikit-learn, matplotlib, PyArrow, and the chosen downloader. Record the tested versions after the first successful run.
+- [x] Download Wyscout's 2017/18 England events, matches, teams, players, coaches, and event tag definitions. Locate the official dataset through the paper and record the final download URLs.
+- [x] Cache each download and record source URL, retrieval time, file size, SHA-256, license or terms, and dataset version. Implement retries and skip files whose checksum already matches.
 - [ ] Build a list of all available league matches and identify Manchester City, Liverpool, Manchester United, and Arsenal using stable IDs.
 - [ ] Verify the coach for each match and coaching dates. Split a season at any change of coach.
 - [ ] Count usable matches by team and coaching spell, periods covered, missing coordinates, missing tags, duplicates, and excluded records.
@@ -255,3 +255,4 @@ Each later commit should record the evidence for any newly completed checklist i
 | 2026-12-09 | Clarified the ultimate football-tactics modeling objective and its connection to course deliverables | Modeling objective above and M0A/M2/M4 tasks connect concepts, states/actions, parameter effects, fitted profiles, and validation. Full-match execution remains a later goal; proposal unchanged. |
 | 2026-12-09 | Decomposed the frozen proposal into four core RQs and a conditional behavioral RQ; made the implemented mining model an explicit core deliverable | RQ/method/evaluation table, M3 fitted-clustering outputs, and M4 RQ reporting; checked syllabus section 5.1.5 and distinguished the local draft rubric. Proposal unchanged. |
 | 2026-12-09 | Tightened the model contract, algorithm comparisons and validation layers; promoted minimum RQ3 cases to P0 | `docs/model_contract.md`, `docs/method_decisions.md`, M3 comparison/ablation tasks and RQ3 core acceptance. No experiments completed; proposal unchanged. |
+| 2026-12-09 | Started implementation in PR #15; retrieved and checksum-backed up official event/tracking inputs; inspected training sequences and refined control semantics | 652 StatsBomb event files, seven Wyscout source files, six Metrica event/tracking files; download manifests, source/method records, `reports/pilot_coding.csv`, regression tests. Main model fitting still pending final normalization. |

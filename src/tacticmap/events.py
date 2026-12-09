@@ -135,7 +135,8 @@ def normalize_wyscout(events: list[dict], metadata: dict) -> pd.DataFrame:
             kind = {70: "carry", 71: "clearance", 72: "touch"}.get(sub, "other")
         if restart:
             kind = "shot" if sub in [33, 35] else "pass"
-        controlled = kind in ["pass", "shot", "carry", "touch"] and 1302 not in tags
+        controlled = (kind in ["pass", "shot", "carry"] or
+                      (kind == "touch" and 1801 in tags)) and 1302 not in tags
         goal = ((101 in tags and kind == "shot") or (102 in tags and kind != "keeper"))
         inferred_goal = False
         goal_team_id = ""
@@ -160,6 +161,18 @@ def normalize_wyscout(events: list[dict], metadata: dict) -> pd.DataFrame:
                      "red_card": bool(tags & {1701, 1703}), "defensive": defensive, "tackle": kind_id == 1 and sub == 12,
                      "interception": 1401 in tags, "pressure": False, "counterpress_labeled": False,
                      "native_open_play_shot": kind == "shot" and not restart, "native_possession": -1})
+    # A tagged interception touch may merely deflect the ball out. Confirm it
+    # using the next deliberate controlled action before any break in play.
+    rows.sort(key=lambda r: (r["period"], r["seconds"], r["order"]))
+    for i, row in enumerate(rows):
+        if row["kind"] != "touch" or not row["interception"] or row["controlled"]:
+            continue
+        for following in rows[i + 1:]:
+            if following["period"] != row["period"] or following["restart"] or following["stoppage"]:
+                break
+            if following["controlled"]:
+                row["controlled"] = following["team_id"] == row["team_id"]
+                break
     return _finish(rows, metadata)
 
 
@@ -211,10 +224,12 @@ def normalize_statsbomb(events: list[dict], metadata: dict) -> pd.DataFrame:
         time_parts = event["timestamp"].split(":")
         seconds = int(time_parts[0]) * 3600 + int(time_parts[1]) * 60 + float(time_parts[2])
         restart_type = event.get("pass", {}).get("type", {}).get("name", "")
+        if kind == "shot" and sub.get("type", {}).get("name") in ["Free Kick", "Penalty"]:
+            restart_type = sub["type"]["name"]
         restart = restart_type in ["Corner", "Free Kick", "Goal Kick", "Throw-in", "Kick Off"] or (kind == "shot" and sub.get("type", {}).get("name") in ["Free Kick", "Penalty"])
         outcome = sub.get("outcome", {}).get("name", "")
         accurate = (kind == "pass" and not outcome) or (kind == "interception" and outcome in ["Won", "Success", "Success In Play", "Success Out"])
-        controlled = kind in ["pass", "shot", "carry"] or (kind == "recovery" and not sub.get("recovery_failure", False)) or (kind == "interception" and accurate)
+        controlled = kind in ["pass", "shot", "carry"] or (kind == "recovery" and not sub.get("recovery_failure", False)) or (kind == "interception" and outcome in ["Won", "Success", "Success In Play"])
         card = event.get("foul_committed", {}).get("card", {}).get("name", event.get("bad_behaviour", {}).get("card", {}).get("name", ""))
         goal = (kind == "shot" and outcome == "Goal") or typ == "Own Goal Against"
         rows.append({"source_event_id": event["id"], "order": event.get("index", order), "period": event["period"], "seconds": seconds,
