@@ -1,0 +1,46 @@
+{
+  "release": "tacticmap-research-v1",
+  "research_date": "2026-12-09",
+  "base_numerical_commit": "7e5c8cb",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "pyarrow": "26.0.1",
+    "reportlab": "5.1.0",
+    "pytest": "9.2.0",
+    "pypdf": "6.21.4"
+  },
+  "report_pages": 13,
+  "video_duration_seconds": 300.02,
+  "video_full_decode": "passed",
+  "audio_rms_per_scene": [
+    0.08568621494338818,
+    0.08467066207260836,
+    0.09277480566607567,
+    0.09280717863166109,
+    0.08993919283015296,
+    0.08826026553543227,
+    0.08716876175032984,
+    0.0881413048183502
+  ],
+  "fitted_export_matches_evaluation_lock": true,
+  "artifact_sha256": {
+    "reports/final_report.pdf": "e469f612c017a79217e4d64820efbfd2d78b40df146198bb3664b15946f3342e",
+    "reports/project_presentation.mp4": "4b079eb0b54680e03b983c69535a282a52101576edb8b3eb1b74f5065537957c",
+    "reports/presentation_captions.srt": "c6e782efb239c48194516170ddaa589c361520295bbfbc8c459f236f58c1f6c4",
+    "models/fitted_models.json": "b2e0f2401175f62120d9b2949c3443fbbb80178bf27110fc2cf052e0fd46ee8b",
+    "configs/model_protocol.json": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544",
+    "configs/cohorts.json": "ea8dc7d7074197bbea102676763cc09fbb950f1bdcfa6547eeb9b985d1bf4beb",
+    "configs/simulation_protocol.json": "c14daca8af1bd8786c6a429a03995b84bce7789d493bc6042f51dbe0100ee2ab"
+  },
+  "source_manifests": {
+    "download_manifest.json": "5b48b2ac6946bf068d6a00993db97ed0dff163ca2b30d953447d7c300726b508",
+    "statsbomb_download_manifest.json": "09846fa41854f7ba32649719d7f0f7e24c65db12583334cf75a929bccc64200d",
+    "tracking_download_manifest.json": "5634321d3eb75ec0b34ccdfa2e926d957fab43f201821c7e23707ad1de10d3c7"
+  },
+  "course_submission": "not performed; exact Canvas cutoff and author review unverified",
+  "visual_inspection": "See reports/visual_review.json; automated checks do not replace page/frame inspection."
+}

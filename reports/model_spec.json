@@ -1,0 +1,874 @@
+{
+  "status": "fitted_on_training_only_evaluation_reported_separately",
+  "protocol": {
+    "status": "declared_before_model_fitting_and_holdout_inspection",
+    "seed": 671,
+    "training_fraction": 0.7,
+    "training_feature_coverage": 0.8,
+    "minimum_observed_feature_fraction": 0.8,
+    "minimum_defensive_events": 5,
+    "forward_pass_tolerance_normalized_x": 1.0,
+    "long_pass_threshold_m": 30.0,
+    "wide_pitch_bands_normalized_y": [
+      20,
+      80
+    ],
+    "controlled_interval_cap_seconds": 10.0,
+    "opponent_context_minimum_prior_matches": 3,
+    "opponent_context_strong_threshold_ppg": 1.5,
+    "wyscout_touch_control": "plain touches do not establish control; interception touches require the next deliberate controlled action by the same team before any restart/stoppage/period break; an accurate touch can directly establish control",
+    "kickoff_inference": "Wyscout first controlled post-goal or period pass near the center is a flagged inferred kickoff; other ambiguous starts are not relabeled",
+    "third_entry_rule": "at most one observed controlled-location entry per possession",
+    "set_piece_rule": "exclude entire corner/free-kick/penalty possession; exclude only restart action for throw-ins and goal kicks",
+    "coordinate_rule": "both providers already use acting-team attacking direction; normalize scales without halftime reflection",
+    "references": {
+      "wyscout": "England_2017/2018",
+      "statsbomb": "Premier League_2015/2016"
+    },
+    "clustering": {
+      "primary": "ward_euclidean",
+      "comparator": "kmeans_euclidean",
+      "kmeans_n_init": 20,
+      "candidate_groups": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minimum_group_size": 5,
+      "training_pipeline_bootstraps": 30,
+      "selection": "highest training silhouette among feasible groups; within 0.01 prefer higher median full-pipeline prototype-assignment ARI, then fewer groups",
+      "assignment": "nearest training medoid in fitted standardized space",
+      "rejection_distance_quantile": 0.99,
+      "rejection_threshold": "training nearest-medoid distance quantile, never tuned on holdout",
+      "rejection_reporting": "report out-of-support flags and both all-eligible and accepted-only results; never silently discard failures"
+    },
+    "ablations": [
+      "attack_progression",
+      "passing",
+      "defense"
+    ],
+    "holdout_bootstraps": 2000,
+    "provider_parity": {
+      "cohort": "2018 World Cup common matches",
+      "minimum_paired_team_matches": 60,
+      "minimum_spearman": 0.7,
+      "maximum_median_bias_in_wyscout_training_sd": 0.25,
+      "interpretation": "engineering screening criteria, not universal equivalence tests; common multi-feature reference requires every retained feature to pass"
+    },
+    "interpretation": "Source-led candidate definitions and explicit engineering choices, not established tactical laws. Null results are retained. No model has been fitted at protocol creation."
+  },
+  "sources": {
+    "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544",
+    "cohorts_sha256": "ea8dc7d7074197bbea102676763cc09fbb950f1bdcfa6547eeb9b985d1bf4beb"
+  },
+  "models": {
+    "wyscout": {
+      "reference": "England_2017/2018",
+      "axis_reference": {
+        "components": [
+          "quick_progression_rate",
+          "transition_shot_share"
+        ],
+        "means": [
+          0.12574237380875924,
+          0.332930668170264
+        ],
+        "scale": [
+          0.04879512250488778,
+          0.21040027867889138
+        ],
+        "transition_cutoff": 0.0007398096752105621,
+        "defense_cutoff": 31.5
+      },
+      "variants": {
+        "full_hierarchical": {
+          "algorithm": "hierarchical",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "quick_progression_rate",
+              "transition_shot_share",
+              "defensive_activity_height",
+              "possession_share",
+              "forward_pass_share",
+              "long_pass_share",
+              "pass_completion_rate",
+              "passes_per_possession",
+              "progression_speed",
+              "ball_use_width",
+              "wide_pass_share",
+              "attacking_third_entry_rate",
+              "shots_per_100_possessions",
+              "high_defensive_action_share",
+              "quick_recovery_rate",
+              "recovery_to_shot_rate"
+            ],
+            "medians": [
+              0.12,
+              0.3333333333333333,
+              31.5,
+              0.5,
+              0.6118651085756348,
+              0.18818981200727714,
+              0.8136233248173547,
+              3.263247863247863,
+              1.2260485865083535,
+              79.0,
+              0.43312158443962623,
+              20.554346434515423,
+              6.61764705882353,
+              0.12543706293706294,
+              0.4595081967213115,
+              0.027460098026894558
+            ],
+            "means": [
+              0.12574237380875924,
+              0.33293369572788106,
+              32.016917293233085,
+              0.5,
+              0.6118289487849313,
+              0.1895616859385444,
+              0.8085895724836802,
+              3.537040006237425,
+              1.2375970836900014,
+              78.34473684210525,
+              0.42934154952447656,
+              21.690240507608877,
+              7.395546170726278,
+              0.1324327129224201,
+              0.4640691810381771,
+              0.03135364355715629
+            ],
+            "scale": [
+              0.04879512250488778,
+              0.2096078106562227,
+              5.903651180738602,
+              0.11861921836921199,
+              0.03667602026261326,
+              0.0471220084190393,
+              0.056740708386739544,
+              1.2835568276501126,
+              0.502582430308234,
+              4.737745423475729,
+              0.060983850734129055,
+              8.394070458775907,
+              3.9292790467081344,
+              0.05508490589321125,
+              0.10329150278116005,
+              0.02232232345417089
+            ]
+          },
+          "prototype_match_ids": [
+            "wy_2499789",
+            "wy_2499946"
+          ],
+          "prototype_team_ids": [
+            "1623",
+            "1624"
+          ],
+          "rejection_distance": 6.219002558168466,
+          "training_assignment_fidelity": 0.924812030075188,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        },
+        "full_kmeans": {
+          "algorithm": "kmeans",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "quick_progression_rate",
+              "transition_shot_share",
+              "defensive_activity_height",
+              "possession_share",
+              "forward_pass_share",
+              "long_pass_share",
+              "pass_completion_rate",
+              "passes_per_possession",
+              "progression_speed",
+              "ball_use_width",
+              "wide_pass_share",
+              "attacking_third_entry_rate",
+              "shots_per_100_possessions",
+              "high_defensive_action_share",
+              "quick_recovery_rate",
+              "recovery_to_shot_rate"
+            ],
+            "medians": [
+              0.12,
+              0.3333333333333333,
+              31.5,
+              0.5,
+              0.6118651085756348,
+              0.18818981200727714,
+              0.8136233248173547,
+              3.263247863247863,
+              1.2260485865083535,
+              79.0,
+              0.43312158443962623,
+              20.554346434515423,
+              6.61764705882353,
+              0.12543706293706294,
+              0.4595081967213115,
+              0.027460098026894558
+            ],
+            "means": [
+              0.12574237380875924,
+              0.33293369572788106,
+              32.016917293233085,
+              0.5,
+              0.6118289487849313,
+              0.1895616859385444,
+              0.8085895724836802,
+              3.537040006237425,
+              1.2375970836900014,
+              78.34473684210525,
+              0.42934154952447656,
+              21.690240507608877,
+              7.395546170726278,
+              0.1324327129224201,
+              0.4640691810381771,
+              0.03135364355715629
+            ],
+            "scale": [
+              0.04879512250488778,
+              0.2096078106562227,
+              5.903651180738602,
+              0.11861921836921199,
+              0.03667602026261326,
+              0.0471220084190393,
+              0.056740708386739544,
+              1.2835568276501126,
+              0.502582430308234,
+              4.737745423475729,
+              0.060983850734129055,
+              8.394070458775907,
+              3.9292790467081344,
+              0.05508490589321125,
+              0.10329150278116005,
+              0.02232232345417089
+            ]
+          },
+          "prototype_match_ids": [
+            "wy_2499789",
+            "wy_2499946"
+          ],
+          "prototype_team_ids": [
+            "1623",
+            "1624"
+          ],
+          "rejection_distance": 6.219002558168466,
+          "training_assignment_fidelity": 0.9492481203007519,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        },
+        "without_attack_progression_hierarchical": {
+          "algorithm": "hierarchical",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "defensive_activity_height",
+              "possession_share",
+              "forward_pass_share",
+              "long_pass_share",
+              "pass_completion_rate",
+              "passes_per_possession",
+              "ball_use_width",
+              "wide_pass_share",
+              "high_defensive_action_share",
+              "quick_recovery_rate"
+            ],
+            "medians": [
+              31.5,
+              0.5,
+              0.6118651085756348,
+              0.18818981200727714,
+              0.8136233248173547,
+              3.263247863247863,
+              79.0,
+              0.43312158443962623,
+              0.12543706293706294,
+              0.4595081967213115
+            ],
+            "means": [
+              32.016917293233085,
+              0.5,
+              0.6118289487849313,
+              0.1895616859385444,
+              0.8085895724836802,
+              3.537040006237425,
+              78.34473684210525,
+              0.42934154952447656,
+              0.1324327129224201,
+              0.4640691810381771
+            ],
+            "scale": [
+              5.903651180738602,
+              0.11861921836921199,
+              0.03667602026261326,
+              0.0471220084190393,
+              0.056740708386739544,
+              1.2835568276501126,
+              4.737745423475729,
+              0.060983850734129055,
+              0.05508490589321125,
+              0.10329150278116005
+            ]
+          },
+          "prototype_match_ids": [
+            "wy_2499761",
+            "wy_2499847"
+          ],
+          "prototype_team_ids": [
+            "1628",
+            "1624"
+          ],
+          "rejection_distance": 5.178073217445789,
+          "training_assignment_fidelity": 0.9285714285714286,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        },
+        "without_passing_hierarchical": {
+          "algorithm": "hierarchical",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "quick_progression_rate",
+              "transition_shot_share",
+              "defensive_activity_height",
+              "progression_speed",
+              "attacking_third_entry_rate",
+              "shots_per_100_possessions",
+              "high_defensive_action_share",
+              "quick_recovery_rate",
+              "recovery_to_shot_rate"
+            ],
+            "medians": [
+              0.12,
+              0.3333333333333333,
+              31.5,
+              1.2260485865083535,
+              20.554346434515423,
+              6.61764705882353,
+              0.12543706293706294,
+              0.4595081967213115,
+              0.027460098026894558
+            ],
+            "means": [
+              0.12574237380875924,
+              0.33293369572788106,
+              32.016917293233085,
+              1.2375970836900014,
+              21.690240507608877,
+              7.395546170726278,
+              0.1324327129224201,
+              0.4640691810381771,
+              0.03135364355715629
+            ],
+            "scale": [
+              0.04879512250488778,
+              0.2096078106562227,
+              5.903651180738602,
+              0.502582430308234,
+              8.394070458775907,
+              3.9292790467081344,
+              0.05508490589321125,
+              0.10329150278116005,
+              0.02232232345417089
+            ]
+          },
+          "prototype_match_ids": [
+            "wy_2499946",
+            "wy_2499969"
+          ],
+          "prototype_team_ids": [
+            "1624",
+            "1639"
+          ],
+          "rejection_distance": 4.864376186540895,
+          "training_assignment_fidelity": 0.9323308270676691,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        },
+        "without_defense_hierarchical": {
+          "algorithm": "hierarchical",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "quick_progression_rate",
+              "transition_shot_share",
+              "possession_share",
+              "forward_pass_share",
+              "long_pass_share",
+              "pass_completion_rate",
+              "passes_per_possession",
+              "progression_speed",
+              "ball_use_width",
+              "wide_pass_share",
+              "attacking_third_entry_rate",
+              "shots_per_100_possessions",
+              "recovery_to_shot_rate"
+            ],
+            "medians": [
+              0.12,
+              0.3333333333333333,
+              0.5,
+              0.6118651085756348,
+              0.18818981200727714,
+              0.8136233248173547,
+              3.263247863247863,
+              1.2260485865083535,
+              79.0,
+              0.43312158443962623,
+              20.554346434515423,
+              6.61764705882353,
+              0.027460098026894558
+            ],
+            "means": [
+              0.12574237380875924,
+              0.33293369572788106,
+              0.5,
+              0.6118289487849313,
+              0.1895616859385444,
+              0.8085895724836802,
+              3.537040006237425,
+              1.2375970836900014,
+              78.34473684210525,
+              0.42934154952447656,
+              21.690240507608877,
+              7.395546170726278,
+              0.03135364355715629
+            ],
+            "scale": [
+              0.04879512250488778,
+              0.2096078106562227,
+              0.11861921836921199,
+              0.03667602026261326,
+              0.0471220084190393,
+              0.056740708386739544,
+              1.2835568276501126,
+              0.502582430308234,
+              4.737745423475729,
+              0.060983850734129055,
+              8.394070458775907,
+              3.9292790467081344,
+              0.02232232345417089
+            ]
+          },
+          "prototype_match_ids": [
+            "wy_2499854",
+            "wy_2499862"
+          ],
+          "prototype_team_ids": [
+            "1627",
+            "1610"
+          ],
+          "rejection_distance": 6.001536489089278,
+          "training_assignment_fidelity": 0.9473684210526315,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        }
+      }
+    },
+    "statsbomb": {
+      "reference": "Premier League_2015/2016",
+      "axis_reference": {
+        "components": [
+          "quick_progression_rate",
+          "transition_shot_share"
+        ],
+        "means": [
+          0.13864231613980613,
+          0.26170114826400287
+        ],
+        "scale": [
+          0.04629804384090459,
+          0.18945664536939083
+        ],
+        "transition_cutoff": -0.03223579369545525,
+        "defense_cutoff": 33.666666666666664
+      },
+      "variants": {
+        "full_hierarchical": {
+          "algorithm": "hierarchical",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "quick_progression_rate",
+              "transition_shot_share",
+              "defensive_activity_height",
+              "possession_share",
+              "forward_pass_share",
+              "long_pass_share",
+              "pass_completion_rate",
+              "passes_per_possession",
+              "progression_speed",
+              "ball_use_width",
+              "wide_pass_share",
+              "attacking_third_entry_rate",
+              "shots_per_100_possessions",
+              "high_defensive_action_share",
+              "quick_recovery_rate",
+              "recovery_to_shot_rate"
+            ],
+            "medians": [
+              0.13259159085320876,
+              0.23076923076923078,
+              33.666666666666664,
+              0.5,
+              0.6241080489022759,
+              0.14268747879199184,
+              0.7677033108325297,
+              3.04063569360358,
+              1.7362004655191678,
+              78.46249999999999,
+              0.4113006882826105,
+              23.553323768531804,
+              6.666666666666667,
+              0.09375,
+              0.5142857142857142,
+              0.021505376344086023
+            ],
+            "means": [
+              0.13864231613980613,
+              0.26170114826400287,
+              34.237468671679196,
+              0.5,
+              0.6255163525512091,
+              0.14479590067914413,
+              0.7621885757755471,
+              3.1775571762375976,
+              1.7613724433100006,
+              78.37871240601503,
+              0.40937478059316046,
+              24.266192597422737,
+              7.196789839725886,
+              0.1016402433712295,
+              0.5142517803839712,
+              0.023512698035570368
+            ],
+            "scale": [
+              0.04629804384090459,
+              0.18945664536939083,
+              7.601096489355811,
+              0.08513584827621541,
+              0.03676504721213838,
+              0.03626196509868833,
+              0.06196926247635709,
+              0.8547426276863227,
+              0.43632693061567346,
+              3.88609235339715,
+              0.050345990144312514,
+              6.973469666939382,
+              3.3661482087896744,
+              0.07042168392394989,
+              0.09557255589663076,
+              0.017666298521566953
+            ]
+          },
+          "prototype_match_ids": [
+            "sb_3754189",
+            "sb_3754157"
+          ],
+          "prototype_team_ids": [
+            "25",
+            "28"
+          ],
+          "rejection_distance": 6.1823850477417475,
+          "training_assignment_fidelity": 0.8796992481203008,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        },
+        "full_kmeans": {
+          "algorithm": "kmeans",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "quick_progression_rate",
+              "transition_shot_share",
+              "defensive_activity_height",
+              "possession_share",
+              "forward_pass_share",
+              "long_pass_share",
+              "pass_completion_rate",
+              "passes_per_possession",
+              "progression_speed",
+              "ball_use_width",
+              "wide_pass_share",
+              "attacking_third_entry_rate",
+              "shots_per_100_possessions",
+              "high_defensive_action_share",
+              "quick_recovery_rate",
+              "recovery_to_shot_rate"
+            ],
+            "medians": [
+              0.13259159085320876,
+              0.23076923076923078,
+              33.666666666666664,
+              0.5,
+              0.6241080489022759,
+              0.14268747879199184,
+              0.7677033108325297,
+              3.04063569360358,
+              1.7362004655191678,
+              78.46249999999999,
+              0.4113006882826105,
+              23.553323768531804,
+              6.666666666666667,
+              0.09375,
+              0.5142857142857142,
+              0.021505376344086023
+            ],
+            "means": [
+              0.13864231613980613,
+              0.26170114826400287,
+              34.237468671679196,
+              0.5,
+              0.6255163525512091,
+              0.14479590067914413,
+              0.7621885757755471,
+              3.1775571762375976,
+              1.7613724433100006,
+              78.37871240601503,
+              0.40937478059316046,
+              24.266192597422737,
+              7.196789839725886,
+              0.1016402433712295,
+              0.5142517803839712,
+              0.023512698035570368
+            ],
+            "scale": [
+              0.04629804384090459,
+              0.18945664536939083,
+              7.601096489355811,
+              0.08513584827621541,
+              0.03676504721213838,
+              0.03626196509868833,
+              0.06196926247635709,
+              0.8547426276863227,
+              0.43632693061567346,
+              3.88609235339715,
+              0.050345990144312514,
+              6.973469666939382,
+              3.3661482087896744,
+              0.07042168392394989,
+              0.09557255589663076,
+              0.017666298521566953
+            ]
+          },
+          "prototype_match_ids": [
+            "sb_3754189",
+            "sb_3754157"
+          ],
+          "prototype_team_ids": [
+            "25",
+            "28"
+          ],
+          "rejection_distance": 6.1823850477417475,
+          "training_assignment_fidelity": 0.9266917293233082,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        },
+        "without_attack_progression_hierarchical": {
+          "algorithm": "hierarchical",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "defensive_activity_height",
+              "possession_share",
+              "forward_pass_share",
+              "long_pass_share",
+              "pass_completion_rate",
+              "passes_per_possession",
+              "ball_use_width",
+              "wide_pass_share",
+              "high_defensive_action_share",
+              "quick_recovery_rate"
+            ],
+            "medians": [
+              33.666666666666664,
+              0.5,
+              0.6241080489022759,
+              0.14268747879199184,
+              0.7677033108325297,
+              3.04063569360358,
+              78.46249999999999,
+              0.4113006882826105,
+              0.09375,
+              0.5142857142857142
+            ],
+            "means": [
+              34.237468671679196,
+              0.5,
+              0.6255163525512091,
+              0.14479590067914413,
+              0.7621885757755471,
+              3.1775571762375976,
+              78.37871240601503,
+              0.40937478059316046,
+              0.1016402433712295,
+              0.5142517803839712
+            ],
+            "scale": [
+              7.601096489355811,
+              0.08513584827621541,
+              0.03676504721213838,
+              0.03626196509868833,
+              0.06196926247635709,
+              0.8547426276863227,
+              3.88609235339715,
+              0.050345990144312514,
+              0.07042168392394989,
+              0.09557255589663076
+            ]
+          },
+          "prototype_match_ids": [
+            "sb_3754285",
+            "sb_3754085"
+          ],
+          "prototype_team_ids": [
+            "59",
+            "22"
+          ],
+          "rejection_distance": 5.225658101351608,
+          "training_assignment_fidelity": 0.8552631578947368,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        },
+        "without_passing_hierarchical": {
+          "algorithm": "hierarchical",
+          "groups": 3,
+          "transform": {
+            "features": [
+              "quick_progression_rate",
+              "transition_shot_share",
+              "defensive_activity_height",
+              "progression_speed",
+              "attacking_third_entry_rate",
+              "shots_per_100_possessions",
+              "high_defensive_action_share",
+              "quick_recovery_rate",
+              "recovery_to_shot_rate"
+            ],
+            "medians": [
+              0.13259159085320876,
+              0.23076923076923078,
+              33.666666666666664,
+              1.7362004655191678,
+              23.553323768531804,
+              6.666666666666667,
+              0.09375,
+              0.5142857142857142,
+              0.021505376344086023
+            ],
+            "means": [
+              0.13864231613980613,
+              0.26170114826400287,
+              34.237468671679196,
+              1.7613724433100006,
+              24.266192597422737,
+              7.196789839725886,
+              0.1016402433712295,
+              0.5142517803839712,
+              0.023512698035570368
+            ],
+            "scale": [
+              0.04629804384090459,
+              0.18945664536939083,
+              7.601096489355811,
+              0.43632693061567346,
+              6.973469666939382,
+              3.3661482087896744,
+              0.07042168392394989,
+              0.09557255589663076,
+              0.017666298521566953
+            ]
+          },
+          "prototype_match_ids": [
+            "sb_3754275",
+            "sb_3754198",
+            "sb_3754252"
+          ],
+          "prototype_team_ids": [
+            "22",
+            "24",
+            "29"
+          ],
+          "rejection_distance": 4.308723673067083,
+          "training_assignment_fidelity": 0.7819548872180451,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        },
+        "without_defense_hierarchical": {
+          "algorithm": "hierarchical",
+          "groups": 2,
+          "transform": {
+            "features": [
+              "quick_progression_rate",
+              "transition_shot_share",
+              "possession_share",
+              "forward_pass_share",
+              "long_pass_share",
+              "pass_completion_rate",
+              "passes_per_possession",
+              "progression_speed",
+              "ball_use_width",
+              "wide_pass_share",
+              "attacking_third_entry_rate",
+              "shots_per_100_possessions",
+              "recovery_to_shot_rate"
+            ],
+            "medians": [
+              0.13259159085320876,
+              0.23076923076923078,
+              0.5,
+              0.6241080489022759,
+              0.14268747879199184,
+              0.7677033108325297,
+              3.04063569360358,
+              1.7362004655191678,
+              78.46249999999999,
+              0.4113006882826105,
+              23.553323768531804,
+              6.666666666666667,
+              0.021505376344086023
+            ],
+            "means": [
+              0.13864231613980613,
+              0.26170114826400287,
+              0.5,
+              0.6255163525512091,
+              0.14479590067914413,
+              0.7621885757755471,
+              3.1775571762375976,
+              1.7613724433100006,
+              78.37871240601503,
+              0.40937478059316046,
+              24.266192597422737,
+              7.196789839725886,
+              0.023512698035570368
+            ],
+            "scale": [
+              0.04629804384090459,
+              0.18945664536939083,
+              0.08513584827621541,
+              0.03676504721213838,
+              0.03626196509868833,
+              0.06196926247635709,
+              0.8547426276863227,
+              0.43632693061567346,
+              3.88609235339715,
+              0.050345990144312514,
+              6.973469666939382,
+              3.3661482087896744,
+              0.017666298521566953
+            ]
+          },
+          "prototype_match_ids": [
+            "sb_3754113",
+            "sb_3754089"
+          ],
+          "prototype_team_ids": [
+            "25",
+            "28"
+          ],
+          "rejection_distance": 5.346027956007718,
+          "training_assignment_fidelity": 0.881578947368421,
+          "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544"
+        }
+      }
+    }
+  }
+}

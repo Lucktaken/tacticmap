@@ -1,0 +1,2 @@
+relation_id,coach_a,coach_b,relation_type,club,documented_from,documented_period,source_id,source_url,source_locator,interpretation_limit
+REL01,Pep Guardiola,Xabi Alonso,coach_of_player,Bayern Munich,2014-08-29,2014-2016,S01,https://www.uefa.com/uefachampionsleague/news/0218-0e8bf56d7797-7ebf54c26d66-1000--alonso-adds-to-bayern-s-spanish-influx/,Opening paragraphs and Xabi Alonso section describing his signing and coach discussion,Establishes professional contact; does not establish causal inheritance or equality between later coaching styles.

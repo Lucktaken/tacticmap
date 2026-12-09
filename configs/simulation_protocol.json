@@ -1,0 +1,23 @@
+{
+  "status": "declared_before_calibration_or_test_trajectory_evaluation",
+  "source": "Metrica Sports anonymous sample games",
+  "training_game": 1,
+  "heldout_game": 2,
+  "horizon_seconds": 5.0,
+  "step_seconds": 0.2,
+  "initial_velocity_history_seconds": 0.4,
+  "candidate_counterpress_seconds": [0.0, 1.0, 2.0, 3.0, 5.0],
+  "candidate_recovery_urgency": [0.25, 0.5, 0.75, 1.0],
+  "maximum_speed_m_s": 7.0,
+  "retreat_anchor_shift_m": 8.0,
+  "nearest_pressing_players": 2,
+  "velocity_smoothing_seconds": 0.5,
+  "minimum_segment_separation_seconds": 6.0,
+  "eligibility": "live-ball loss followed by opposing recovery within two seconds; five uninterrupted seconds with the same visible eleven defenders and no recorded restart/out/foul/shot",
+  "opponent_policy": "constant initial carrier velocity, bounded to the pitch; no future ball or player trajectories used as simulation input",
+  "selection": "lowest training mean outfield-player displacement error; within 0.01 m prefer shorter counterpress then urgency nearer 0.5",
+  "baselines": ["retreat_to_shape_tau0_urgency0.5", "constant_initial_velocity"],
+  "metrics": ["average_displacement_error_m", "final_displacement_error_m", "movement_direction_cosine_for_observed_displacements_over_1m", "spatial_occupancy_jensen_shannon_distance_7x5_grid"],
+  "bootstrap": "2000 segment resamples conditional on the single held-out match; not uncertainty over a population of matches",
+  "interpretation": "Short open-loop movement model on anonymous examples; no named-coach calibration, full-match realism, player skill model, or causal tactical effectiveness claim. Values are engineering choices."
+}

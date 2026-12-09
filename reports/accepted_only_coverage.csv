@@ -1,0 +1,13 @@
+id,accepted_train,accepted_holdout,accepted_only_eligible
+guardiola_city_2017,26,7,True
+klopp_liverpool_2017,24,11,True
+mourinho_united_2017,24,12,True
+wenger_arsenal_2017,24,10,True
+guardiola_barcelona_2008,17,8,True
+guardiola_barcelona_2009,18,10,True
+guardiola_barcelona_2010,18,5,True
+guardiola_barcelona_2011,17,9,True
+wenger_arsenal_2003,25,10,True
+wenger_arsenal_2015,26,11,True
+klopp_liverpool_2015,18,11,True
+alonso_leverkusen_2023,14,5,True
