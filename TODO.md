@@ -2,6 +2,14 @@
 
 Owner is Yifei Xu. This plan starts on December 9, 2026 in America/New_York and works toward the December 11 final deliverable date in the syllabus. The exact Canvas submission time must be checked. The November schedule in the proposal is the original plan. All unchecked items below remain pending.
 
+## Evidence-led scope and frozen proposal
+
+The proposal is frozen. Leave its DOCX, PDF, and `docs/proposal.md` unchanged. Record implementation corrections here first and explain material deviations in the final report. The [evidence review](docs/evidence_review_zh.md) records the December 9 audit; the [reference catalog](data/reference_catalog.csv) distinguishes actual reading from metadata-only leads.
+
+Angry Paul's articles and videos are the principal materials for interpreting his framework. Research papers supply prior findings and methods, and actual match records supply empirical evidence. Build claims from those materials and preserve disagreements. A proposed index or simulation control is our operational choice until its source, observable meaning, and limitations are documented.
+
+The frozen proposal's ten-second window, equal transition weights, league-median cutoffs, split ratio, and resampling counts are proposed settings, not established tactical laws or definitions verified from Angry Paul. Existing configuration and parameter files remain planning artifacts pending M0A review. Review the meaning of an indicator before implementing or interpreting it.
+
 ## Priority and completion rules
 
 - P0 covers the reproducible core analysis, uncertainty, report, and five-minute video.
@@ -16,13 +24,14 @@ Owner is Yifei Xu. This plan starts on December 9, 2026 in America/New_York and 
 | Milestone | Target in Eastern Time | Effort estimate | Completion evidence |
 |---|---|---|---|
 | M0 Repository and plan | December 9 | 1 hour | Initial commit, proposal, TODO, configuration, inventories |
+| M0A Materials and prior-work gate | December 9, before M2 | 2 to 3 hours initially | Source provenance, coded principal claims, concept-to-indicator map, recorded unresolved issues |
 | M1 Verified data and event adapter | December 9 evening | 4 to 6 hours | Download records, normalized sample, coverage and quality tables |
 | M2 Core features and fixed analysis settings | December 10 morning | 4 to 5 hours | Match feature table, saved split, core edge-case checks |
 | M3 Profiles, uncertainty, clustering, historical cases | December 10 afternoon and evening | 5 to 7 hours | Figures, metric tables, sensitivity results, coverage decisions |
 | M4 Report and video | December 11, before the Canvas cutoff | 4 to 6 hours | Report, runnable code, video, final submission checklist |
 | M5 Optional simulation | After M1 to M4 are secure | Up to 2 hours for feasibility | A scoped result or a documented future-work plan |
 
-These are work estimates. At each milestone, compare remaining time with remaining P0 tasks and reserve at least four hours for the report and video. Check the submission time during M1.
+These are work estimates, not completed work. M0A may overlap independent M1 downloads. If material review needs more time, reduce P1/P2 scope and record the limitation; do not skip the evidence gate. At each milestone, compare remaining time with remaining P0 tasks and reserve at least four hours for the report and video. Check the submission time during M1.
 
 ## M0 Repository preparation
 
@@ -31,6 +40,26 @@ These are work estimates. At each milestone, compare remaining time with remaini
 - [x] Add this plan, a repository guide, source inventory, feature definitions, and proposed settings.
 - [x] Complete the initial commit and verify that local `main` matches `origin/main`.
 - [ ] Record the exact submission time and submission fields from Canvas.
+
+## M0A Principal materials and prior research P0
+
+Depends on M0. Required before interpreting M2 axes or locking coach expectations. M1 acquisition can proceed independently. Outputs are `data/reference_catalog.csv`, `docs/references.bib`, `docs/evidence_review_zh.md`, `data/claim_evidence.csv`, and, after actual review, `data/material_codes.csv` and `docs/method_decisions.md`.
+
+- [x] Complete a first-pass search and register 22 sources with reading status, relevant findings, limitations, and follow-up needs: three principal-material leads, thirteen research works, four data sources, and two FIFA materials. This does not mark full papers or video contents as reviewed.
+- [x] Audit the four existing proposal references and identify unsupported equivalences and unverified method choices in the evidence review and initial claim ledger.
+- [ ] Locate Angry Paul's own publication/account where possible. Trace the attributed article and third-party recordings to their origins; distinguish original, repost, recording, and interpretation. If the original cannot be recovered, document the search and the exact secondary version used.
+- [ ] Read/watch the relevant principal materials in context. Record source ID, publication version, paragraph or start/end timestamp, brief quote or paraphrase, intended meaning, coach/team/period, exceptions, and unresolved ambiguity in `data/material_codes.csv`. Do not invent timestamps or infer content from a title.
+- [ ] Verify whether the named coaches are examples of ideal types or claims about specific seasons. Check the material's own account of the framework's origin rather than treating repost attributions as established authorship.
+- [ ] Extract the actual samples, variables, methods, findings, and section/page locators from the studies used to justify an implemented method. Prioritize R02, R06, R08, R09, and R10. Keep unread or abstract-only sources labeled accordingly.
+- [ ] Compare with the closest existing representations, especially same-data topic modeling (R09) and SoccerMix (R06). Describe this project's contribution as material-led interpretation and empirical comparison; do not claim the first event-based model of style.
+- [ ] Extend `data/claim_evidence.csv` into a concept-to-indicator map: material claim, locator, interpretation, observable behavior, candidate numerator/denominator, data fields, possible alternative explanations, evidence status, and validation plan. Include counterexamples and conflicting sources.
+- [ ] Review all 16 candidate event features and the full simulation dictionary against that map. Mark each as source-defined, source-adapted, our proposed operationalization, or currently unobservable. Add units, source ID, estimation status, and limitations before using a parameter as a coach trait.
+- [ ] Pilot the observable definitions on a small training-only sample of contextual sequences, including failed pressure attempts, slower progressions, different score states, and ambiguous cases. Select across contexts before inspecting desired coach positions. Record sample selection and coding rules.
+- [ ] For this individual project, recode a subset after a delay and report disagreements and rule changes. Do not label this as inter-rater reliability or expert agreement.
+- [ ] Review the ten-second windows, component weights, median cutoffs, and defensive-event proxy. Distinguish published definitions from our choices, show component measures separately, and record retained or revised settings before holdout inspection. Explain any deviation from the frozen proposal in `docs/method_decisions.md`.
+- [ ] Check both construct correspondence and data feasibility. If a concept cannot be supported, narrow the claim to the observable statistic or retain it as a documented research question. Do not silently equate intent with outcomes or adjust definitions to force four expected quadrants.
+
+Acceptance requires traceable material claims for the framework used, a source-and-limitation record for every main axis, a training-only pilot, and a dated decision record. Missing original materials must remain explicit. If provenance or construct support remains unresolved, exploratory event plots may proceed with that limitation; claims that the framework itself has been validated must wait.
 
 ## M1 Data acquisition and coverage audit P0
 
@@ -55,9 +84,9 @@ Acceptance requires every normalized event to map to a source event, valid coord
 
 ## M2 Match features and quadrants P0
 
-Depends on M1. Planned outputs are `data/processed/team_match_features.parquet`, `data/processed/splits.csv`, `reports/feature_quality.csv`, and `reports/analysis_settings.json`.
+Depends on M1 and M0A's concept-to-indicator review. The formulas below retain the frozen proposal's planned baseline; any evidence-based change must first be recorded in M0A and the decision log. Planned outputs are `data/processed/team_match_features.parquet`, `data/processed/splits.csv`, `reports/feature_quality.csv`, and `reports/analysis_settings.json`.
 
-- [ ] Implement the 16 proposed features in `data/feature_dictionary.csv`. Store numerators and denominators alongside each rate.
+- [ ] Implement the supported candidates among the 16 proposed features in `data/feature_dictionary.csv`, recording exclusions and changes. Store source IDs, numerators, denominators, and applicability flags alongside each rate.
 - [ ] Use open-play events for the two main axes. Exclude restarts and possession changes caused by the period ending.
 - [ ] An eligible quick progression begins with a live-ball recovery at x below 66.667. Count a success when controlled possession reaches x at or beyond 66.667 within 10 seconds and before possession ends.
 - [ ] Tag a transition shot only when it occurs within 10 seconds of the same possession's live-ball recovery. Preserve recoveries that begin inside the attacking third for the shot statistic.
@@ -67,6 +96,7 @@ Depends on M1. Planned outputs are `data/processed/team_match_features.parquet`,
 - [ ] Check the 10 training and 5 holdout appearance rule. If it fails for a historical spell, document a time-blocked alternative before fitting and freeze that alternative.
 - [ ] Fit means, standard deviations, missing-value handling, and quadrant cutoffs on training records only. Exclude axes with unsupported denominators from scoring and list exclusions.
 - [ ] Compute `transition_index = 0.5 * z(quick_progression_rate) + 0.5 * z(transition_shot_share)` using the saved training scaling parameters.
+- [ ] Export the two transition components separately and inspect their agreement and opportunity counts. A composite must not conceal opposing component behavior; use only the interpretation supported by the material review.
 - [ ] Set the defensive index to the median normalized x of the defined defensive actions. Save its raw scale and the training reference median.
 - [ ] Center both indices on the medians across eligible training team-match records for the whole England league. Save sample counts and weighting rules. Do not refit either cutoff on held-out or historical data.
 - [ ] Build coaching-spell rates from pooled counts and defensive locations, then apply the saved transformations. Report each spell's match and event counts.
@@ -76,7 +106,7 @@ Acceptance requires traceable formulas, fixed training transformations, interpre
 
 ### Expected quadrants to record before evaluation
 
-Positive x on the figure means more reliance on quick transition attack. Positive y means defensive activity higher up the pitch. The following are hypotheses derived from the commentary framework.
+Positive x on the proposed figure means a higher measured quick-transition index. Positive y means recorded defensive actions occur higher up the pitch. The following are provisional hypotheses from the attributed commentary framework; the source's applicability to each 2017/18 spell remains to be verified in M0A. They are not externally labeled ground truth.
 
 | Coach and 2017/18 team | Expected attack index | Expected defensive activity height |
 |---|---|---|
@@ -85,7 +115,7 @@ Positive x on the figure means more reliance on quick transition attack. Positiv
 | Mourinho, Manchester United | Above league cutoff | Below league cutoff |
 | Wenger, Arsenal | Below league cutoff | Below league cutoff |
 
-Each axis is a proxy for a tactical tendency. Preserve an uncertain or contrary result in the results table.
+Each axis is a proposed proxy for a tactical tendency. Preserve an uncertain or contrary result in the results table. Do not infer whole-team defensive-line height from event locations, equate successful recoveries with all pressing attempts, or treat a season's profile as the coach's timeless style.
 
 ## M3 Evaluation and clustering P0
 
@@ -97,6 +127,7 @@ Depends on M2. Planned outputs are `reports/profile_summary.csv`, `reports/holdo
 - [ ] Export marginal 95 percent percentile intervals for both indices and the fraction of bootstrap samples in each quadrant. State that the marginal intervals are separate intervals.
 - [ ] Label a case as clear support under the proposal rule only when both marginal intervals stay on their expected sides. Label boundary-crossing intervals as uncertain and opposite-side results as contrary evidence.
 - [ ] Count supported, uncertain, and contrary cases out of four. Avoid describing the four cases as independent classifier accuracy.
+- [ ] Qualify those labels as agreement with provisional expectations under the chosen measurement and cutoff rules. A mismatch alone does not falsify the source framework, and stable agreement alone does not establish construct validity. Report material-coding evidence separately.
 - [ ] Compare distances between training and held-out spell profiles on the full feature set. Use training scaling and identical eligible spells for the possession-share/forward-pass-share baseline. Rank whether each held-out profile is nearest its own training counterpart and report uncertainty.
 - [ ] Check quick progression and recovery windows of 5, 10, and 15 seconds. Check transition component weights of 0.25/0.75, 0.5/0.5, and 0.75/0.25. Refit variant training transformations using training data only, then evaluate each frozen variant.
 - [ ] Compare tackle-only, interception-only, and combined defensive activity height where counts permit.
@@ -133,9 +164,11 @@ Depends on the core M3 results. Planned final outputs are the runnable repositor
 - [ ] Run the documented workflow from a fresh environment or a clean clone and compare summary results. Verify there are no absolute user-specific paths in the workflow.
 - [ ] Update README with working commands, actual data coverage, and a compact result overview.
 - [ ] Write the report around the research questions, data and exclusions, feature definitions, methods, results, interpretation, limitations, and follow-up work.
+- [ ] Add related work that compares definitions, evidence, and methods rather than listing citations. Address the closest same-data study and separate commentary claims, institutional definitions, published findings, and our design choices.
 - [ ] Explain reconstruction uncertainty, weak evidence about off-ball defense, cross-provider effects, small samples, and the role of commentary hypotheses where they affect conclusions.
 - [ ] Document the parameter dictionary's units, intended behavior, evidence level, and estimated status. Keep unestimated simulation controls distinct from calculated match features in file names and tables.
-- [ ] Cite data, methods, the tactical framework, and AI assistance. Verify the original framework source if possible and accurately identify a transcript when that is the available source.
+- [ ] Cite data versions, methods, the tactical framework, and AI assistance. Cite the exact repost/recording when that is what was reviewed; include paragraph or verified timestamp locators for principal claims. Audit every substantive claim against the cited passage, including disconfirming evidence. Do not cite unread originals as if reviewed.
+- [ ] Include a compact provenance appendix linking main concepts to materials, indicators, field availability, and decision-log entries. Report unresolved source and measurement gaps and deviations from the frozen proposal.
 - [ ] Outline and record the five-minute video. Allocate about 40 seconds to motivation, 50 to data, 70 to methods, 100 to findings, and 40 to limitations and follow-up.
 - [ ] Check the rendered report, audio, duration, figure labels, links, and required submission fields.
 - [ ] Commit final source and small outputs, tag the submitted version, and verify the remote commit. Confirm the report and video refer to that version.
@@ -148,6 +181,7 @@ Acceptance requires a reproducible run, consistent figures and report values, co
 Start only after a complete core result and report draft exist and sufficient time remains before submission.
 
 - [ ] Check whether accessible tracking trajectories support 5 to 10 second defensive-transition segments. Record the source, permitted use, and sample count.
+- [ ] Review R08/R13 and the actual tracking cohort before selecting validation targets. Anonymous or unrelated-team samples can support method development but cannot validate a named coach's tactical parameters. Call an uncalibrated prototype a mechanism demonstration.
 - [ ] Choose two controls such as counterpress duration and recovery urgency and explicitly define how each changes player movement or task assignment.
 - [ ] Build a small seeded two-dimensional scenario with fixed players, initial state, and opponent policy. Add a retreat-to-shape baseline.
 - [ ] Compare held-out movement direction and spatial occupancy if real trajectories are available. Report parameter-response checks separately from comparisons with real data.
@@ -157,13 +191,14 @@ Start only after a complete core result and report draft exist and sufficient ti
 ## Suggested commit sequence
 
 1. `Initial commit with proposal and implementation plan`
-2. `Add data inventory and reproducible downloads`
-3. `Normalize events and reconstruct possession sequences`
-4. `Add match features and frozen training splits`
-5. `Fit tactical indices and produce quadrant profiles`
-6. `Evaluate holdouts uncertainty and sensitivity`
-7. `Add historical comparisons and clustering`
-8. `Complete report video materials and reproduction guide`
+2. `Add evidence review and material-led research requirements`
+3. `Add data inventory and reproducible downloads`
+4. `Normalize events and reconstruct possession sequences`
+5. `Add match features and frozen training splits`
+6. `Fit tactical indices and produce quadrant profiles`
+7. `Evaluate holdouts uncertainty and sensitivity`
+8. `Add historical comparisons and clustering`
+9. `Complete report video materials and reproduction guide`
 
 Each later commit should record the evidence for any newly completed checklist items.
 
@@ -172,3 +207,4 @@ Each later commit should record the evidence for any newly completed checklist i
 | Date in Eastern Time | Work completed | Evidence |
 |---|---|---|
 | 2026-12-09 | Repository preparation and planning | Proposal files, README, TODO, configuration, and inventories in the initial revision |
+| 2026-12-09 | First-pass evidence and literature audit; implementation plan now requires principal-material provenance and construct checks | `docs/evidence_review_zh.md`, 22-source catalog, bibliography, initial claim ledger, and M0A. Video contents, full-paper method extraction, and data downloads remain pending. Proposal remains frozen. |

@@ -6,7 +6,7 @@ SI 671 individual project by Yifei Xu. The project uses match events to describe
 
 ## Current status
 
-The initial revision contains the proposal, a detailed implementation checklist, an analysis configuration, and data and feature inventories. Data acquisition, feature extraction, and experiments are pending. Checkboxes in [TODO.md](TODO.md) record actual progress.
+The repository contains the frozen proposal, an implementation checklist, proposed settings, and an initial evidence audit. The [research review](docs/evidence_review_zh.md) records 22 sources and their reading/provenance limits. Original-material verification, data acquisition, feature extraction, and experiments are pending. Checkboxes in [TODO.md](TODO.md) record actual progress. Main indicators require the material and prior-work review in M0A before interpretation.
 
 ## Research questions
 
@@ -21,6 +21,10 @@ The core analysis includes match-level holdouts, uncertainty intervals, and sens
 | Path | Contents |
 |---|---|
 | [TODO.md](TODO.md) | Work packages, dependencies, acceptance criteria, and December 9 to 11 schedule |
+| [docs/evidence_review_zh.md](docs/evidence_review_zh.md) | Chinese audit of principal materials, prior findings, data boundaries, and implementation implications |
+| [data/reference_catalog.csv](data/reference_catalog.csv) | Source IDs, findings, actual reading status, uses, and limitations |
+| [docs/references.bib](docs/references.bib) | Importable bibliography for the 22 cataloged sources; review status is retained |
+| [data/claim_evidence.csv](data/claim_evidence.csv) | Initial claim ledger, unsupported equivalences, and required follow-up evidence |
 | [SI671_Project_Proposal.docx](SI671_Project_Proposal.docx) | Latest local proposal with the author's name |
 | [SI671_Project_Proposal.pdf](SI671_Project_Proposal.pdf) | Existing proposal PDF |
 | [docs/proposal.md](docs/proposal.md) | Searchable text extracted from the DOCX at initialization |
@@ -30,7 +34,7 @@ The core analysis includes match-level holdouts, uncertainty intervals, and sens
 | [tactical_parameters_v0.json](tactical_parameters_v0.json) | Earlier simulation parameter design with unestimated values |
 | [tactical_model_design_zh.md](tactical_model_design_zh.md) | Earlier exploratory design notes |
 
-The proposal and TODO define the course scope. The earlier design notes retain broader ideas for later development. The simulation dictionary records proposed controls and evidence requirements. Estimated coach profiles will be stored separately when experiments produce them.
+The proposal defines the frozen proposed scope; TODO records subsequent implementation reviews and deviations. Existing numerical settings and the earlier design notes are proposed choices pending evidence review. The simulation dictionary records proposed controls and evidence requirements. Estimated coach profiles will be stored separately when experiments produce them.
 
 ## Reproduction plan
 
@@ -40,6 +44,6 @@ Downloaded raw data, processed event tables, environment files, and temporary ou
 
 ## Attribution
 
-The four-quadrant idea is attributed to the commentator Angry Paul through the transcript cited in the proposal. Source provenance and the original video remain part of the research checklist. Event data candidates include [Wyscout's research dataset](https://doi.org/10.1038/s41597-019-0247-7) and [StatsBomb Open Data](https://github.com/hudl/open-data). Each dataset's citation and distribution requirements must be recorded before use or redistribution.
+The four-quadrant idea is attributed to the commentator Angry Paul through the repost cited in the proposal. His articles and videos are the principal materials for interpreting the framework. The [source audit](docs/evidence_review_zh.md) distinguishes this attribution from verified original publication: recording metadata has been checked, but speech content and timestamps remain pending. Research papers supply comparison methods and prior findings; event datasets supply empirical observations. Each source's scope and each dataset's citation and distribution requirements must be recorded before use or redistribution.
 
 OpenAI ChatGPT and Codex assisted with project planning, proposal drafting, and repository preparation. The project author reviews the work and is responsible for the submitted material.
