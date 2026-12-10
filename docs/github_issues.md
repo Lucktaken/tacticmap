@@ -1,6 +1,17 @@
 # GitHub issue map
 
-Created and verified on 2026-12-09. Research outcomes and evidence links are recorded in each issue and PR #15. Issues 1-13 close through the implementation PR; issue 14 retains the unverified course submission step. Dependencies below are issue-body prerequisites; they do not impose a single serial workflow. See [TODO](../TODO.md), [model contract](model_contract.md), and [machine-readable work packages](issue_plan.json).
+Updated on 2026-12-09. Research issues #1-#13 are closed after the author merged the accepted revision in PR18. Parent #14 remains open for final submission. GitHub-facing content is English. See [TODO](../TODO.md), [model contract](model_contract.md), and the historical [machine-readable research packages](issue_plan.json).
+
+| Current stage | Issue | Dependency and acceptance |
+|---|---|---|
+| Report | [#19](https://github.com/Lucktaken/tacticmap/issues/19) | Merged PR18; separate report PR, author review required, no automatic merge |
+| Software deliverable | [#20](https://github.com/Lucktaken/tacticmap/issues/20) | Accepted report; working offline artifact and actual run/inspection instructions |
+| Five-minute video | [#21](https://github.com/Lucktaken/tacticmap/issues/21) | Accepted report and working software; separate Canvas assignment |
+| Submission tracker | [#14](https://github.com/Lucktaken/tacticmap/issues/14) | All three stages, instructor access and actual submission receipts |
+
+The report requirement is 10-15 pages. The supplied guide gives December 11, 2026, 11:59 p.m. Eastern. Research completion, report production, author acceptance and Canvas submission are distinct states.
+
+## Historical research work packages
 
 | Work package | GitHub issue | Priority | Milestone | RQs | Prerequisites |
 |---|---|---|---|---|---|

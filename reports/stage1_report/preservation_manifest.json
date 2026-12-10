@@ -1,0 +1,26 @@
+{
+  "backup_path": "D:/UMSI/671/research_backups/tacticmap-stage1-report/2cf4b524e1e7",
+  "files_verified": 17,
+  "bytes": 929638,
+  "pdf_sha256": "2cf4b524e1e781038e6dab70f0ed94bb184faa269b6beda70c36268597cd30cf",
+  "files_sha256": {
+    "docs/github_issues.md": "2e8e96fb4e2839a195184fcea61a90a26af657b3f6da2878fe16b2ec4a84d70d",
+    "README.md": "ca4b64520e8b517309666a82c93590bc343f44a3f3b27b09894189be2fdc62bf",
+    "reports/stage1_report/evidence_manifest.json": "e9ec4dbc2afb54e7118b00d00a6ebe2a5d8fe37c00676ebbbb5a1158060676ae",
+    "reports/stage1_report/figures/classification.png": "72d896f189a0b8907306b3bba4776eb1bcc00659c56d3d9e95244b13643e610d",
+    "reports/stage1_report/figures/historical.png": "fb9a59c2620836f70e3878dbadd7c0bf4f6e10aaf04141115f495e5c4496e8ed",
+    "reports/stage1_report/figures/quadrants.png": "016e0bcc1b617ed478f8cb80a87bc1e59579ed29286be9b3fab99457d4cbf0ea",
+    "reports/stage1_report/layout_review.json": "34f6cf8d308c21af8c90a6ea14e0e21fa4ea9ce3999371d2f2ce26708df4dbc6",
+    "reports/stage1_report/manuscript.md": "6b7ddb97cbee90a7e685a249dadde9272ec5c87495d7cb996ea76aeb40c9bc22",
+    "reports/stage1_report/numeric_audit.csv": "8af413cdfbe8610e4227fb376dc084a88df18a6c62d324ea25ad46c0f04cca6f",
+    "reports/stage1_report/report.md": "fe3ba3308300d7ed089807f05d6586ba96b7a2e5b16f610bc2f0c470686476f9",
+    "reports/stage1_report/review_checklist.md": "2317e291947679096f00d6295033f24ce30369c7c3a98332dee9d47cf6a45320",
+    "reports/stage1_report/tacticmap_report.pdf": "2cf4b524e1e781038e6dab70f0ed94bb184faa269b6beda70c36268597cd30cf",
+    "reports/stage1_report/validation_receipt.json": "48d3f2c4d857729cfeca31773bfff643f86abe027b68bd26124025adae84fed0",
+    "scripts/build_stage1_report.py": "1f8bc920cc080705f72362c756e8909d2c8d344e28a66f8d51fdf81552f7c40c",
+    "scripts/preserve_stage1_report.py": "60153bac80578188234e6d711748abfc89de6881ef5391ff21211fbb15ac610a",
+    "scripts/validate_stage1_report.py": "15e168e695afd905a94ba087e6d9a57195a47372ce82486686bc09e51948e514",
+    "TODO.md": "85cb06484249be4afb70bcde7a61fc6bfff6baf198af21ab2602f0b661506937"
+  },
+  "scope": "Report/build/audit snapshot; raw data and accepted research have separate backups"
+}

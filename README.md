@@ -6,6 +6,8 @@ Evidence-grounded football tactical modeling across coaches and seasons. SI 671 
 
 ## Current review documents
 
+- [Stage 1 report PDF](reports/stage1_report/tacticmap_report.pdf), [readable report](reports/stage1_report/report.md), and [editable manuscript](reports/stage1_report/manuscript.md): 14-page author-review draft based on merged PR18; not yet approved for submission.
+- [Report compliance and review checklist](reports/stage1_report/review_checklist.md), [numerical audit](reports/stage1_report/numeric_audit.csv), and [validation receipt](reports/stage1_report/validation_receipt.json).
 - [Revised research content and results](reports/revision_v2/research_findings.md)
 - [Response to each author comment](docs/review_response.md)
 - [Revised model contract](docs/model_contract.md)
@@ -38,6 +40,14 @@ python scripts/check_repo.py
 ```
 
 `configs/research_revision_v2.json` records the post-review protocol. `configs/research_unit_sensitivity.json` separately records the adjustment-unit correction. Small CSVs, fitted JSON and research figures are versioned under `reports/revision_v2/`; fitted forests and working artifacts remain local and persistently backed up. The portable JSON contains executable logistic coefficients but only metadata for forests, as labeled.
+
+## Delivery stages
+
+1. [Report #19](https://github.com/Lucktaken/tacticmap/issues/19): revised PDF and editable source for author review in a separate, unmerged PR. The latest submission instructions require 10-15 pages, including this draft's references and appendices.
+2. [Software #20](https://github.com/Lucktaken/tacticmap/issues/20): begins after report acceptance; the final report receives actual run/inspection instructions when the artifact exists.
+3. [Video #21](https://github.com/Lucktaken/tacticmap/issues/21): a separate five-minute recording following accepted report/software evidence.
+
+Build the report from the accepted derived inputs with `python scripts/build_stage1_report.py`, then run `python scripts/validate_stage1_report.py` using `requirements-tested.txt` (includes pypdf). The builder performs no model fitting, verifies the frozen v1 artifacts, and produces a deterministic PDF, expanded Markdown, figures and evidence hashes. Page-by-page visual review remains necessary after edits. These commands build the report; they do not implement the pending explorer.
 
 ## Stage two: software remains to implement
 
