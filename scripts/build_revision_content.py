@@ -91,7 +91,7 @@ def main():
             shutil.copy2(path,fitted/path.name)
     rq_rows=[
         ['RQ1','All-feature temporal and dominance audit','*_feature_reliability.csv;*_opportunity_counts.csv;*_dominance_audit.csv','Wyscout defensive-height/possession r=0.900; sparse attack components less stable','Temporal drift and noise are not separated; no expert construct validation'],
-        ['RQ2','Unit-aligned conditional Ward/k-means; 100 refitted fixture resamples; Gaussian diagnostic','*_clubunit_cluster_diagnostics.csv;*_cluster_bootstrap.csv;fitted/','Adjusted Ward median ARI about .20/.22; weak discrete conditional structure','Residual orthogonality is algebraic; possession can be a real part of tactics'],
+        ['RQ2','Unit-aligned conditional Ward/k-means; 100 refitted fixture resamples; Gaussian diagnostic','*_clubunit_cluster_diagnostics.csv;*_cluster_bootstrap.csv;fitted/','Adjusted Ward median ARI about .20/.22; stable conditional groups not detectable among twenty clubs per league','Residual orthogonality is algebraic; possession can be a real part of tactics'],
         ['RQ3','Existing core pairs plus screened Guardiola Barcelona-City contrast','guardiola_barcelona_city.csv;../core_case_comparison.csv','Five screened observables compared over four covered Barcelona seasons','Provider/era/league/squad confounded; World Cup screen is not transportability proof'],
         ['RQ4','20-class match-level logistic/forest diagnostics, identical cases, inner forward selection','*_classification.csv;paired_classification_with_holm.csv;*_permutation_importance.csv','StatsBomb raw forest .224 vs .110 baseline; paired delta .114 [.057,.175], Holm p .0096','Retrospective exploratory revision; club recognition is not coach/policy validity; Wyscout evidence weaker'],
         ['RQ5','Archived anonymous movement mechanism, appendix only','../simulation_comparison.csv;../../docs/software_stage2.md','No new controller fit; original grid-boundary optimum and uncertain ADE vs constant velocity retained','Named-coach transfer and revised-grid/new-trajectory validation deferred'],
@@ -99,7 +99,11 @@ def main():
     pd.DataFrame(rq_rows,columns=['rq','method','outputs','result','limitations']).to_csv(OUT/'rq_evidence.csv',index=False)
     render(ROOT)
     text=['# Research content revision: from dominance to conditional tactical description','',
-          'Status: content review draft for [PR18](https://github.com/Lucktaken/tacticmap/pull/18), not author-approved. No merge or auto-merge is authorized. The original proposal and archived v1 report/video remain unchanged. This manuscript supersedes their interpretation for review; it is not a regenerated final report.','',
+          'Status: research content accepted by the author for merge through [PR18](https://github.com/Lucktaken/tacticmap/pull/18). The original proposal and archived v1 report/video remain unchanged. This manuscript supersedes their interpretation; it is not a regenerated final report.','',
+          '## Main conclusion','',
+          'Tactical style can be quantified as continuous profiles, but these data do not support describing it as a small set of discrete schools. Passing-structure observables (long-pass share, passes per possession, pass completion, wide-pass share) are temporally stable and carry repeatable club-level signal beyond a possession/forward-pass baseline. The most visible raw structure, however, is match dominance: stronger teams have more of the ball, defend higher and recover faster. Tendencies must therefore be separated from team strength before they are read as tactical preferences.','',
+          'The two concepts behind the attributed four-quadrant framework, transition attack and forward ball recovery, are weakly measured by event data. The focal coaches\' quadrant placements change with reasonable choices of sample and axis definition, so the framework is neither confirmed nor refuted; the finding is about measurement validity. The one placement that holds in every version and remains clear after possession adjustment is Klopp\'s higher defensive activity. After dominance adjustment, stable groups are not detectable among twenty clubs per league. That is a limit of sample size as well as of structure, not proof that tactical schools cannot exist.','',
+          'For game-style tactical parameters, this supports continuous settings on the stable dimensions, such as passing directness, build-up length and width, expressed relative to a league and adjusted for strength. Defensive-line height and compactness are not observed in event data. Estimating parameters that reproduce behavior inside a simulator would require coach-linked tracking data and a separate inverse-estimation study.','',
           '## Problem, objective and research questions','',
           'The objective remains an interpretable model of football tactical behavior that can eventually inform executable football-game mechanisms. This stage asks which event-derived tendencies are repeatable and distinguishable after accounting for observed match dominance. The research object is a contextual team/coaching-spell profile; a coach name, club prediction or cluster label is not a policy coefficient.','',
           table(['RQ','Revised empirical question','Analysis'],[
@@ -138,7 +142,7 @@ def main():
             clusterrows.append([provider,r.representation,r.algorithm,int(r.selected_k),number(r.silhouette),number(r.bootstrap_median_ari),number(r.possession_eta_squared),number(r.gaussian_null_p)])
     text += [table(['Provider','Representation','Algorithm','K','Silhouette','Median ARI','Possession eta2','Gaussian diagnostic'],clusterrows),'',
              '![Conditional structure](figures/conditional_structure.png)','',
-             'The raw Wyscout profile geometry is dominated by possession (absolute PC1 correlation about 0.97). After unit-aligned possession adjustment, both providers have much lower bootstrap stability; the adjusted Ward median ARIs are about 0.20 and 0.22. Their Gaussian-reference diagnostics do not show clear exceptional separation. K=2 can still be selected without representing a robust pair of tactical schools. We therefore treat groups as exploratory summaries and prioritize the continuous conditional profiles. Removing possession may also remove a genuine part of tactical identity; residuals are not a uniquely correct or causal coach style.','',
+             'The raw Wyscout profile geometry is dominated by possession (absolute PC1 correlation about 0.97). After unit-aligned possession adjustment, both providers have much lower bootstrap stability; the adjusted Ward median ARIs are about 0.20 and 0.22. Their Gaussian-reference diagnostics do not show clear exceptional separation. K=2 can still be selected without representing a robust pair of tactical schools. With only twenty clubs per league, these diagnostics have limited power: they show that stable conditional groups are not detectable here, not that tactical schools cannot exist. We therefore treat groups as exploratory summaries and prioritize the continuous conditional profiles. Removing possession may also remove a genuine part of tactical identity; residuals are not a uniquely correct or causal coach style.','',
              '## RQ4: a larger, paired match-level diagnostic','',
              'The target is club identity among twenty classes within a provider-season. This tests whether the measured behavior repeats across matches; roster, strength and venue can also distinguish clubs. No coach-identification or tactical-school accuracy is claimed. A two-feature possession/forward-pass baseline is compared with raw sixteen-feature, possession-adjusted fifteen-feature and context-adjusted fifteen-feature inputs for both multinomial logistic regression and random forests.','',
              'Three expanding training-only folds use the first 40/60/80 percent of training fixtures to predict the next 20 percent. Logistic C is chosen from {0.1,1,10}; random forests use 300 trees with declared depth/leaf choices. Nuisance regression, imputation and scaling are refitted inside each fold. Final evaluation uses the same 228 later team-match rows for every learner and representation. Two thousand paired fixture bootstraps and 10,000 fixture-level sign flips preserve opposing-team dependence. Accuracy is primary; balanced accuracy, macro-F1 and log-loss are also exported.','']
@@ -170,11 +174,47 @@ def main():
              'Then estimate complete-season descriptions using all available verified-coach matches and show all twenty club seasons. An original-definition map keeps the same two-component attack formula and v1 cutoffs, so sample-size changes can be inspected without changing the measure. A separate map centers that same formula at medians of pooled training club profiles. A third comparison changes to recovery-only raw and possession-conditioned axes; it must not be conflated with a pure power improvement.','',
              '![Same-definition holdout and full season](figures/legacy_holdout_full_season.png)','']
     full=wy['legacy_full_season_axes'];full=full[full.kind.eq('verified_coach_spell')&full.cutoffs.eq('original_v1_cutoffs')]
+    # One table across sample and axis definitions; patterns use the same sign rule everywhere.
+    def pattern(value,sign):
+        return 'agree' if value*sign>0 else 'boundary' if value==0 else 'opposed'
+    revised=wy['full_season_axes'];revised=revised[revised.kind.eq('verified_coach_spell')]
+    robustness_rows=[];stable=[]
+    for coach,(a,d) in signs.items():
+        holdout=points.set_index('coach').loc[coach]
+        versions=[tuple(p.replace('agreement','agree') for p in (holdout.attack_point_pattern,holdout.defense_point_pattern))]
+        legacy=full.set_index('coach').loc[coach]
+        versions.append((pattern(legacy.attack,a),pattern(legacy.defense,d)))
+        for representation in ['raw_recovery_axis','possession_adjusted_axis']:
+            r=revised[revised.coach.eq(coach)&revised.representation.eq(representation)].iloc[0]
+            versions.append((pattern(r.attack,a),pattern(r.defense,d)))
+        expected_label=('transition' if a>0 else 'organized')+' / '+('high' if d>0 else 'deep')
+        robustness_rows.append([coach,expected_label]+[v[0]+' / '+v[1] for v in versions])
+        for axis,name in [(0,'attack'),(1,'defense')]:
+            if all(v[axis]=='agree' for v in versions):
+                stable.append(f'{coach} ({name})')
+    both=[r[0] for r in robustness_rows if all(cell=='agree / agree' for cell in r[2:])]
+    robustness_sentence=('Expected signs that hold in all four versions: '+(', '.join(stable) if stable else 'none')+'. '
+        +('Coaches matching both expected signs in every version: '+', '.join(both)+'. ' if both else 'No coach matches both expected signs in every version. ')
+        +'Placements on the remaining axes change with the sample or the axis definition.')
+    adjusted_defense=[]
+    for item in stable:
+        coach=item.split(' (')[0]
+        if not item.endswith('(defense)'):
+            continue
+        r=revised[revised.coach.eq(coach)&revised.representation.eq('possession_adjusted_axis')].iloc[0]
+        side='stays above zero' if r.defense_low>0 else 'crosses zero'
+        adjusted_defense.append(f'{coach} {r.defense:.2f} [{r.defense_low:.2f}, {r.defense_high:.2f}], which {side}')
+    if adjusted_defense:
+        robustness_sentence+=(' Defensive height is the dimension most associated with possession, so the possession-adjusted column is the relevant check: '
+            +'; '.join(adjusted_defense)+' (standardized units, full-season fixture bootstrap). Only an interval that stays above zero after adjustment indicates higher defensive activity beyond what possession alone predicts.')
     text += [table(['Coach','All verified matches','Original attack [95%]','Original defense [95%]','Modal quadrant','Frequency'],[
         [r.coach,int(r.matches),f'{r.attack:.3f} [{r.attack_low:.3f}, {r.attack_high:.3f}]',f'{r.defense:.1f} [{r.defense_low:.1f}, {r.defense_high:.1f}]',r.modal_quadrant,number(r.modal_frequency)] for r in full.itertuples()]),'',
         'The full-season original-axis attack intervals still cross zero for all four cases. City moves from a negative held-out attack point to a positive full-season point, illustrating temporal/sample sensitivity rather than establishing an organized/transition label. Interval narrowing is measured rather than assumed to equal a fixed 1.8 factor. Exact-axis draws form an explicit fifth boundary state in axis_boundary_audit.csv; quadrant frequencies need not sum to one unless that state is included. Full-season estimates are descriptive and cannot be reused as predictive holdout evidence.','',
         '![Recovery-only and conditional axes](figures/revised_axes.png)','',
         'The recovery-only raw map places the high-possession focal teams mostly on the quick-progression side. Possession conditioning changes several positions and leaves substantial uncertainty. This is a construct sensitivity that exposes how operational choices affect the map. Neither a changed location nor a significant raw interval alone validates or falsifies the attributed commentary framework.','',
+        'The point patterns side by side, each cell giving the attack/defense sign relative to the coach\'s expected quadrant:','',
+        table(['Coach','Expected','v1 holdout','v1 axes, full season','Recovery-only, full season','Possession-adjusted, full season'],robustness_rows),'',
+        robustness_sentence,'',
         '## RQ3: restore Guardiola Barcelona versus Manchester City','',
         'The primary contrast is Barcelona 2010/11 versus City 2017/18; all other covered Barcelona seasons are displayed as prespecified sensitivities. Use all available appearances with recorded Guardiola identity. Only the five indicators that passed the original paired World Cup screen are compared in their own units. Passing that screen is not a guarantee of transportability to older leagues. No cross-provider sixteen-feature distance, cluster ID or common quadrant score is computed.','']
     historical=pd.read_csv(OUT/'guardiola_barcelona_city.csv')
@@ -187,7 +227,7 @@ def main():
         'In the declared 2010/11 comparison, the marginal intervals stay positive for '+', '.join(positive)+'. They cross zero for '+', '.join(ambiguous)+'. This describes higher observed wide-pass usage and shot density in City under these definitions, while the other measurements remain inconclusive; an interval crossing zero is not evidence of equality. No multiplicity-adjusted historical claim or causal coach effect is inferred.','',
         'The observable differences honor the proposal\'s headline cross-club comparison while preserving provider, era, squad and competition confounding. They cannot isolate what Guardiola personally carried over. Earlier Wenger cross-spell and Guardiola-Alonso professional-tie tables remain available as qualified same-provider descriptions.','',
         '## Interpretation, follow-up and software handoff','',
-        'The stronger conclusion is that possession-related dominance explains much of the raw structure, while several event observables contain temporally repeatable and match-discriminative information. The available data do not establish four universal schools, stable discrete conditional clusters, causal coach inheritance, or an event-rate-to-game-policy mapping. Reliability, statistical discrimination and tactical construct validity are separate questions.','',
+        'Possession-related dominance explains much of the raw structure, while several event observables, mainly passing structure, contain temporally repeatable and match-discriminative information. Style is therefore best represented as continuous, strength-adjusted profiles. The available data do not establish four universal schools, stable discrete conditional clusters, causal coach inheritance, or an event-rate-to-game-policy mapping. Reliability, statistical discrimination and tactical construct validity are separate questions.','',
         'The 56-control dictionary is an evidence/requirements interface rather than the main data-mining contribution. The anonymous movement experiment belongs in an appendix: only two controls execute, the urgency optimum lies on the original grid boundary, and the paired ADE advantage over constant velocity is uncertain. Any expanded calibration grid needs training-only selection and new trajectory validation; it is not silently rerun under the old lock.','',
         'Stage two will package approved continuous profiles, raw/adjusted comparisons, uncertainty and model diagnostics into inspectable software with a small offline data bundle. The current pass supplies software_profile_summaries.csv and fitted research exports as handoff objects, but does not claim that a new explorer/profile CLI already exists. The [software-stage contract](../../docs/software_stage2.md) reserves interfaces, filtering, missing/support states, provider checks and future behavioral adapters without committing to an unvalidated game engine.','',
         'A new season, coach-linked tracking and independent expert coding are the next scientific validation needs. Sequence-based descriptions are a possible future extension where they answer a specific unresolved question; adding an algorithm merely to increase the count is not a contribution.','',

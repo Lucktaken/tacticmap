@@ -4,7 +4,7 @@ Owner: Yifei Xu. Research release: December 9, 2026 (America/New_York). The syll
 
 ## Active content revision after PR18 review
 
-The completed v1 milestone checklists below are historical, not accepted final conclusions. Current research content and evidence are in reports/revision_v2/research_findings.md. PR18 remains draft; no merge is authorized. The author review identifies dominance confounding, weak attack-axis temporal stability, small profile-identification samples and a missing Guardiola Barcelona-City comparison. This revision strengthens the research content before a separate software stage. The original proposal, report/video, protocols and evaluation artifacts remain unchanged.
+The completed v1 milestone checklists below are historical, not accepted final conclusions. Current research content and evidence are in reports/revision_v2/research_findings.md. The author reviewed and accepted this research content for merge through PR18. The author review identifies dominance confounding, weak attack-axis temporal stability, small profile-identification samples and a missing Guardiola Barcelona-City comparison. This revision strengthens the research content before a separate software stage. The original proposal, report/video, protocols and evaluation artifacts remain unchanged.
 
 - [x] Recompute all-feature temporal stability and opportunity counts for all twenty clubs in each complete reference league.
 - [x] Audit dominance correlations, then compare raw, possession-adjusted and context-adjusted club-profile clustering with algorithm, resampling and unimodal-null controls.
@@ -38,7 +38,7 @@ The current RQ evidence map is reports/revision_v2/rq_evidence.csv; the earlier 
 - [ ] Preserve provider, reference, population, aggregation and model-unit keys; expose missing and unvalidated-support states.
 - [ ] Validate a clean-environment offline quick start and document how to run or inspect the software.
 - [ ] If extending the mechanism demo, revisit its training grid and use genuinely new trajectory validation; keep named-coach/game-engine claims unsupported until evidence exists.
-- [ ] Obtain author content approval before any merge; PR18 remains draft with auto-merge disabled.
+- [x] Obtain author content approval before merge: research content accepted for merge through PR18 (2026-12-09); the author performs the merge.
 
 The handoff specification is docs/software_stage2.md. Research scripts and model exports do not mean the software interface is implemented.
 
@@ -132,3 +132,4 @@ ADE is 5.084 m versus 6.368 m retreat and 5.585 m constant velocity. The paired 
 | 2026-12-09 | Report, five-minute walkthrough and reproduction guide | PDF, MP4, SRT and documented CLI |
 
 | 2026-12-09 | Author-review content revision: conditional discovery, reliability, match-level prediction, all-season maps, Guardiola comparison and software handoff | reports/revision_v2/, docs/review_response.md; report/video unchanged; no merge |
+| 2026-12-09 | Main-conclusion framing, n=20 wording and quadrant robustness table; research content accepted for merge | reports/revision_v2/research_findings.md, docs/method_decisions.md D017 |

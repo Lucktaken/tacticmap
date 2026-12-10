@@ -1,6 +1,6 @@
 # Stage two: inspectable tactical research software
 
-Status: handoff specification, not an implemented interface. This stage follows acceptance of the revised research content in PR18. The author must approve before any merge. The proposal and archived v1 report/video remain unchanged.
+Status: handoff specification, not an implemented interface. This stage follows acceptance of the revised research content in PR18. Stage-two changes need separate author approval before merge. The proposal and archived v1 report/video remain unchanged.
 
 ## Product objective
 

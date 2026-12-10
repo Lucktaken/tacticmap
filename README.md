@@ -2,7 +2,7 @@
 
 Evidence-grounded football tactical modeling across coaches and seasons. SI 671 individual project by Yifei Xu.
 
-**Content review:** [PR18](https://github.com/Lucktaken/tacticmap/pull/18) remains draft. No merge or auto-merge is authorized without explicit author approval. The original proposal and v1 report/video are archived unchanged. The next stage is inspectable software; this pass strengthens research content and supporting experiments.
+**Content review:** the revised research content in [PR18](https://github.com/Lucktaken/tacticmap/pull/18) was reviewed and accepted by the author for merge. The original proposal and v1 report/video are archived unchanged; their conclusions are superseded by the revised research content below. The next stage is inspectable software; this pass strengthens research content and supporting experiments.
 
 ## Current review documents
 
@@ -17,6 +17,8 @@ Evidence-grounded football tactical modeling across coaches and seasons. SI 671 
 The ultimate goal is interpretable, parameterized football tactics with a path toward executable behavior. The current learned objects are descriptive profiles and diagnostics; observed event rates do not identify a named coach's decision policy.
 
 The revised study connects all-feature temporal stability and dominance audits to raw/conditional club-profile discovery and match-level supervised diagnostics. Twenty training club profiles per complete reference league are compared using Ward and k-means, with unit-aligned nuisance adjustment, refitted fixture bootstraps and a unimodal geometry diagnostic. Twenty-class logistic and random-forest models use training-only forward selection and the same 228 held-out team-match rows per provider. The proposal's Guardiola Barcelona-City comparison is restored on five provider-screened observables.
+
+**Main conclusion.** Tactical style can be quantified as continuous, strength-adjusted profiles, but these data do not support a small set of discrete schools. Passing structure is the most stable and discriminative signal; raw structure is dominated by match dominance; transition and forward-recovery concepts are weakly measured by events, so the attributed four-quadrant framework is neither confirmed nor refuted. See the [main conclusion](reports/revision_v2/research_findings.md#main-conclusion).
 
 Key findings are qualified rather than forced into named schools. Wyscout pooled defensive height correlates r=0.900 with possession. After possession adjustment at the club-profile unit, Ward bootstrap median ARI falls to about 0.20/0.22 across providers, leaving weak discrete structure. In StatsBomb, raw-forest club-identification accuracy is 0.224 versus 0.110 for the two-feature baseline; the paired difference is 0.114 [0.057, 0.175], with a supplementary Holm diagnostic p=0.0096. Wyscout evidence is weaker and learner-dependent. Club recognition is not tactical-school validity. Original-definition full-season attack intervals still cross zero for all four focal cases, and City's point changes sign relative to the held-out subset.
 

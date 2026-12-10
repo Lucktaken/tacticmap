@@ -1,6 +1,14 @@
 # Research content revision: from dominance to conditional tactical description
 
-Status: content review draft for [PR18](https://github.com/Lucktaken/tacticmap/pull/18), not author-approved. No merge or auto-merge is authorized. The original proposal and archived v1 report/video remain unchanged. This manuscript supersedes their interpretation for review; it is not a regenerated final report.
+Status: research content accepted by the author for merge through [PR18](https://github.com/Lucktaken/tacticmap/pull/18). The original proposal and archived v1 report/video remain unchanged. This manuscript supersedes their interpretation; it is not a regenerated final report.
+
+## Main conclusion
+
+Tactical style can be quantified as continuous profiles, but these data do not support describing it as a small set of discrete schools. Passing-structure observables (long-pass share, passes per possession, pass completion, wide-pass share) are temporally stable and carry repeatable club-level signal beyond a possession/forward-pass baseline. The most visible raw structure, however, is match dominance: stronger teams have more of the ball, defend higher and recover faster. Tendencies must therefore be separated from team strength before they are read as tactical preferences.
+
+The two concepts behind the attributed four-quadrant framework, transition attack and forward ball recovery, are weakly measured by event data. The focal coaches' quadrant placements change with reasonable choices of sample and axis definition, so the framework is neither confirmed nor refuted; the finding is about measurement validity. The one placement that holds in every version and remains clear after possession adjustment is Klopp's higher defensive activity. After dominance adjustment, stable groups are not detectable among twenty clubs per league. That is a limit of sample size as well as of structure, not proof that tactical schools cannot exist.
+
+For game-style tactical parameters, this supports continuous settings on the stable dimensions, such as passing directness, build-up length and width, expressed relative to a league and adjusted for strength. Defensive-line height and compactness are not observed in event data. Estimating parameters that reproduce behavior inside a simulator would require coach-linked tracking data and a separate inverse-estimation study.
 
 ## Problem, objective and research questions
 
@@ -77,7 +85,7 @@ One hundred joint-fixture bootstraps refit aggregation, nuisance effects, scalin
 
 ![Conditional structure](figures/conditional_structure.png)
 
-The raw Wyscout profile geometry is dominated by possession (absolute PC1 correlation about 0.97). After unit-aligned possession adjustment, both providers have much lower bootstrap stability; the adjusted Ward median ARIs are about 0.20 and 0.22. Their Gaussian-reference diagnostics do not show clear exceptional separation. K=2 can still be selected without representing a robust pair of tactical schools. We therefore treat groups as exploratory summaries and prioritize the continuous conditional profiles. Removing possession may also remove a genuine part of tactical identity; residuals are not a uniquely correct or causal coach style.
+The raw Wyscout profile geometry is dominated by possession (absolute PC1 correlation about 0.97). After unit-aligned possession adjustment, both providers have much lower bootstrap stability; the adjusted Ward median ARIs are about 0.20 and 0.22. Their Gaussian-reference diagnostics do not show clear exceptional separation. K=2 can still be selected without representing a robust pair of tactical schools. With only twenty clubs per league, these diagnostics have limited power: they show that stable conditional groups are not detectable here, not that tactical schools cannot exist. We therefore treat groups as exploratory summaries and prioritize the continuous conditional profiles. Removing possession may also remove a genuine part of tactical identity; residuals are not a uniquely correct or causal coach style.
 
 ## RQ4: a larger, paired match-level diagnostic
 
@@ -162,6 +170,17 @@ The full-season original-axis attack intervals still cross zero for all four cas
 
 The recovery-only raw map places the high-possession focal teams mostly on the quick-progression side. Possession conditioning changes several positions and leaves substantial uncertainty. This is a construct sensitivity that exposes how operational choices affect the map. Neither a changed location nor a significant raw interval alone validates or falsifies the attributed commentary framework.
 
+The point patterns side by side, each cell giving the attack/defense sign relative to the coach's expected quadrant:
+
+| Coach | Expected | v1 holdout | v1 axes, full season | Recovery-only, full season | Possession-adjusted, full season |
+|---|---|---|---|---|---|
+| Pep Guardiola | organized / high | agree / agree | opposed / agree | opposed / agree | opposed / agree |
+| Jurgen Klopp | transition / high | agree / agree | agree / agree | agree / agree | opposed / agree |
+| Jose Mourinho | transition / deep | opposed / boundary | agree / opposed | agree / opposed | agree / opposed |
+| Arsene Wenger | organized / deep | agree / opposed | agree / opposed | opposed / opposed | agree / agree |
+
+Expected signs that hold in all four versions: Pep Guardiola (defense), Jurgen Klopp (defense). No coach matches both expected signs in every version. Placements on the remaining axes change with the sample or the axis definition. Defensive height is the dimension most associated with possession, so the possession-adjusted column is the relevant check: Pep Guardiola 1.14 [-1.01, 3.72], which crosses zero; Jurgen Klopp 1.28 [0.09, 2.34], which stays above zero (standardized units, full-season fixture bootstrap). Only an interval that stays above zero after adjustment indicates higher defensive activity beyond what possession alone predicts.
+
 ## RQ3: restore Guardiola Barcelona versus Manchester City
 
 The primary contrast is Barcelona 2010/11 versus City 2017/18; all other covered Barcelona seasons are displayed as prespecified sensitivities. Use all available appearances with recorded Guardiola identity. Only the five indicators that passed the original paired World Cup screen are compared in their own units. Passing that screen is not a guarantee of transportability to older leagues. No cross-provider sixteen-feature distance, cluster ID or common quadrant score is computed.
@@ -182,7 +201,7 @@ The observable differences honor the proposal's headline cross-club comparison w
 
 ## Interpretation, follow-up and software handoff
 
-The stronger conclusion is that possession-related dominance explains much of the raw structure, while several event observables contain temporally repeatable and match-discriminative information. The available data do not establish four universal schools, stable discrete conditional clusters, causal coach inheritance, or an event-rate-to-game-policy mapping. Reliability, statistical discrimination and tactical construct validity are separate questions.
+Possession-related dominance explains much of the raw structure, while several event observables, mainly passing structure, contain temporally repeatable and match-discriminative information. Style is therefore best represented as continuous, strength-adjusted profiles. The available data do not establish four universal schools, stable discrete conditional clusters, causal coach inheritance, or an event-rate-to-game-policy mapping. Reliability, statistical discrimination and tactical construct validity are separate questions.
 
 The 56-control dictionary is an evidence/requirements interface rather than the main data-mining contribution. The anonymous movement experiment belongs in an appendix: only two controls execute, the urgency optimum lies on the original grid boundary, and the paired ADE advantage over constant velocity is uncertain. Any expanded calibration grid needs training-only selection and new trajectory validation; it is not silently rerun under the old lock.
 

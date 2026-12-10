@@ -1,6 +1,6 @@
 # PR18 content review response
 
-Status: research changes implemented for author review; acceptance remains pending. This response addresses [comment 7570420948](https://github.com/Lucktaken/tacticmap/pull/18#issuecomment-7570420948). No merge or auto-merge is authorized. The report/video and frozen proposal remain archived unchanged. Stage-two software implementation is pending.
+Status: research changes implemented and accepted by the author for merge. This response addresses [comment 7570420948](https://github.com/Lucktaken/tacticmap/pull/18#issuecomment-7570420948). The report/video and frozen proposal remain archived unchanged. Stage-two software implementation is pending.
 
 The revised content is [research_findings.md](../reports/revision_v2/research_findings.md). Protocols distinguish the initial post-review revision from the later unit-alignment sensitivity. The original holdout was already reviewed, so the revised results are exploratory rather than fresh confirmatory evidence.
 

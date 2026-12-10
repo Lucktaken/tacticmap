@@ -1,6 +1,6 @@
 # Tactical research model and software boundary
 
-Status: revised research content for PR18 after author review, 2026-12-09. The original proposal is unchanged. V1 is archived fitted work; v2 is a retrospective exploratory revision with separate outputs and protocols. No merge or auto-merge is authorized before explicit author approval.
+Status: revised research content for PR18 after author review, 2026-12-09. The original proposal is unchanged. V1 is archived fitted work; v2 is a retrospective exploratory revision with separate outputs and protocols. The author accepted this research content for merge through PR18.
 
 ## Objective and units
 
