@@ -1,0 +1,5 @@
+coach,matches,attack,defense,attack_point_pattern,defense_point_pattern,modal_quadrant,modal_frequency,interval_result
+Pep Guardiola,11,-0.1065922042284612,4.5,agreement,agreement,organized_high,0.623,uncertain
+Jurgen Klopp,11,0.047564890100822876,4.5,agreement,agreement,transition_high,0.6115,uncertain
+Jose Mourinho,12,-0.1114905677287153,0.0,opposed,boundary,organized_deep,0.385,uncertain
+Arsene Wenger,10,-0.30852470690853395,2.0,agreement,opposed,organized_high,0.7215,uncertain

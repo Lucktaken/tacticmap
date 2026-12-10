@@ -2,25 +2,49 @@
 
 Owner: Yifei Xu. Research release: December 9, 2026 (America/New_York). The syllabus gives December 11 as the hard deadline; exact Canvas cutoff and submission receipt remain unverified. The proposal DOCX, PDF and extracted text remain frozen. This file records implementation corrections and actual evidence, including uncertain results.
 
+## Active content revision after PR18 review
+
+The completed v1 milestone checklists below are historical, not accepted final conclusions. Current research content and evidence are in reports/revision_v2/research_findings.md. PR18 remains draft; no merge is authorized. The author review identifies dominance confounding, weak attack-axis temporal stability, small profile-identification samples and a missing Guardiola Barcelona-City comparison. This revision strengthens the research content before a separate software stage. The original proposal, report/video, protocols and evaluation artifacts remain unchanged.
+
+- [x] Recompute all-feature temporal stability and opportunity counts for all twenty clubs in each complete reference league.
+- [x] Audit dominance correlations, then compare raw, possession-adjusted and context-adjusted club-profile clustering with algorithm, resampling and unimodal-null controls.
+- [x] Add twenty-class match-level logistic/random-forest comparisons with a paired two-feature baseline, training-only tuning, fixture-level uncertainty and permutation diagnostics.
+- [x] Separate all-season descriptive quadrants from predictive holdout evaluation; use a denser recovery-based attack axis, pooled-club reference cutoffs, all twenty league clubs and verified-coach overlays.
+- [x] Restore the proposal's Guardiola Barcelona-City comparison on the five parity-screened observables, retaining provider/era/competition caveats.
+- [x] Revise the RQs and claims from actual evidence and prepare a small-table/model interface contract for the next software stage; no UI or controller expansion in this pass.
+
+Settings are recorded in configs/research_revision_v2.json before fitting this revision. Because the v1 holdout and its weaknesses have already been reviewed, revised tests are retrospective exploratory evidence, not fresh confirmatory validation. Possession adjustment can remove a real part of tactics; raw/adjusted differences are a sensitivity analysis. Club classification measures repeatability, not coach identity or tactical-school truth. The anonymous movement prototype moves to an appendix; its boundary optimum must be revisited with new validation evidence before software calibration claims.
+
 ## Modeling objective and intended outputs
 
 The ultimate objective is an evidence-grounded, parameterized model of football tactics that can support executable football-game behavior. Implemented chain: attributed concepts -> observable events -> 16-dimensional match representation -> learned hierarchical styles and coaching-spell summaries -> behavioral interface -> two-control local movement experiment. Event rates do not identify utilities or a coach's policy. No learned named-coach-to-controller transfer is established.
 
 ## Research questions and data-mining contribution
 
-| RQ | Core question | Implemented evidence | Scientific boundary |
+| RQ | Revised research question | Current evidence | Scientific boundary |
 |---|---|---|---|
-| 1 | Which documented tendencies are measurable? | 16 observables, pooled estimates/intervals, 56-entry control specification | Most policy controls remain unestimated; intent is not observed |
-| 2 | What structure is discovered, and how does it relate to four quadrants? | Ward K=2-6 selection, k-means, 30 refitted fixture bootstraps; both full models select K=2 | Four focal cases uncertain; source/construct validity provisional |
-| 3 | What persists or changes across spells and professional ties? | 12 profiles; Wenger 2003/2015 and Guardiola 2010/Alonso 2023; all 16 deltas/intervals | Era, squad and competition confounded; no causal inheritance |
-| 4 | Does the frozen model generalize beyond a simple baseline? | Chronological 70/30 fixture split; 2,000 joint resamples; paired baseline, three ablations, 324 sensitivity rows | Top-1 0.75 in each provider; improvement not established |
-| 5 | Can controls execute a short movement model? | 82 train/71 held-out segments; two controls; retreat/constant-velocity baselines | Five-second anonymous open-loop evidence; no full-match validity |
+| 1 | Which observables are stable and how strongly do they track dominance? | All sixteen indicators, two temporal splits, counts and possession associations | Temporal drift/noise are not separated; not expert construct validity |
+| 2 | Does structure persist after adjustment at the correct unit? | Twenty training club profiles, Ward/k-means, raw/conditional representations, 100 refitted bootstraps and Gaussian diagnostic | Weak adjusted stability; no verified tactical schools |
+| 3 | What persists across spells under available parity? | Existing core pairs plus five-field Guardiola Barcelona-City comparison over four Barcelona seasons | Provider/era/league/squad confounding remains |
+| 4 | Do richer observables add repeatable match-level signal? | Twenty-class logistic/forest diagnostics, 228 held-out rows per provider, inner selection and paired inference | Retrospective exploratory club recognition, not coach or policy identification |
+| 5, appendix | Can a supported control execute a short transition? | Archived anonymous v1 mechanism, with uncertainty and grid-boundary caveat | Revised controller and named-coach validation reserved for later evidence |
 
-The actual map is `reports/rq_evidence.csv`. Hierarchical clustering is the principal implemented mining algorithm. Materials and measurement support it rather than substitute for it. Syllabus section 5.1.5 requires software, a detailed report and a five-minute video. The local draft proposal rubric is not an official final-project specification.
+The current RQ evidence map is reports/revision_v2/rq_evidence.csv; the earlier reports/rq_evidence.csv remains a v1 snapshot. The main data-mining contribution now combines conditional structure discovery and supervised repeatability with measurement audits. The course requires software as well as research content; stage two remains pending.
+
+## Stage two software: pending after content acceptance
+
+- [ ] Curate the approved small table/model bundle with provider terms, schema version and checksums.
+- [ ] Implement offline profile inspection and a lightweight explorer with raw/adjusted comparisons and uncertainty.
+- [ ] Preserve provider, reference, population, aggregation and model-unit keys; expose missing and unvalidated-support states.
+- [ ] Validate a clean-environment offline quick start and document how to run or inspect the software.
+- [ ] If extending the mechanism demo, revisit its training grid and use genuinely new trajectory validation; keep named-coach/game-engine claims unsupported until evidence exists.
+- [ ] Obtain author content approval before any merge; PR18 remains draft with auto-merge disabled.
+
+The handoff specification is docs/software_stage2.md. Research scripts and model exports do not mean the software interface is implemented.
 
 ## Execution and issue tracking
 
-Delivery uses [PR #15](https://github.com/Lucktaken/tacticmap/pull/15) and the [14-issue dependency map](docs/github_issues.md). GitHub text is English. Important data have checksum-verified persistent storage; Colab was not needed. Completion means the analysis was performed, not that a hypothesis was supported. Repository release and course submission are separate.
+Current review uses [PR #18](https://github.com/Lucktaken/tacticmap/pull/18) and the [14-issue dependency map](docs/github_issues.md). GitHub text is English. Important data have checksum-verified persistent storage; Colab was not needed. Completion means the analysis was performed, not that a hypothesis was supported. Repository release and course submission are separate.
 
 ## M0A Principal materials and prior research P0
 
@@ -82,7 +106,7 @@ Evidence: coach relations, `reports/core_case_comparison.csv`, `context_checks.c
 - [x] Produce the five-minute narrated English walkthrough, captions, script and timing receipt.
 - [x] Complete independent clean-clone numerical reproduction: 4384 feature rows, 12 core tables and byte-identical fitted JSON; see reproduction receipt.
 - [x] Complete 13-page visual review, full 300.02-second video decode/audio checks and verified restore of 1438 files; see delivery and backup/restore receipts.
-- [x] Push final branch, verify both CI workflows, update 14 issue evidence records and mark PR ready; final merge is recorded by PR #15.
+- [x] Preserve the historical v1 publication evidence. Its merge was reset; current PR18 is draft and requires author approval before any merge.
 - [x] Tag and verify tacticmap-research-v1 at research-artifact commit 5209caa; remote annotated tag and target checked.
 - [ ] Verify Canvas cutoff/fields, submit author-reviewed artifacts and retain actual receipt.
 
@@ -106,3 +130,5 @@ ADE is 5.084 m versus 6.368 m retreat and 5.585 m constant velocity. The paired 
 | 2026-12-09 | Sources, acquisition, reconstruction and pilot corrections | Catalog, manifests, tests and audit tables |
 | 2026-12-09 | Frozen experiments, uncertainty, 12 profiles and simulation | CSV/JSON results and scientific figures |
 | 2026-12-09 | Report, five-minute walkthrough and reproduction guide | PDF, MP4, SRT and documented CLI |
+
+| 2026-12-09 | Author-review content revision: conditional discovery, reliability, match-level prediction, all-season maps, Guardiola comparison and software handoff | reports/revision_v2/, docs/review_response.md; report/video unchanged; no merge |

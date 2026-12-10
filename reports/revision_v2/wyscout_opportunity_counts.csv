@@ -1,0 +1,11 @@
+provider,split,denominator,team_matches,median,q10,q90
+wyscout,holdout,shots,228,8.0,3.0,13.0
+wyscout,holdout,recoveries,228,84.0,66.0,99.30000000000001
+wyscout,holdout,eligible_recoveries,228,77.0,59.7,91.0
+wyscout,holdout,pass_attempts,228,365.5,244.4,573.7
+wyscout,holdout,possessions,228,113.0,93.0,133.0
+wyscout,train,shots,532,7.0,3.1000000000000014,14.0
+wyscout,train,recoveries,532,81.5,67.0,97.0
+wyscout,train,eligible_recoveries,532,75.0,60.0,89.0
+wyscout,train,pass_attempts,532,368.5,242.1,562.9000000000001
+wyscout,train,possessions,532,111.0,93.0,130.0

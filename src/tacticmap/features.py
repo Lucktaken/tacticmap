@@ -48,6 +48,8 @@ def from_stats(s: dict, window: int = 10) -> dict:
 def sufficient_statistics(events: pd.DataFrame, possessions: list[dict], metadata: dict,
                           context: str = "all") -> list[dict]:
     """Full-match or contextual statistics; possession selection is based on its start."""
+    if any(p["possession_id"] != i for i, p in enumerate(possessions)):
+        raise ValueError("Possession IDs must match their ordered list positions for quick-regain traversal")
     records = events.to_dict("records")
     context_mask = np.ones(len(events), dtype=bool)
     if context == "drawing_11v11":

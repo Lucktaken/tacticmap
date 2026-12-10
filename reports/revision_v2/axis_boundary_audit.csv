@@ -1,0 +1,177 @@
+provider,source_table,id,kind,representation,p_boundary,modal_five_state,modal_five_state_frequency
+wyscout,legacy_full_season_axes,club:AFC Bournemouth,club_season,original_v1_cutoffs,0.0004999999999999449,organized_deep,0.7035
+wyscout,legacy_full_season_axes,club:AFC Bournemouth,club_season,pooled_training_club_cutoffs,0.236,organized_deep,0.557
+wyscout,legacy_full_season_axes,club:Arsenal,club_season,original_v1_cutoffs,0.0044999999999999485,organized_high,0.687
+wyscout,legacy_full_season_axes,club:Arsenal,club_season,pooled_training_club_cutoffs,0.17900000000000005,organized_high,0.6365
+wyscout,legacy_full_season_axes,club:Brighton & Hove Albion,club_season,original_v1_cutoffs,1.1102230246251565e-16,organized_deep,0.574
+wyscout,legacy_full_season_axes,club:Brighton & Hove Albion,club_season,pooled_training_club_cutoffs,0.06300000000000006,organized_deep,0.4755
+wyscout,legacy_full_season_axes,club:Burnley,club_season,original_v1_cutoffs,0.0,organized_deep,0.6845
+wyscout,legacy_full_season_axes,club:Burnley,club_season,pooled_training_club_cutoffs,0.2005,organized_deep,0.504
+wyscout,legacy_full_season_axes,club:Chelsea,club_season,original_v1_cutoffs,0.0015000000000000568,transition_high,0.2915
+wyscout,legacy_full_season_axes,club:Chelsea,club_season,pooled_training_club_cutoffs,0.352,boundary,0.352
+wyscout,legacy_full_season_axes,club:Crystal Palace,club_season,original_v1_cutoffs,0.0,transition_deep,0.859
+wyscout,legacy_full_season_axes,club:Crystal Palace,club_season,pooled_training_club_cutoffs,0.1945,transition_deep,0.732
+wyscout,legacy_full_season_axes,club:Everton,club_season,original_v1_cutoffs,0.0009999999999998899,organized_deep,0.809
+wyscout,legacy_full_season_axes,club:Everton,club_season,pooled_training_club_cutoffs,0.381,organized_deep,0.4635
+wyscout,legacy_full_season_axes,club:Huddersfield Town,club_season,original_v1_cutoffs,0.0014999999999999458,transition_high,0.665
+wyscout,legacy_full_season_axes,club:Huddersfield Town,club_season,pooled_training_club_cutoffs,0.1825,transition_high,0.6945
+wyscout,legacy_full_season_axes,club:Leicester City,club_season,original_v1_cutoffs,0.000500000000000056,organized_deep,0.6435
+wyscout,legacy_full_season_axes,club:Leicester City,club_season,pooled_training_club_cutoffs,0.4665,boundary,0.4665
+wyscout,legacy_full_season_axes,club:Liverpool,club_season,original_v1_cutoffs,0.0,transition_high,0.8935
+wyscout,legacy_full_season_axes,club:Liverpool,club_season,pooled_training_club_cutoffs,0.0,transition_high,0.9235
+wyscout,legacy_full_season_axes,club:Manchester City,club_season,original_v1_cutoffs,0.0,transition_high,0.911
+wyscout,legacy_full_season_axes,club:Manchester City,club_season,pooled_training_club_cutoffs,0.0,transition_high,0.938
+wyscout,legacy_full_season_axes,club:Manchester United,club_season,original_v1_cutoffs,0.0015000000000000568,transition_high,0.378
+wyscout,legacy_full_season_axes,club:Manchester United,club_season,pooled_training_club_cutoffs,0.3045,transition_high,0.4175
+wyscout,legacy_full_season_axes,club:Newcastle United,club_season,original_v1_cutoffs,0.0020000000000000018,transition_deep,0.574
+wyscout,legacy_full_season_axes,club:Newcastle United,club_season,pooled_training_club_cutoffs,0.4355,boundary,0.4355
+wyscout,legacy_full_season_axes,club:Southampton,club_season,original_v1_cutoffs,0.0030000000000000027,organized_high,0.7035
+wyscout,legacy_full_season_axes,club:Southampton,club_season,pooled_training_club_cutoffs,0.17199999999999993,organized_high,0.653
+wyscout,legacy_full_season_axes,club:Stoke City,club_season,original_v1_cutoffs,0.0,organized_deep,0.659
+wyscout,legacy_full_season_axes,club:Stoke City,club_season,pooled_training_club_cutoffs,0.12549999999999994,organized_deep,0.556
+wyscout,legacy_full_season_axes,club:Swansea City,club_season,original_v1_cutoffs,0.0020000000000000018,organized_deep,0.895
+wyscout,legacy_full_season_axes,club:Swansea City,club_season,pooled_training_club_cutoffs,0.2815,organized_deep,0.6135
+wyscout,legacy_full_season_axes,club:Tottenham Hotspur,club_season,original_v1_cutoffs,0.0,transition_high,1.0
+wyscout,legacy_full_season_axes,club:Tottenham Hotspur,club_season,pooled_training_club_cutoffs,0.0,transition_high,1.0
+wyscout,legacy_full_season_axes,club:Watford,club_season,original_v1_cutoffs,0.0025000000000000577,transition_high,0.7745
+wyscout,legacy_full_season_axes,club:Watford,club_season,pooled_training_club_cutoffs,0.08899999999999997,transition_high,0.8105
+wyscout,legacy_full_season_axes,club:West Bromwich Albion,club_season,original_v1_cutoffs,0.0,organized_deep,0.9375
+wyscout,legacy_full_season_axes,club:West Bromwich Albion,club_season,pooled_training_club_cutoffs,0.01200000000000001,organized_deep,0.9055
+wyscout,legacy_full_season_axes,club:West Ham United,club_season,original_v1_cutoffs,0.0,organized_deep,0.9045
+wyscout,legacy_full_season_axes,club:West Ham United,club_season,pooled_training_club_cutoffs,0.07450000000000001,organized_deep,0.793
+wyscout,legacy_full_season_axes,guardiola_city_2017,verified_coach_spell,original_v1_cutoffs,0.0,transition_high,0.911
+wyscout,legacy_full_season_axes,guardiola_city_2017,verified_coach_spell,pooled_training_club_cutoffs,0.0,transition_high,0.938
+wyscout,legacy_full_season_axes,klopp_liverpool_2017,verified_coach_spell,original_v1_cutoffs,0.0,transition_high,0.7955
+wyscout,legacy_full_season_axes,klopp_liverpool_2017,verified_coach_spell,pooled_training_club_cutoffs,0.0,transition_high,0.852
+wyscout,legacy_full_season_axes,mourinho_united_2017,verified_coach_spell,original_v1_cutoffs,0.0004999999999999449,transition_high,0.4615
+wyscout,legacy_full_season_axes,mourinho_united_2017,verified_coach_spell,pooled_training_club_cutoffs,0.21750000000000003,transition_high,0.514
+wyscout,legacy_full_season_axes,wenger_arsenal_2017,verified_coach_spell,original_v1_cutoffs,0.0025000000000000577,organized_high,0.626
+wyscout,legacy_full_season_axes,wenger_arsenal_2017,verified_coach_spell,pooled_training_club_cutoffs,0.20700000000000007,organized_high,0.564
+wyscout,full_season_axes,club:AFC Bournemouth,club_season,raw_recovery_axis,0.2360000000000001,organized_deep,0.579
+wyscout,full_season_axes,club:AFC Bournemouth,club_season,possession_adjusted_axis,0.0,organized_deep,0.597
+wyscout,full_season_axes,club:Arsenal,club_season,raw_recovery_axis,0.17900000000000005,transition_high,0.7955
+wyscout,full_season_axes,club:Arsenal,club_season,possession_adjusted_axis,0.0,organized_deep,0.5985
+wyscout,full_season_axes,club:Brighton & Hove Albion,club_season,raw_recovery_axis,0.06300000000000006,organized_deep,0.478
+wyscout,full_season_axes,club:Brighton & Hove Albion,club_season,possession_adjusted_axis,0.0,transition_deep,0.475
+wyscout,full_season_axes,club:Burnley,club_season,raw_recovery_axis,0.2005,organized_deep,0.593
+wyscout,full_season_axes,club:Burnley,club_season,possession_adjusted_axis,0.0,organized_deep,0.3915
+wyscout,full_season_axes,club:Chelsea,club_season,raw_recovery_axis,0.352,transition_high,0.536
+wyscout,full_season_axes,club:Chelsea,club_season,possession_adjusted_axis,0.0,transition_deep,0.5865
+wyscout,full_season_axes,club:Crystal Palace,club_season,raw_recovery_axis,0.1945,transition_deep,0.7065
+wyscout,full_season_axes,club:Crystal Palace,club_season,possession_adjusted_axis,0.0,transition_deep,0.5705
+wyscout,full_season_axes,club:Everton,club_season,raw_recovery_axis,0.381,organized_deep,0.541
+wyscout,full_season_axes,club:Everton,club_season,possession_adjusted_axis,1.1102230246251565e-16,organized_deep,0.5105
+wyscout,full_season_axes,club:Huddersfield Town,club_season,raw_recovery_axis,0.1825,organized_high,0.443
+wyscout,full_season_axes,club:Huddersfield Town,club_season,possession_adjusted_axis,0.0,organized_high,0.684
+wyscout,full_season_axes,club:Leicester City,club_season,raw_recovery_axis,0.4665,boundary,0.4665
+wyscout,full_season_axes,club:Leicester City,club_season,possession_adjusted_axis,0.0,organized_deep,0.759
+wyscout,full_season_axes,club:Liverpool,club_season,raw_recovery_axis,0.0,transition_high,0.9995
+wyscout,full_season_axes,club:Liverpool,club_season,possession_adjusted_axis,0.0,transition_high,0.6225
+wyscout,full_season_axes,club:Manchester City,club_season,raw_recovery_axis,0.0,transition_high,1.0
+wyscout,full_season_axes,club:Manchester City,club_season,possession_adjusted_axis,0.0,transition_high,0.5045
+wyscout,full_season_axes,club:Manchester United,club_season,raw_recovery_axis,0.3045,transition_high,0.657
+wyscout,full_season_axes,club:Manchester United,club_season,possession_adjusted_axis,0.0,transition_high,0.3805
+wyscout,full_season_axes,club:Newcastle United,club_season,raw_recovery_axis,0.4355,organized_deep,0.4485
+wyscout,full_season_axes,club:Newcastle United,club_season,possession_adjusted_axis,1.1102230246251565e-16,transition_high,0.6325
+wyscout,full_season_axes,club:Southampton,club_season,raw_recovery_axis,0.17200000000000004,transition_high,0.632
+wyscout,full_season_axes,club:Southampton,club_season,possession_adjusted_axis,0.0,organized_deep,0.476
+wyscout,full_season_axes,club:Stoke City,club_season,raw_recovery_axis,0.12550000000000006,organized_deep,0.5635
+wyscout,full_season_axes,club:Stoke City,club_season,possession_adjusted_axis,0.0,transition_high,0.6395
+wyscout,full_season_axes,club:Swansea City,club_season,raw_recovery_axis,0.2815,organized_deep,0.6135
+wyscout,full_season_axes,club:Swansea City,club_season,possession_adjusted_axis,1.1102230246251565e-16,organized_high,0.585
+wyscout,full_season_axes,club:Tottenham Hotspur,club_season,raw_recovery_axis,0.0,transition_high,1.0
+wyscout,full_season_axes,club:Tottenham Hotspur,club_season,possession_adjusted_axis,0.0,transition_high,0.8695
+wyscout,full_season_axes,club:Watford,club_season,raw_recovery_axis,0.08900000000000008,transition_high,0.8825
+wyscout,full_season_axes,club:Watford,club_season,possession_adjusted_axis,0.0,transition_high,0.708
+wyscout,full_season_axes,club:West Bromwich Albion,club_season,raw_recovery_axis,0.01200000000000001,organized_deep,0.9865
+wyscout,full_season_axes,club:West Bromwich Albion,club_season,possession_adjusted_axis,0.0,organized_high,0.5965
+wyscout,full_season_axes,club:West Ham United,club_season,raw_recovery_axis,0.07450000000000001,organized_deep,0.918
+wyscout,full_season_axes,club:West Ham United,club_season,possession_adjusted_axis,0.0,organized_deep,0.8565
+wyscout,full_season_axes,guardiola_city_2017,verified_coach_spell,raw_recovery_axis,0.0,transition_high,1.0
+wyscout,full_season_axes,guardiola_city_2017,verified_coach_spell,possession_adjusted_axis,0.0,transition_high,0.5045
+wyscout,full_season_axes,klopp_liverpool_2017,verified_coach_spell,raw_recovery_axis,0.0,transition_high,0.998
+wyscout,full_season_axes,klopp_liverpool_2017,verified_coach_spell,possession_adjusted_axis,0.0,organized_high,0.5395
+wyscout,full_season_axes,mourinho_united_2017,verified_coach_spell,raw_recovery_axis,0.21750000000000003,transition_high,0.763
+wyscout,full_season_axes,mourinho_united_2017,verified_coach_spell,possession_adjusted_axis,0.0,transition_high,0.43
+wyscout,full_season_axes,wenger_arsenal_2017,verified_coach_spell,raw_recovery_axis,0.20699999999999996,transition_high,0.751
+wyscout,full_season_axes,wenger_arsenal_2017,verified_coach_spell,possession_adjusted_axis,0.0,organized_deep,0.588
+statsbomb,legacy_full_season_axes,club:AFC Bournemouth,club_season,original_v1_cutoffs,0.0025000000000000577,organized_high,0.858
+statsbomb,legacy_full_season_axes,club:AFC Bournemouth,club_season,pooled_training_club_cutoffs,0.0045000000000000595,organized_high,0.747
+statsbomb,legacy_full_season_axes,club:Arsenal,club_season,original_v1_cutoffs,0.026499999999999968,organized_high,0.3145
+statsbomb,legacy_full_season_axes,club:Arsenal,club_season,pooled_training_club_cutoffs,0.0010000000000000009,transition_high,0.2885
+statsbomb,legacy_full_season_axes,club:Aston Villa,club_season,original_v1_cutoffs,0.007999999999999896,organized_deep,0.937
+statsbomb,legacy_full_season_axes,club:Aston Villa,club_season,pooled_training_club_cutoffs,0.0,organized_deep,0.92
+statsbomb,legacy_full_season_axes,club:Chelsea,club_season,original_v1_cutoffs,0.03200000000000003,transition_high,0.2985
+statsbomb,legacy_full_season_axes,club:Chelsea,club_season,pooled_training_club_cutoffs,0.0035000000000000586,transition_deep,0.5085
+statsbomb,legacy_full_season_axes,club:Crystal Palace,club_season,original_v1_cutoffs,0.01550000000000007,transition_high,0.6545
+statsbomb,legacy_full_season_axes,club:Crystal Palace,club_season,pooled_training_club_cutoffs,0.0025000000000000577,transition_deep,0.505
+statsbomb,legacy_full_season_axes,club:Everton,club_season,original_v1_cutoffs,0.0,organized_deep,0.7455
+statsbomb,legacy_full_season_axes,club:Everton,club_season,pooled_training_club_cutoffs,0.0,organized_deep,0.612
+statsbomb,legacy_full_season_axes,club:Leicester City,club_season,original_v1_cutoffs,0.010499999999999954,transition_high,0.7455
+statsbomb,legacy_full_season_axes,club:Leicester City,club_season,pooled_training_club_cutoffs,0.0,transition_high,0.567
+statsbomb,legacy_full_season_axes,club:Liverpool,club_season,original_v1_cutoffs,0.013499999999999956,transition_high,0.88
+statsbomb,legacy_full_season_axes,club:Liverpool,club_season,pooled_training_club_cutoffs,0.0024999999999999467,transition_high,0.795
+statsbomb,legacy_full_season_axes,club:Manchester City,club_season,original_v1_cutoffs,0.0,transition_high,0.982
+statsbomb,legacy_full_season_axes,club:Manchester City,club_season,pooled_training_club_cutoffs,0.0,transition_high,0.988
+statsbomb,legacy_full_season_axes,club:Manchester United,club_season,original_v1_cutoffs,0.0,organized_high,0.746
+statsbomb,legacy_full_season_axes,club:Manchester United,club_season,pooled_training_club_cutoffs,0.0,organized_high,0.597
+statsbomb,legacy_full_season_axes,club:Newcastle United,club_season,original_v1_cutoffs,0.0,organized_deep,0.9895
+statsbomb,legacy_full_season_axes,club:Newcastle United,club_season,pooled_training_club_cutoffs,0.0,organized_deep,0.9755
+statsbomb,legacy_full_season_axes,club:Norwich City,club_season,original_v1_cutoffs,0.03300000000000003,organized_deep,0.5145
+statsbomb,legacy_full_season_axes,club:Norwich City,club_season,pooled_training_club_cutoffs,0.0015000000000000568,transition_deep,0.5495
+statsbomb,legacy_full_season_axes,club:Southampton,club_season,original_v1_cutoffs,0.007499999999999951,transition_high,0.9375
+statsbomb,legacy_full_season_axes,club:Southampton,club_season,pooled_training_club_cutoffs,0.0030000000000000027,transition_high,0.8825
+statsbomb,legacy_full_season_axes,club:Stoke City,club_season,original_v1_cutoffs,0.0,organized_deep,0.884
+statsbomb,legacy_full_season_axes,club:Stoke City,club_season,pooled_training_club_cutoffs,0.0,organized_deep,0.8
+statsbomb,legacy_full_season_axes,club:Sunderland,club_season,original_v1_cutoffs,0.008000000000000007,transition_deep,0.9555
+statsbomb,legacy_full_season_axes,club:Sunderland,club_season,pooled_training_club_cutoffs,0.0,transition_deep,0.993
+statsbomb,legacy_full_season_axes,club:Swansea City,club_season,original_v1_cutoffs,0.01200000000000001,organized_high,0.667
+statsbomb,legacy_full_season_axes,club:Swansea City,club_season,pooled_training_club_cutoffs,1.1102230246251565e-16,organized_high,0.5025
+statsbomb,legacy_full_season_axes,club:Tottenham Hotspur,club_season,original_v1_cutoffs,0.0040000000000000036,transition_high,0.9015
+statsbomb,legacy_full_season_axes,club:Tottenham Hotspur,club_season,pooled_training_club_cutoffs,0.006000000000000005,transition_high,0.8375
+statsbomb,legacy_full_season_axes,club:Watford,club_season,original_v1_cutoffs,0.0,organized_deep,0.459
+statsbomb,legacy_full_season_axes,club:Watford,club_season,pooled_training_club_cutoffs,0.0,organized_deep,0.4665
+statsbomb,legacy_full_season_axes,club:West Bromwich Albion,club_season,original_v1_cutoffs,0.0,organized_deep,0.6435
+statsbomb,legacy_full_season_axes,club:West Bromwich Albion,club_season,pooled_training_club_cutoffs,0.0010000000000000009,organized_deep,0.7295
+statsbomb,legacy_full_season_axes,club:West Ham United,club_season,original_v1_cutoffs,0.04049999999999998,organized_high,0.426
+statsbomb,legacy_full_season_axes,club:West Ham United,club_season,pooled_training_club_cutoffs,0.00550000000000006,organized_deep,0.308
+statsbomb,full_season_axes,club:AFC Bournemouth,club_season,raw_recovery_axis,0.0045000000000000595,organized_high,0.853
+statsbomb,full_season_axes,club:AFC Bournemouth,club_season,possession_adjusted_axis,0.0,organized_high,0.835
+statsbomb,full_season_axes,club:Arsenal,club_season,raw_recovery_axis,0.0010000000000000009,transition_deep,0.434
+statsbomb,full_season_axes,club:Arsenal,club_season,possession_adjusted_axis,0.0,transition_deep,0.499
+statsbomb,full_season_axes,club:Aston Villa,club_season,raw_recovery_axis,0.0,organized_deep,0.9635
+statsbomb,full_season_axes,club:Aston Villa,club_season,possession_adjusted_axis,0.0,organized_deep,0.8125
+statsbomb,full_season_axes,club:Chelsea,club_season,raw_recovery_axis,0.0035000000000000586,transition_deep,0.736
+statsbomb,full_season_axes,club:Chelsea,club_season,possession_adjusted_axis,0.0,transition_deep,0.763
+statsbomb,full_season_axes,club:Crystal Palace,club_season,raw_recovery_axis,0.0024999999999999467,transition_deep,0.461
+statsbomb,full_season_axes,club:Crystal Palace,club_season,possession_adjusted_axis,0.0,transition_high,0.9005
+statsbomb,full_season_axes,club:Everton,club_season,raw_recovery_axis,0.0,transition_deep,0.731
+statsbomb,full_season_axes,club:Everton,club_season,possession_adjusted_axis,0.0,transition_deep,0.7525
+statsbomb,full_season_axes,club:Leicester City,club_season,raw_recovery_axis,0.0,transition_high,0.567
+statsbomb,full_season_axes,club:Leicester City,club_season,possession_adjusted_axis,0.0,transition_high,0.9775
+statsbomb,full_season_axes,club:Liverpool,club_season,raw_recovery_axis,0.0024999999999999467,transition_high,0.6865
+statsbomb,full_season_axes,club:Liverpool,club_season,possession_adjusted_axis,0.0,organized_deep,0.4895
+statsbomb,full_season_axes,club:Manchester City,club_season,raw_recovery_axis,0.0,transition_high,0.9965
+statsbomb,full_season_axes,club:Manchester City,club_season,possession_adjusted_axis,0.0,transition_high,0.9895
+statsbomb,full_season_axes,club:Manchester United,club_season,raw_recovery_axis,0.0,transition_high,0.85
+statsbomb,full_season_axes,club:Manchester United,club_season,possession_adjusted_axis,0.0,organized_high,0.5885
+statsbomb,full_season_axes,club:Newcastle United,club_season,raw_recovery_axis,0.0,organized_deep,0.943
+statsbomb,full_season_axes,club:Newcastle United,club_season,possession_adjusted_axis,0.0,organized_deep,0.659
+statsbomb,full_season_axes,club:Norwich City,club_season,raw_recovery_axis,0.0014999999999999458,organized_deep,0.528
+statsbomb,full_season_axes,club:Norwich City,club_season,possession_adjusted_axis,0.0,transition_deep,0.5605
+statsbomb,full_season_axes,club:Southampton,club_season,raw_recovery_axis,0.0030000000000000027,transition_high,0.8825
+statsbomb,full_season_axes,club:Southampton,club_season,possession_adjusted_axis,0.0,transition_high,0.9695
+statsbomb,full_season_axes,club:Stoke City,club_season,raw_recovery_axis,0.0,organized_deep,0.9635
+statsbomb,full_season_axes,club:Stoke City,club_season,possession_adjusted_axis,0.0,organized_deep,0.952
+statsbomb,full_season_axes,club:Sunderland,club_season,raw_recovery_axis,1.1102230246251565e-16,transition_deep,0.713
+statsbomb,full_season_axes,club:Sunderland,club_season,possession_adjusted_axis,1.1102230246251565e-16,transition_high,0.565
+statsbomb,full_season_axes,club:Swansea City,club_season,raw_recovery_axis,0.0,organized_high,0.512
+statsbomb,full_season_axes,club:Swansea City,club_season,possession_adjusted_axis,0.0,organized_high,0.631
+statsbomb,full_season_axes,club:Tottenham Hotspur,club_season,raw_recovery_axis,0.006000000000000005,transition_high,0.839
+statsbomb,full_season_axes,club:Tottenham Hotspur,club_season,possession_adjusted_axis,0.0,transition_deep,0.541
+statsbomb,full_season_axes,club:Watford,club_season,raw_recovery_axis,0.0,organized_deep,0.7365
+statsbomb,full_season_axes,club:Watford,club_season,possession_adjusted_axis,0.0,organized_high,0.619
+statsbomb,full_season_axes,club:West Bromwich Albion,club_season,raw_recovery_axis,0.0010000000000000009,organized_deep,0.781
+statsbomb,full_season_axes,club:West Bromwich Albion,club_season,possession_adjusted_axis,0.0,organized_high,0.5215
+statsbomb,full_season_axes,club:West Ham United,club_season,raw_recovery_axis,0.005499999999999949,organized_deep,0.4675
+statsbomb,full_season_axes,club:West Ham United,club_season,possession_adjusted_axis,0.0,organized_high,0.5855

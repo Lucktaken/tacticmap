@@ -1,0 +1,49 @@
+{
+  "adjustment": {
+    "features": [
+      "quick_progression_rate",
+      "defensive_activity_height"
+    ],
+    "target_medians": [
+      0.12,
+      31.5
+    ],
+    "nuisance_fields": [
+      "possession_share"
+    ],
+    "nuisance_medians": [
+      0.5
+    ],
+    "coefficients": [
+      [
+        0.03721799806092704,
+        16.061086998669737
+      ],
+      [
+        0.1770487514956644,
+        31.911660589126647
+      ]
+    ],
+    "rank": 2
+  },
+  "centers": [
+    0.12084770517923532,
+    31.0,
+    0.0008023439452952211,
+    -0.24977965118156753
+  ],
+  "scales": [
+    0.019985503855495614,
+    2.598076211353316,
+    0.01106117622029195,
+    1.1124977522126083
+  ],
+  "center_population": "Twenty pooled training club profiles",
+  "order": [
+    "raw_quick_progression",
+    "raw_defensive_height",
+    "adjusted_progression",
+    "adjusted_action_height"
+  ],
+  "interpretation": "Fixed training cutoffs; full-season descriptive estimates; possession may itself be tactical."
+}

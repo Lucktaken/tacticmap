@@ -1,0 +1,43 @@
+{
+  "completed_at_utc": "2026-12-10T00:37:38.608209+00:00",
+  "protocol_sha256": "bdc3977ae14a8826cb039a843b2cb41a54e1cf01994f50a4c910bfcbe9ce7ca5",
+  "protected_v1_unchanged": true,
+  "inference_scope": "Retrospective exploratory revision. The original holdout has already informed review; training-only fitting does not make this a fresh confirmatory test.",
+  "providers": [
+    "wyscout",
+    "statsbomb"
+  ],
+  "outputs": {
+    "guardiola_barcelona_city.csv": "f35fb945dab44918341e4868ce0c6dff1c5bdf63982cfcd4a9c925f2d7d6eeb2",
+    "statsbomb_classification.csv": "e766c91265cc96452d374e330d5f2b0ee653ff6419b746d8b62e3d82d0f48886",
+    "statsbomb_cluster_bootstrap.csv": "5f6f6b7ef4743466a1d8c3566dacf527acaded00ec236fa8abcda203d54c03a3",
+    "statsbomb_cluster_candidates.csv": "5e599659777c44747d4a0bd2bd68ce1f3fc8b7c5d224eccc3b6cd9ff44111d8f",
+    "statsbomb_cluster_diagnostics.csv": "6b77f6b7a7f1ad7500ebe37faefa4ea3908d2e59693d3d8fed59638382fe6cbb",
+    "statsbomb_cluster_profiles.csv": "4a74bcf9e3737832e779b058b87a000d9a04bc2c0b957b8c9f180827e6bc0c3c",
+    "statsbomb_dominance_audit.csv": "8bd18860042af737199e6aa1c4f9ec72aec8e9a569b57d9ff01cfdc558256498",
+    "statsbomb_feature_reliability.csv": "d76c0e64c27cf6182ba9572d67c497834cbf38f655adbd5c92ddac8b9444d87d",
+    "statsbomb_full_season_axes.csv": "a3b494743c58bb2f07f9e148693ed7d4f955cbf8eeea79770220ffe150c0f50b",
+    "statsbomb_inner_validation.csv": "d8c739b6d9c8123c85a096c9d1ac73eb4cdeb7767b09e45ab549205bcf208ae2",
+    "statsbomb_match_predictions.csv": "855d7aaad5b3a719d81906920d313c82587cfe5e9092b3a482276a5298998a94",
+    "statsbomb_opportunity_counts.csv": "fa7d01930f3c019360856298fe9ab7e1565a12aa79caad95251fbc37adf5d54b",
+    "statsbomb_paired_classification.csv": "3fdd6e59ec041aab92d2c34d32003a9d4b78097cd35d2916818617a3b4d7e416",
+    "statsbomb_permutation_importance.csv": "2883b8d9fdd58ee20af3d84abdf29d7e0193b3da8460c9ad186397c8dfa669ec",
+    "statsbomb_residual_audit.csv": "52d2eb065bab876f2683c61120e75aba671b9d2915654b18e15ed4dc7eb70c1f",
+    "statsbomb_temporal_profiles.csv": "3d9a01b3c7abfec7dc809df3514ab437c0a8c383841e30747aea5ecd74d95814",
+    "wyscout_classification.csv": "2a7185087951e1e1af90176610ce25ead1a7df1bdf5228fa580aebd40844f56b",
+    "wyscout_cluster_bootstrap.csv": "953b042e900d6c782752fd55e8e9a1cc4476f58e0899ff2f2682ca2387898602",
+    "wyscout_cluster_candidates.csv": "e58c2fa939e2ebe123ca9e89b67f1ab4f8c46f8127a88b8eb601b323101aa52c",
+    "wyscout_cluster_diagnostics.csv": "94d72d8124371072781776d2750fd64b2d917bb9d2c41addcc63a52a950d9439",
+    "wyscout_cluster_profiles.csv": "d6cc98029ca3873f20caf8e391d8932d693b21e918f0539c2f1914390293b2b8",
+    "wyscout_dominance_audit.csv": "1fa0487d3e2a2bca126860ad1864d91492cb05facb60d16b76fb14a04927f6a7",
+    "wyscout_feature_reliability.csv": "0a226f454fc7dd2b6d8fc8a49789ba74fc4075a504f5c9e471a187c9d069ede4",
+    "wyscout_full_season_axes.csv": "94785c1d1677dd4c4f9b38fa7286d3c935147867f520d1ad972ee676b610a2c6",
+    "wyscout_inner_validation.csv": "b4c73190c4d08aa6017209d17a8d20653e8ed801e3d49b338b152c190da85902",
+    "wyscout_match_predictions.csv": "f01b7b99f7e39d99a788767d9f78ac61110df3ae69fd37a473c0700b3b96d293",
+    "wyscout_opportunity_counts.csv": "79fa33c21ea70b54345decf9617eada8c8166ef6fa1f36f633e17b0cdd4f35db",
+    "wyscout_paired_classification.csv": "7110786dd9f1b5ff4b9b089802d74c7ea5f4c50dedab5fe6be58db93a8f0f56c",
+    "wyscout_permutation_importance.csv": "96c463b1e5fe7bf06b2fffcc77cfbbb5e06cc14a56717fa26303cd7f85ba1e63",
+    "wyscout_residual_audit.csv": "f4a9a887416c002d4f7562f079ee5a3811baa7ab41b3964756d2edd0aa5828c7",
+    "wyscout_temporal_profiles.csv": "33a3385675c6ff9814f3c111fbd5d60ce5913747da8420928db8eb9683f315e4"
+  }
+}

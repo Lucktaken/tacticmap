@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "bdc3977ae14a8826cb039a843b2cb41a54e1cf01994f50a4c910bfcbe9ce7ca5",
+  "protected_v1_sha256": {
+    "data/processed/team_match_features.parquet": "1e958e719a4e0f4c9a4f9b88abb69ffdd9883120061c71975669f7e1c3434813",
+    "artifacts/model/models.json": "b2e0f2401175f62120d9b2949c3443fbbb80178bf27110fc2cf052e0fd46ee8b",
+    "configs/model_protocol.json": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544",
+    "configs/cohorts.json": "ea8dc7d7074197bbea102676763cc09fbb950f1bdcfa6547eeb9b985d1bf4beb",
+    "configs/simulation_protocol.json": "c14daca8af1bd8786c6a429a03995b84bce7789d493bc6042f51dbe0100ee2ab",
+    "reports/evaluation_lock.json": "1356947d2bc260be013ba6f5d00ede326bb3e681e049f300c2d3e969b239003a",
+    "reports/simulation_lock.json": "a9b708aa802b766bf078316876127a105a02cb97dc95d05e015df77e4c127c56",
+    "reports/final_report.pdf": "e469f612c017a79217e4d64820efbfd2d78b40df146198bb3664b15946f3342e",
+    "reports/project_presentation.mp4": "4b079eb0b54680e03b983c69535a282a52101576edb8b3eb1b74f5065537957c",
+    "models/fitted_models.json": "359c7da7071ad2ee380b32578273d59cf65c93c9e2256aea8e0102240be315c9",
+    "SI671_Project_Proposal.docx": "bdfade710e21ee9e205dbfb9595925923966d94bbc0f4b80c5b5f330b9065945",
+    "SI671_Project_Proposal.pdf": "20ea78c89fc5c16326de21d3f5c56ce0ef1137bb73fff7fcfe906b8a0214cf09",
+    "docs/proposal.md": "d92059fc703e020bcbb4d844a059bbeb8cf4fc66d26aeb0c4c086890ccb0f7b1"
+  },
+  "inference_scope": "Retrospective exploratory revision. The original holdout has already informed review; training-only fitting does not make this a fresh confirmatory test."
+}
