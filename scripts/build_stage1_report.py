@@ -26,13 +26,22 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
-    Image, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle,
+    Flowable, Image, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/stage1_report"
 REV = ROOT / "reports/revision_v2"
 WIDTH = 504
+INK = colors.HexColor("#183B42")
+TEAL = colors.HexColor("#24766E")
+COPPER = colors.HexColor("#B96C43")
+MIST = colors.HexColor("#EEF4F1")
+PAPER_RULE = colors.HexColor("#D7DFDB")
+PAGE_TOPICS = ["RESEARCH OVERVIEW", "CONCEPTS & SOURCES", "DATA & COVERAGE", "REPRESENTATION",
+               "METHODS", "MEASUREMENT & STRUCTURE", "PREDICTIVE EVIDENCE", "TACTICAL MAP",
+               "HISTORICAL COMPARISON", "INTERPRETATION", "MODEL DIAGNOSTICS", "MECHANISM & AUDIT",
+               "REFERENCES", "REFERENCES"]
 INPUTS: set[Path] = set()
 rl_config.invariant = 1
 TABLES: dict[str, tuple[list[str], list[list[str]], list[float] | None]] = {}
@@ -190,7 +199,7 @@ def figures(metrics):
     plt.rcParams.update({"font.size": 9, "axes.titlesize": 10, "axes.spines.top": False,
                          "axes.spines.right": False, "savefig.dpi": 190})
     fig, axes = plt.subplots(1, 2, figsize=(7, 2.65), sharey=True)
-    palette = ["#7f8b95", "#146b82", "#bb6c28", "#745c9e"]
+    palette = ["#AEBAB6", "#24766E", "#B96C43", "#77849B"]
     for ax, p in zip(axes, PROVIDERS):
         for i, algo in enumerate(ALGOS):
             for j, rep in enumerate(REPS):
@@ -217,7 +226,7 @@ def figures(metrics):
         ax.scatter(bg.attack, bg.defense, color="#a7adb3", s=22, label="20 club seasons")
         focal = subset[subset.kind != "club_season"]
         assert len(focal) == 4
-        for (_, r), color in zip(focal.iterrows(), ["#126c85", "#b05237", "#6751a0", "#52804d"]):
+        for (_, r), color in zip(focal.iterrows(), ["#24766E", "#B96C43", "#77849B", "#68764B"]):
             ax.scatter(r.attack, r.defense, color=color, s=38, edgecolors="white", linewidths=.5)
             label = r.coach.split()[-1]
             offsets = {"Guardiola": (7, 5), "Klopp": (-5, 13), "Mourinho": (7, -10), "Wenger": (5, -12)}
@@ -246,7 +255,7 @@ def figures(metrics):
         scale = np.divide(delta, dsd, out=np.ones_like(delta), where=np.abs(dsd)>1e-10)
         low = group.low.to_numpy()/scale
         high = group.high.to_numpy()/scale
-        ax.errorbar(dsd, y, xerr=[dsd-low, high-dsd], fmt="o", color="#146b82", ms=3, lw=.8, capsize=1.5)
+        ax.errorbar(dsd, y, xerr=[dsd-low, high-dsd], fmt="o", color="#24766E", ms=3, lw=.8, capsize=1.5)
         ax.axvline(0, color="#7c8387", lw=.7)
         ax.set(title=title, xlabel="Difference (reference SD)", yticks=y,
                yticklabels=[NAMES[x] for x in group.feature])
@@ -261,22 +270,72 @@ def figures(metrics):
 
 def setup_styles():
     font_dir = Path(matplotlib.get_data_path()) / "fonts/ttf"
-    for name, filename in [("Body", "DejaVuSerif.ttf"), ("BodyBold", "DejaVuSerif-Bold.ttf"),
-                           ("BodyItalic", "DejaVuSerif-Italic.ttf"), ("Sans", "DejaVuSans.ttf"),
+    for name, filename in [("Body", "STIXGeneral.ttf"), ("BodyBold", "STIXGeneralBol.ttf"),
+                           ("BodyItalic", "STIXGeneralItalic.ttf"), ("Sans", "DejaVuSans.ttf"),
                            ("SansBold", "DejaVuSans-Bold.ttf"), ("Mono", "DejaVuSansMono.ttf")]:
         pdfmetrics.registerFont(TTFont(name, str(font_dir / filename)))
     pdfmetrics.registerFontFamily("Body", normal="Body", bold="BodyBold", italic="BodyItalic", boldItalic="BodyBold")
     pdfmetrics.registerFontFamily("Sans", normal="Sans", bold="SansBold", italic="Sans", boldItalic="SansBold")
     return {
-        "body": ParagraphStyle("body", fontName="Body", fontSize=9.5, leading=12.5, spaceAfter=6, textColor=colors.HexColor("#17232e")),
-        "h1": ParagraphStyle("h1", fontName="SansBold", fontSize=20, leading=24, spaceAfter=11, textColor=colors.HexColor("#113a50")),
-        "h2": ParagraphStyle("h2", fontName="SansBold", fontSize=13.3, leading=17, spaceBefore=5, spaceAfter=10, keepWithNext=True, textColor=colors.HexColor("#113a50")),
-        "h3": ParagraphStyle("h3", fontName="SansBold", fontSize=10, leading=14, spaceBefore=5, spaceAfter=5, keepWithNext=True),
-        "cell": ParagraphStyle("cell", fontName="Sans", fontSize=8.1, leading=10.1, spaceAfter=0),
-        "cellhead": ParagraphStyle("cellhead", fontName="SansBold", fontSize=8.1, leading=10.1, textColor=colors.white),
+        "body": ParagraphStyle("body", fontName="Body", fontSize=10.6, leading=12.8, spaceAfter=6, textColor=colors.HexColor("#253335")),
+        "h1": ParagraphStyle("h1", fontName="SansBold", fontSize=24, leading=27, spaceAfter=11, textColor=INK),
+        "h2": ParagraphStyle("h2", fontName="SansBold", fontSize=14.1, leading=18.2, textColor=INK),
+        "h3": ParagraphStyle("h3", fontName="SansBold", fontSize=9.1, leading=12.5, spaceBefore=7, spaceAfter=5, keepWithNext=True, textColor=TEAL),
+        "cell": ParagraphStyle("cell", fontName="Sans", fontSize=8.1, leading=10.1, spaceAfter=0, textColor=colors.HexColor("#293C3D")),
+        "cellhead": ParagraphStyle("cellhead", fontName="SansBold", fontSize=7.5, leading=9.7, textColor=INK),
         "caption": ParagraphStyle("caption", fontName="Sans", fontSize=8, leading=10.6, spaceAfter=8, textColor=colors.HexColor("#48535c")),
-        "reference": ParagraphStyle("reference", fontName="Body", fontSize=9, leading=12.4, spaceAfter=12, wordWrap="LTR"),
+        "reference": ParagraphStyle("reference", fontName="Body", fontSize=10, leading=12.4, spaceAfter=11, wordWrap="LTR", textColor=colors.HexColor("#253335")),
+        "inset": ParagraphStyle("inset", fontName="Body", fontSize=10.3, leading=12.9, textColor=INK),
     }
+
+
+class SectionBand(Flowable):
+    """An editorial section heading with a narrow color bar and a quiet rule."""
+    def __init__(self, text, style):
+        super().__init__()
+        self.para = Paragraph(inline(text), style)
+        self.keepWithNext = True
+        self.spaceAfter = 7
+
+    def wrap(self, available_width, available_height):
+        self.width = available_width
+        _, self.para_height = self.para.wrap(available_width-16, available_height)
+        self.height = self.para_height+10
+        return self.width, self.height
+
+    def draw(self):
+        c = self.canv
+        c.setFillColor(COPPER)
+        c.roundRect(0, 7, 4, self.para_height+1, 1.8, fill=1, stroke=0)
+        self.para.drawOn(c, 15, 7)
+        c.setStrokeColor(PAPER_RULE)
+        c.setLineWidth(.5)
+        c.line(15, 0, self.width, 0)
+
+
+class InsetNote(Flowable):
+    """A bounded interpretation/result note, retaining the exact manuscript text."""
+    def __init__(self, text, style, label):
+        super().__init__()
+        self.para = Paragraph(inline(text), style)
+        self.label = label
+        self.spaceAfter = 9
+
+    def wrap(self, available_width, available_height):
+        self.width = available_width
+        _, self.para_height = self.para.wrap(available_width-26, available_height)
+        self.height = self.para_height+27
+        return self.width, self.height
+
+    def draw(self):
+        c = self.canv
+        c.setFillColor(MIST)
+        c.roundRect(0, 0, self.width, self.height, 5, fill=1, stroke=0)
+        c.setFillColor(TEAL)
+        c.rect(0, 0, 3, self.height, fill=1, stroke=0)
+        c.setFont("SansBold", 7)
+        c.drawString(13, self.height-14, self.label)
+        self.para.drawOn(c, 13, 10)
 
 
 def inline(text):
@@ -285,7 +344,7 @@ def inline(text):
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
     def url_link(match):
         url = match[0].rstrip(".,;")
-        return '<link href="'+url+'" color="#146b82">'+url+"</link>"+match[0][len(url):]
+        return '<link href="'+url+'" color="#24766E">'+url+"</link>"+match[0][len(url):]
     text = re.sub(r"https?://[^\s<]+", url_link, text)
     return text
 
@@ -299,12 +358,27 @@ def render():
     manuscript = source("reports/stage1_report/manuscript.md").read_text(encoding="utf-8")
     assert manuscript.count("<!-- pagebreak -->") == 13
     story, expanded, paragraph = [], [], []
+    manuscript_page = 1
+    current_heading = ""
+    abstract_paragraph = 0
 
     def flush():
+        nonlocal abstract_paragraph
         if paragraph:
             txt = " ".join(paragraph)
             kind = "caption" if re.match(r"(?:Figure |Table |StatsBomb open)", txt) else "body"
-            story.append(Paragraph(inline(txt), styles[kind]))
+            if manuscript_page == 1 and txt.startswith("Yifei Xu |"):
+                pass  # First-page author/course/date are drawn in the title panel.
+            elif current_heading == "Abstract" and manuscript_page == 1:
+                abstract_paragraph += 1
+                if abstract_paragraph == 2:
+                    story.append(InsetNote(txt, styles["inset"], "KEY FINDING / EXPLORATORY EVIDENCE"))
+                else:
+                    story.append(Paragraph(inline(txt), styles["body"]))
+            elif txt.startswith("**Exploratory boundary.**"):
+                story.append(InsetNote(txt, styles["inset"], "EVALUATION BOUNDARY"))
+            else:
+                story.append(Paragraph(inline(txt), styles[kind]))
             expanded.extend([txt, ""])
             paragraph.clear()
 
@@ -314,25 +388,36 @@ def render():
         elif line.startswith("<!-- pagebreak"):
             flush()
             story.append(PageBreak())
+            manuscript_page += 1
             expanded.extend(["---", ""])
         elif line.startswith("#"):
             flush()
             n = len(line)-len(line.lstrip("#"))
-            story.append(Paragraph(inline(line[n:].strip()), styles[f"h{n}"]))
+            current_heading = line[n:].strip()
+            if n == 1:
+                story.append(Spacer(1, 92))
+            elif n == 2 and current_heading == "Abstract":
+                story.append(Paragraph("ABSTRACT", styles["h3"]))
+            elif n == 2:
+                story.append(SectionBand(current_heading, styles["h2"]))
+            else:
+                story.append(Paragraph(inline(current_heading), styles[f"h{n}"]))
             expanded.extend([line, ""])
         elif line.startswith("::: table "):
             flush()
             key = line.split()[-1]
             headers, rows, widths = TABLES[key]
-            cells = [[Paragraph(inline(str(x)), styles["cellhead" if i == 0 else "cell"]) for x in row] for i, row in enumerate([headers]+list(rows))]
+            cells = [[Paragraph(inline(("SOURCE" if x == "Provider" else str(x).upper()) if i == 0 else str(x)), styles["cellhead" if i == 0 else "cell"]) for x in row] for i, row in enumerate([headers]+list(rows))]
             tab = Table(cells, colWidths=widths, repeatRows=1, hAlign="LEFT")
             tab.setStyle(TableStyle([
-                ("BACKGROUND", (0,0), (-1,0), colors.HexColor("#153e52")),
-                ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.HexColor("#f0f4f6"), colors.white]),
+                ("BACKGROUND", (0,0), (-1,0), MIST),
+                ("LINEABOVE", (0,0), (-1,0), 1.3, TEAL),
+                ("LINEBELOW", (0,0), (-1,0), .6, TEAL),
+                ("ROWBACKGROUNDS", (0,1), (-1,-1), [colors.white, colors.HexColor("#F5F6F2")]),
                 ("VALIGN", (0,0), (-1,-1), "TOP"),
                 ("LEFTPADDING", (0,0), (-1,-1), 5), ("RIGHTPADDING", (0,0), (-1,-1), 5),
-                ("TOPPADDING", (0,0), (-1,-1), 2.6), ("BOTTOMPADDING", (0,0), (-1,-1), 2.6),
-                ("LINEBELOW", (0,-1), (-1,-1), .4, colors.HexColor("#a7b5bd")),
+                ("TOPPADDING", (0,0), (-1,-1), 2.4), ("BOTTOMPADDING", (0,0), (-1,-1), 2.4),
+                ("LINEBELOW", (0,-1), (-1,-1), .5, PAPER_RULE),
             ]))
             story.extend([tab, Spacer(1, 8)])
             expanded.append("| " + " | ".join(headers) + " |")
@@ -375,21 +460,68 @@ def render():
             paragraph.append(line)
     flush()
 
-    def footer(canvas, doc):
+    def furniture(canvas, doc):
         canvas.saveState()
-        canvas.setStrokeColor(colors.HexColor("#d0d9df"))
-        canvas.line(54, 39, 558, 39)
-        canvas.setFont("Sans", 7.3)
-        canvas.setFillColor(colors.HexColor("#58656f"))
-        canvas.drawString(54, 27, "tacticmap | SI 671 | Stage 1 author-review draft")
-        canvas.drawRightString(558, 27, str(doc.page))
+        if doc.page == 1:
+            canvas.setFillColor(INK)
+            canvas.rect(0, 650, 612, 142, fill=1, stroke=0)
+            canvas.setFillColor(COPPER)
+            canvas.rect(0, 646, 612, 4, fill=1, stroke=0)
+            canvas.setStrokeColor(colors.HexColor("#376168"))
+            canvas.setLineWidth(.8)
+            canvas.roundRect(425, 665, 150, 102, 3, fill=0, stroke=1)
+            canvas.line(500, 665, 500, 767)
+            canvas.circle(500, 716, 20, fill=0, stroke=1)
+            canvas.rect(425, 694, 20, 44, fill=0, stroke=1)
+            canvas.rect(555, 694, 20, 44, fill=0, stroke=1)
+            canvas.rect(425, 706, 6, 20, fill=0, stroke=1)
+            canvas.rect(569, 706, 6, 20, fill=0, stroke=1)
+            canvas.circle(500, 716, 1.2, fill=1, stroke=0)
+            canvas.setFillColor(colors.HexColor("#C5DDD4"))
+            canvas.setFont("SansBold", 7.5)
+            canvas.drawString(54, 769, "FOOTBALL TACTICS / DATA MINING / SI 671")
+            canvas.setFillColor(colors.white)
+            canvas.setFont("SansBold", 34)
+            canvas.drawString(54, 728, "tacticmap")
+            canvas.setFont("Body", 19)
+            canvas.drawString(54, 702, "Modeling Football Tactical Style")
+            canvas.drawString(54, 681, "from Event Data")
+            canvas.setFont("Sans", 8)
+            canvas.setFillColor(colors.HexColor("#DAE5E0"))
+            canvas.drawString(54, 659, "Yifei Xu   /   Individual project   /   December 9, 2026")
+        else:
+            canvas.setFillColor(TEAL)
+            canvas.rect(54, 762, 16, 3, fill=1, stroke=0)
+            canvas.setFont("SansBold", 7.2)
+            canvas.drawString(77, 761, "TACTICMAP  /  " + PAGE_TOPICS[min(doc.page-1,13)])
+            canvas.setFont("Sans", 7)
+            canvas.setFillColor(colors.HexColor("#7B8985"))
+            canvas.drawRightString(558, 761, "SI 671 / RESEARCH REPORT")
+            canvas.setStrokeColor(PAPER_RULE)
+            canvas.setLineWidth(.5)
+            canvas.line(54, 750, 558, 750)
+        canvas.setStrokeColor(PAPER_RULE)
+        canvas.line(54, 43, 558, 43)
+        canvas.setFillColor(INK)
+        canvas.setFont("SansBold", 8)
+        canvas.drawString(54, 27, "tacticmap")
+        canvas.setFont("Sans", 7)
+        canvas.setFillColor(colors.HexColor("#74827D"))
+        canvas.drawString(115, 27, "EDITORIAL EDITION / AUTHOR-REVIEW DRAFT")
+        canvas.setFont("SansBold", 13)
+        canvas.setFillColor(COPPER)
+        canvas.drawRightString(539, 25, f"{doc.page:02d}")
+        canvas.setFillColor(colors.HexColor("#74827D"))
+        canvas.setFont("Sans", 7)
+        canvas.drawRightString(558, 27, "/ 14")
         canvas.restoreState()
 
     pdf = OUT / "tacticmap_report.pdf"
     doc = SimpleDocTemplate(str(pdf), pagesize=letter, rightMargin=54, leftMargin=54,
-                            topMargin=43, bottomMargin=52, title="tacticmap: Modeling Football Tactical Style from Event Data",
+                            topMargin=50, bottomMargin=53, title="tacticmap: Modeling Football Tactical Style from Event Data",
                             author="Yifei Xu", pageCompression=1)
-    doc.build(story, onFirstPage=footer, onLaterPages=footer)
+    doc.build(story, onFirstPage=furniture, onLaterPages=furniture)
+    (OUT / "tacticmap_report_editorial.pdf").write_bytes(pdf.read_bytes())
     (OUT / "report.md").write_text("\n".join(expanded), encoding="utf-8", newline="\n")
 
 
@@ -418,9 +550,10 @@ def main():
         "submission_constraint": "10-15 pages inclusive, including references and appendices; latest author-supplied guide overrides earlier incomplete PDF",
         "inference_scope": lock["inference_scope"],
         "build_command": "python scripts/build_stage1_report.py",
+        "template": "editorial-1.0: ink/teal/copper, STIX text, title panel and chapter navigation",
         "inputs_sha256": {str(p.relative_to(ROOT)).replace('\\', '/'): sha(p) for p in sorted(INPUTS)},
         "builder_sha256": sha(Path(__file__)),
-        "outputs_sha256": {str(p.relative_to(ROOT)).replace('\\', '/'): sha(p) for p in sorted([OUT / "tacticmap_report.pdf", OUT / "report.md"] + list(FIGURES.values()))},
+        "outputs_sha256": {str(p.relative_to(ROOT)).replace('\\', '/'): sha(p) for p in sorted([OUT / "tacticmap_report.pdf", OUT / "tacticmap_report_editorial.pdf", OUT / "report.md"] + list(FIGURES.values()))},
         "frozen_v1_verified": len(lock["protected_v1_sha256"]),
         "include_sources": {
             "questions": "reports/revision_v2/rq_evidence.csv",
@@ -439,7 +572,7 @@ def main():
         },
     }
     (OUT / "evidence_manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8", newline="\n")
-    print("Built stage-one PDF, expanded Markdown, three figures and evidence manifest.")
+    print("Built editorial PDF, identical canonical PDF, expanded Markdown, three figures and evidence manifest.")
 
 
 if __name__ == "__main__":

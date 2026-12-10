@@ -2,6 +2,8 @@
 
 Status: author-review draft. Research baseline: merged PR18, commit `5e7ab765ee5a201b50ecd4de970d8ed6eb071221`. This stage tracks #19, leaves it open for author acceptance, and does not implement #20 or #21.
 
+Current presentation: `tacticmap_report_editorial.pdf`, the regenerated editorial edition. Its title panel, STIX text, chapter navigation, interpretation callouts, table rules and figure palette replace the earlier plain template. The complete source content and accepted numerical results are retained. The canonical `tacticmap_report.pdf` has identical bytes; the distinct filename makes the current design easy to distinguish in document viewers.
+
 ## Governing requirements
 
 The author supplied a one-page course guide and then pasted a more specific requirement: the detailed final PDF must contain at least ten and no more than fifteen pages. The latest instruction governs. This draft contains 14 pages including references and appendices, with title and individual author Yifei Xu. No separate cover page is excluded from the count. The local course PDF is preserved outside the commit; it is not redistributed.

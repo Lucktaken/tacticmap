@@ -8,6 +8,7 @@ Merged PR18 at `5e7ab76` is the accepted research baseline. The report, software
 
 - [x] Stage 1 / #19: draft a self-contained 14-page English report with RQ1-4, methods/results, principal-material provenance, 21 active references including AI attribution, qualified quadrant/history analysis, and the conditional simulation appendix. The access audit retires unavailable AP01, repairs paper entry points and distinguishes abstract/record/full-text access.
 - [x] Supply editable manuscript, expanded Markdown, reproducible report builder, numerical/source audit and layout review evidence under `reports/stage1_report/`.
+- [x] Replace the plain report template with the editorial edition; regenerate `tacticmap_report_editorial.pdf` and the canonical PDF, retain 14 pages and byte-identical manuscript content, and inspect the new layout page by page.
 - [ ] Obtain author review and approval of the report PR; do not merge automatically or unblock #20 based on file production alone.
 - [ ] Stage 2 / #20: implement the approved offline research explorer, validate installation and synchronize actual run/inspection instructions into the report.
 - [ ] Stage 3 / #21: produce a separate five-minute video from the accepted report and working software.

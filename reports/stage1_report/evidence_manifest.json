@@ -4,6 +4,7 @@
   "submission_constraint": "10-15 pages inclusive, including references and appendices; latest author-supplied guide overrides earlier incomplete PDF",
   "inference_scope": "Retrospective exploratory revision. The original holdout has already informed review; training-only fitting does not make this a fresh confirmatory test.",
   "build_command": "python scripts/build_stage1_report.py",
+  "template": "editorial-1.0: ink/teal/copper, STIX text, title panel and chapter navigation",
   "inputs_sha256": {
     "assets/statsbomb-logo.png": "8ba5480785f0dc4be2342ec47c70509483eb79287f85f92be1dfba36fc2872a7",
     "configs/research_revision_v2.json": "bdc3977ae14a8826cb039a843b2cb41a54e1cf01994f50a4c910bfcbe9ce7ca5",
@@ -44,13 +45,14 @@
     "reports/stage1_report/reference_access.csv": "fb9e07b17d191c37d04d908abf67e195db9ce2f20cb45e11bf0c35fe40e79266",
     "src/tacticmap/features.py": "0924cc2e570208f6c876925162daffdd84441646207480a77397e6fe4a7bbd78"
   },
-  "builder_sha256": "9ed198238ad65f2647d87647c564892d2ca37958f1e440ec345a10e223d849ac",
+  "builder_sha256": "9cc248006a0b7cc91789bc9cd72cec87a63ffd35791d5cf0b33853d74165e68c",
   "outputs_sha256": {
-    "reports/stage1_report/figures/classification.png": "72d896f189a0b8907306b3bba4776eb1bcc00659c56d3d9e95244b13643e610d",
-    "reports/stage1_report/figures/historical.png": "fb9a59c2620836f70e3878dbadd7c0bf4f6e10aaf04141115f495e5c4496e8ed",
-    "reports/stage1_report/figures/quadrants.png": "016e0bcc1b617ed478f8cb80a87bc1e59579ed29286be9b3fab99457d4cbf0ea",
+    "reports/stage1_report/figures/classification.png": "e9fcb0b36e33ba472438db562d8e8bba9724af119d2cc6436988ca2b8f3c74c2",
+    "reports/stage1_report/figures/historical.png": "69b6e2aec44a54cac6808aad4119763caee3eff7ac699ce3c2c6ee07b2892f3c",
+    "reports/stage1_report/figures/quadrants.png": "a8dc92db35356086ec72afcba7b11c82f8bf0482430f2030d5492b1a0705cb1d",
     "reports/stage1_report/report.md": "d4af23c864b799fa13f6aeb4d098de8d69875f7a0ac186836049238201cd2cc0",
-    "reports/stage1_report/tacticmap_report.pdf": "464f75acaad73d5ef3380d500786655b2d7ff6818c4c936de19677205ff8b045"
+    "reports/stage1_report/tacticmap_report.pdf": "9ac218904dd2d525908d9792cebd1b77d43fed1108f5444990c4a583e1bc4119",
+    "reports/stage1_report/tacticmap_report_editorial.pdf": "9ac218904dd2d525908d9792cebd1b77d43fed1108f5444990c4a583e1bc4119"
   },
   "frozen_v1_verified": 13,
   "include_sources": {

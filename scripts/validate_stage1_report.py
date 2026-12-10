@@ -25,6 +25,7 @@ def main():
         assert build.sha(ROOT / path) == expected, path
 
     pdf = PdfReader(OUT / "tacticmap_report.pdf")
+    assert (OUT / "tacticmap_report_editorial.pdf").read_bytes() == (OUT / "tacticmap_report.pdf").read_bytes()
     assert len(pdf.pages) == 14, "Manual page plan changed; review cross-references and layout."
     assert 10 <= len(pdf.pages) <= 15
     text = "\n".join(p.extract_text() for p in pdf.pages)
@@ -34,7 +35,7 @@ def main():
     assert pdf.metadata.author == "Yifei Xu"
     assert "Modeling Football Tactical Style" in pdf.metadata.title
     assert all(len(p.extract_text()) > 1500 for p in pdf.pages), "Sparse overflow page."
-    headings = ["Abstract", "2. Sources", "3. Data", "4. Representation", "5. Data-mining",
+    headings = ["ABSTRACT", "2. Sources", "3. Data", "4. Representation", "5. Data-mining",
                 "6. Results", "7. Results", "8. What", "9. Across", "10. Conclusions",
                 "Appendix A.", "Appendix B.", "References (1", "References (2"]
     for p, h in zip(pdf.pages, headings):
@@ -155,6 +156,7 @@ def main():
                "independent_prose_value_checks": len(audit), "citations_resolved": len(cited),
                "clickable_links": len(links), "embedded_fonts": sorted(embedded),
                "active_reference_access_records": len(active), "retired_unavailable_reference": "AP01",
+               "template": "editorial-1.0", "named_editorial_pdf_matches_canonical": True,
                "frozen_v1_files_unchanged": len(lock["protected_v1_sha256"]),
                "pdf_sha256": build.sha(OUT / "tacticmap_report.pdf"),
                "scope": "Artifact, source and numerical checks; not expert validation, author approval or teaching-team access verification"}

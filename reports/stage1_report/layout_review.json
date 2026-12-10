@@ -1,8 +1,11 @@
 {
   "reviewer": "OpenAI Codex visual inspection; not independent human review",
-  "pdf_sha256": "464f75acaad73d5ef3380d500786655b2d7ff6818c4c936de19677205ff8b045",
+  "pdf_sha256": "9ac218904dd2d525908d9792cebd1b77d43fed1108f5444990c4a583e1bc4119",
+  "previous_plain_template_pdf_sha256": "464f75acaad73d5ef3380d500786655b2d7ff6818c4c936de19677205ff8b045",
+  "current_review_file": "tacticmap_report_editorial.pdf",
+  "template": "editorial-1.0",
   "pages_reviewed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
-  "method": "After the citation access correction, all 14 pages were rendered with Poppler at 90 dpi and inspected in contact sheets; reference pages 13-14 additionally inspected at 120 dpi. Earlier dense-page/figure review is retained.",
+  "method": "New editorial template: all 14 pages rendered with Poppler at 100 dpi and visually inspected in contact sheets. The title page and final changed source-header pages 3, 6, 7, 11 and reference page 14 were additionally inspected individually at 100-130 dpi. Scientific prose is byte-identical to the preceding citation-corrected Markdown.",
   "checks": {
     "page_count_includes_references_and_appendices": 14,
     "clipping_or_text_overlap_observed": false,
@@ -18,7 +21,9 @@
     "Separated focal-coach labels in the quadrant figure.",
     "Removed sentence punctuation from the repository hyperlink target.",
     "Added all numbered table captions and corrected occupancy metric to Jensen-Shannon distance.",
-    "Retired unavailable AP01, repaired reference entry points, labeled access scopes and rechecked both reference pages."
+    "Retired unavailable AP01, repaired reference entry points, labeled access scopes and rechecked both reference pages.",
+    "Rebuilt the complete PDF using the editorial title panel, STIX body, chapter headers, callouts and light table rules.",
+    "Used SOURCE for the narrow provider header to avoid an awkward split; verified the named editorial PDF and canonical PDF have identical bytes."
   ],
   "remaining_gate": "Author review and instructor artifact access are pending; software and video remain separate stages."
 }

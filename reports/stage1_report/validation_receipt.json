@@ -12,12 +12,14 @@
     "/AAAAAA+DejaVuSans",
     "/AAAAAA+DejaVuSans-Bold",
     "/AAAAAA+DejaVuSansMono",
-    "/AAAAAA+DejaVuSerif",
-    "/AAAAAA+DejaVuSerif-Bold"
+    "/AAAAAA+STIXGeneral-Bold",
+    "/AAAAAA+STIXGeneral-Regular"
   ],
   "active_reference_access_records": 21,
   "retired_unavailable_reference": "AP01",
+  "template": "editorial-1.0",
+  "named_editorial_pdf_matches_canonical": true,
   "frozen_v1_files_unchanged": 13,
-  "pdf_sha256": "464f75acaad73d5ef3380d500786655b2d7ff6818c4c936de19677205ff8b045",
+  "pdf_sha256": "9ac218904dd2d525908d9792cebd1b77d43fed1108f5444990c4a583e1bc4119",
   "scope": "Artifact, source and numerical checks; not expert validation, author approval or teaching-team access verification"
 }
