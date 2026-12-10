@@ -1,65 +1,50 @@
-# Tactical model: implementation and evaluation contract
+# Tactical research model and software boundary
 
-Status: agreed implementation plan, 2026-12-09. No model has been fitted. This contract clarifies the frozen proposal through TODO; it does not edit the proposal. Material definitions remain subject to source review.
+Status: revised research content for PR18 after author review, 2026-12-09. The original proposal is unchanged. V1 is archived fitted work; v2 is a retrospective exploratory revision with separate outputs and protocols. The author accepted this research content for merge through PR18.
 
-## Research object and model boundary
+## Objective and units
 
-The research object is a contextual tactical profile for a coach, team, and coaching spell. The course model learns an interpretable descriptive representation of match behavior. Its behavioral parameter specification provides a path toward executable tactics. An executable scenario must be separately implemented and evaluated before making behavioral simulation claims.
+The research object is a contextual profile of a team, season and verified coaching spell, with a longer-term route toward executable football tactics. Current estimates describe observed behavior. They do not identify a coach's utility, a complete tactical policy, or a mapping from event rates to simulator controls.
 
-## Inputs
+Three units must remain distinct:
 
-- Provider-versioned match events, match IDs, periods, ordered times, action types and outcomes, normalized locations, and reconstructed possessions.
-- Coaching-spell IDs for aggregation and comparison. Coach identities, expected schools, and names must not enter clustering features or select a solution.
-- Score before each action, player-count state, venue, and independently sourced pre-match opponent strength for contextual analysis. Document unavailable fields instead of manufacturing them.
-- A reviewed concept-to-feature map, inclusion rules, and source-specific coverage/definition checks.
+- **Team-match:** the input measurement and supervised-prediction unit. Both opponents share their fixture split and resampling draw.
+- **Training club profile:** the unsupervised unit, defined by mean match features over that club's training period. Club-level nuisance adjustment is fitted on these twenty training profiles.
+- **Descriptive season or coaching spell:** a pooled count/location summary using all eligible appearances, separate from predictive testing. Named spells require recorded coach identity; full club-season backgrounds do not impute a coach.
 
-## Learned objects and inference
+## Inputs and learned objects
 
-1. Build one supported feature vector per team-match from the proposed 12 to 16 features. Retain counts and missingness. State the actual eligible dimensions rather than guaranteeing all candidates will be observable.
-2. Fit missing-value rules, scaling, feature eligibility, and any data-derived settings on training matches only. Save the fitted transformation and feature order.
-3. Fit hierarchical clustering on transformed training team-match vectors. Select the feasible grouping using a training-only selection protocol that is written before model comparison. Expected coach quadrants never influence selection.
-4. Save the hierarchy, selected grouping, cluster feature summaries, and a representative training medoid per cluster under the declared distance. A medoid must correspond to an actual training observation.
-5. For an unseen match, compute the same features, apply the saved transformation, and assign to the nearest saved medoid under the declared metric. Specify missing-feature and out-of-support rejection rules before holdout use. This is a prototype assignment extension; agglomerative clustering is not refitted on the query.
-6. Aggregate eligible match assignments into each spell's style distribution, retaining context breakdowns and uncertainty. Export pooled observable features and quadrant indices separately. A mixture across match styles allows adaptation within a spell.
+1. Start from the source-versioned, audited v1 events/sufficient statistics and original chronological fixture split. Do not overwrite the v1 feature table, models, locks or archived report/video.
+2. Audit every original indicator's temporal stability, opportunity counts and dominance associations. Temporal correlation combines noise and actual change; it is not pure reliability or construct validity.
+3. Build raw sixteen-feature and conditional fifteen-feature representations. Exclude possession from conditional targets; regress the remaining features on possession, with opponent pre-match points per game and venue as a sensitivity. Imputation and regression use training data only. Possession may itself express tactics, so retain both raw and conditional outputs.
+4. For discovery, fit nuisance effects at the same club-profile unit that is clustered. The first-pass match-adjusted results are preserved to show why orthogonality at one unit does not guarantee orthogonality after aggregation. Standardize twenty club profiles and compare Ward/Euclidean with seeded k-means for K=2-6. Keep expected school labels out of every fit and selection rule.
+5. Save fitted hierarchies, scaling, medoid club profiles, candidate K diagnostics, assignment fidelity and full-pipeline fixture-bootstrap stability. A Gaussian geometry diagnostic is conditional on its unimodal covariance assumptions, not proof of discrete schools. V2 conditional groups are unstable; continuous profiles are the primary interpretation.
+6. For predictive diagnostics, fit twenty-class logistic and random-forest models on team-match rows. Nuisance effects are fitted at match level within every forward inner fold. Compare full/adjusted representations with the possession/forward-pass baseline on identical held-out fixtures. Prediction is club recognition, not coach recognition or tactical-school ground truth.
+7. Keep original-definition held-out axes, all-season original-definition axes, pooled-club-cutoff variants and recovery-only conditional axes separate. The revised recovery axis removes the sparse shot-share component. All-season maps are descriptive; they do not validate prediction. Boundary probability is explicitly retained alongside the four quadrant frequencies.
+8. For the proposal's Guardiola Barcelona-City comparison, use only the five original parity-screened observables with raw units and uncertainty. Do not infer a common cross-provider cluster, sixteen-feature distance or tactical-school score. World Cup parity is not historical transportability proof.
 
-No observed feature is automatically a decision-policy coefficient. Keep measured frequencies, inferred preferences, and unestimated behavioral controls distinct. Multiple tactical mechanisms can produce similar event summaries.
+## New data and inference boundary
 
-## Required outputs
+Saved transformations have a provider, reference season, feature order and unit. A V2 club-profile medoid cannot classify a single match by treating it as a club mean. Any later period/profile assignment must use the same aggregation and adjustment unit and disclose its support status. The existing v1 99th-percentile support rule belongs to v1; it is not automatically validated for the new profile model. Until a v2 support rule is calibrated, new-season or new-provider group assignments must be labeled unvalidated rather than silently accepted.
 
-| Output | Required content |
-|---|---|
-| `reports/model_spec.json` | Inputs, schema/version, feature eligibility, training IDs, transform, distance/linkage, group-selection rule, prototype assignment and rejection rules, seed, source/configuration hashes |
-| `artifacts/model/` (ignored cache) | Serialized fitted transformation, hierarchy, grouping and training prototypes; regeneration command required |
-| `reports/cluster_summary.csv` | Group sizes, feature summaries, representative matches, stability and interpretation limits |
-| `reports/profile_summary.csv` | Coach/team/spell, sample counts, pooled features, style distribution, axes, context and uncertainty |
-| `reports/parameter_spec.json` | Concept, source locator, unit/range, intended behavioral effect, data requirement, estimator if supported, estimate status and limitations for each parameter |
-| `reports/rq_evidence.csv` | RQ, methods, source/data versions, outputs, results, uncertainty, unanswered parts |
+The classifier accepts measured provider-specific team-match features and does not take coach or club labels as predictors. Portable logistic exports contain nuisance coefficients, scaling, class order and fitted coefficients. Forest metadata identify a separate local fitted object; a metadata JSON alone is not an executable forest. Stage two will decide the validated lightweight model bundle.
 
-Final small tables/specifications may be committed. Large cached models and raw events remain reproducible from versioned inputs.
+## Required evidence and outputs
 
-## Distinct evaluation questions
+All v2 research tables and content are under `reports/revision_v2/`; fitted working objects are under `artifacts/revision_v2/`. Small fitted JSON copies are available in the research `fitted/` folder for inspection.
 
-| Layer | Required evidence | Insufficient by itself |
+| Question | Evidence | Important limitation |
 |---|---|---|
-| Construct correspondence, RQ1 | Contextual material coding and a training-only sequence pilot, including counterexamples and failed attempts | Recognizable coach names or attractive quadrant placement |
-| Discovered structure, RQ2 | Cluster summaries, representative sequences, training resampling stability, and algorithm/feature comparisons | One silhouette score |
-| Continuity/adaptation, RQ3 | At least one eligible same-coach cross-spell pair and one eligible documented professional-tie pair, with contextual and provider checks | An assumed coaching relationship or a single historical final |
-| Generalization, RQ4 | Whole-match chronological holdout, same-case baseline comparisons, uncertainty and sensitivity with frozen settings | Reusing holdout data to tune definitions or groups |
-| Behavioral fidelity, RQ5 | Implemented mechanisms plus held-out trajectories and a retreat-to-shape baseline in a scoped scenario | Plausible animation or anonymous tracking assigned to a famous coach |
+| RQ1 measurement | All-feature temporal correlations, opportunity counts, dominance audit | Temporal stability is not observed intent or expert validity |
+| RQ2 structure | Unit-aligned raw/conditional clustering, algorithms, candidate K, medoids, refitted bootstrap and null diagnostics | Linear adjustment removes an algebraic association, not a causal coach effect; weak groups remain weak |
+| RQ3 continuity | Same-provider core pairs plus five-field Guardiola Barcelona-City comparison | Coach, roster, era, competition and source remain confounded |
+| RQ4 discrimination | Twenty-class match predictions, baseline, paired fixture intervals, inner selection and permutation diagnostics | V1 holdout informed review; v2 is retrospective exploratory evidence |
+| RQ5 appendix | Existing anonymous five-second movement experiment | No named-coach linkage, unique policy identification or complete game engine |
 
-## Required comparisons and ablations
+Exact settings are in `configs/research_revision_v2.json` and `configs/research_unit_sensitivity.json`. The second records the targeted unit-alignment correction after the first-pass diagnostic. Supplementary Holm reporting covers the twelve declared learner/representation/provider contrasts; it does not make them confirmatory. A new season or reserved dataset is needed before a stronger generalization claim.
 
-- Keep the proposal's possession-share/forward-pass-share representation baseline on identical eligible cases. Do not compare raw distance magnitudes between differently dimensioned representations; compare common identification or stability outcomes.
-- Compare hierarchical clustering with a seeded k-means comparator using the same transformed training data, admissible group counts, selection budget, and evaluation population. Record restarts and other settings. This is a methodological comparator added after the proposal, not a claim of a new algorithm.
-- Remove attack/progression, passing, and defensive feature families in turn using families fixed from the concept map. Refit each variant on training data, then freeze it before holdout evaluation. Report redundancy and coverage changes.
-- Check sensitivity to the proposal's timing windows, component weights, defensive-event definitions, context restrictions, and provider mappings. Do not select a preferred variant by desired coach positions or holdout performance.
-- Separate resampling used to assess a fitted model with frozen transforms from full training-pipeline resampling used to assess discovery stability. Preserve whole-match dependencies in both.
-- Do not require the proposed method to outperform every baseline to complete the research. Null, unstable, or contrary findings are valid if the comparison and limitations are reported faithfully.
+## Stage-two software contract
 
-## RQ3 core and extension
+The next stage packages approved tables and models for lightweight inspection. It must support continuous profiles, raw/adjusted comparisons, uncertainty, reference/aggregation keys and visible missing/support states without requiring full raw downloads for the basic demo. See [software_stage2.md](software_stage2.md) for acceptance criteria. No new explorer or profile interface is claimed by this research-content pass.
 
-The core requires an actual covered comparison for each of the two relation types above. Select eligible cases through the documented coverage audit and source evidence. If the required evidence cannot be acquired, report that part as unanswered and record the proposal deviation; closing a data-search task does not mean answering RQ3. Expanding toward the proposal's 8 to 12 profiles is a separate P1 work package. Workload alone is not a reason to remove a core RQ or bypass an acceptance criterion.
-
-## Behavioral specification and conditional execution
-
-The parameter specification must connect each retained tactical concept to an explicit intended decision or movement effect and its evidence status. Calibrate only quantities identifiable from the available data. RQ5 remains conditional on suitable spatial evidence, as in the frozen proposal. If pursued, define the observed transition, initial conditions, player capabilities, opponent policy, action/movement rules, and training/holdout trajectories. Compare observed behavior and parameter responses separately. Full-match game-engine development is a later scope.
+Future behavioral adapters must model observed states, available actions, constraints and responses and be separately validated. The 56-entry candidate specification is a requirements interface; unsupported policy coefficients remain null. The anonymous urgency-grid boundary must be revisited with training-only calibration and new trajectory evidence before upgraded controller claims. Workload is not used to remove the core questions; evidence limits are stated explicitly.

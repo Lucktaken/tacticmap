@@ -1,0 +1,11 @@
+{
+  "status": "declared_after_initial_v2_diagnostics_before_unit_aligned_fit",
+  "base_protocol": "configs/research_revision_v2.json",
+  "reason": "Match-level OLS orthogonality does not imply orthogonality of twenty club means. Initial v2 profiles retain between-club possession correlation. Add an explicitly separate unit-aligned sensitivity, rather than claiming match residualization removed club dominance.",
+  "adjustment_unit": "Twenty training club mean profiles, the same unit that is clustered",
+  "bootstrap": "Refit means, nuisance regression, scaler, K selection and medoids in 100 joint fixture resamples",
+  "other_settings": "Identical K candidates, algorithms, minimum group size and Gaussian-null budget to v2; no selection by desired coach locations or held-out accuracy",
+  "output_prefix": "clubunit_",
+  "legacy_axis_audit": "Add full-season original two-component axes under unchanged v1 cutoffs, then under pooled-training-club median cutoffs; do not conflate an axis change with a sample-size change.",
+  "inference": "Retrospective targeted sensitivity; preserve first-pass match-adjusted results alongside the new results. Linear orthogonality is algebraic, not causal identification."
+}

@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-12-10T02:53:51.997340+00:00",
+  "protected_v1_files_unchanged": 13,
+  "identical_match_test_sets": true,
+  "fixture_dependency_checks": "passed",
+  "club_unit_residual_orthogonality": "passed",
+  "portable_logistic_checks": [
+    {
+      "provider": "wyscout",
+      "model": "multinomial_logistic__two_feature_baseline",
+      "max_probability_error": 0.0
+    },
+    {
+      "provider": "wyscout",
+      "model": "multinomial_logistic__raw_16",
+      "max_probability_error": 0.0
+    },
+    {
+      "provider": "wyscout",
+      "model": "multinomial_logistic__possession_adjusted_15",
+      "max_probability_error": 0.0
+    },
+    {
+      "provider": "wyscout",
+      "model": "multinomial_logistic__context_adjusted_15",
+      "max_probability_error": 0.0
+    },
+    {
+      "provider": "statsbomb",
+      "model": "multinomial_logistic__two_feature_baseline",
+      "max_probability_error": 0.0
+    },
+    {
+      "provider": "statsbomb",
+      "model": "multinomial_logistic__raw_16",
+      "max_probability_error": 0.0
+    },
+    {
+      "provider": "statsbomb",
+      "model": "multinomial_logistic__possession_adjusted_15",
+      "max_probability_error": 0.0
+    },
+    {
+      "provider": "statsbomb",
+      "model": "multinomial_logistic__context_adjusted_15",
+      "max_probability_error": 0.0
+    }
+  ],
+  "software_summary_rows": 1920,
+  "scope": "Numerical/preservation checks, not independent expert validation or author approval"
+}

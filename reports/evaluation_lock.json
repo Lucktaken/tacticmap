@@ -1,0 +1,10 @@
+{
+  "first_evaluation_at_utc": "2026-12-09T20:28:11.297095+00:00",
+  "hashes": {
+    "model_sha256": "b2e0f2401175f62120d9b2949c3443fbbb80178bf27110fc2cf052e0fd46ee8b",
+    "protocol_sha256": "8efb2ce13ced5c7c6af425d73a6ce00576532dca27a07dd42ba9de645145c544",
+    "cohort_sha256": "ea8dc7d7074197bbea102676763cc09fbb950f1bdcfa6547eeb9b985d1bf4beb",
+    "features_sha256": "1e958e719a4e0f4c9a4f9b88abb69ffdd9883120061c71975669f7e1c3434813"
+  },
+  "note": "All model/variant selection was training-only. Bug fixes with unchanged inputs must be documented."
+}

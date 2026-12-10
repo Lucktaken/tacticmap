@@ -1,0 +1,585 @@
+{
+  "verified_at_utc": "2026-12-10T02:54:01.570865+00:00",
+  "files": [
+    {
+      "relative_path": "artifacts/revision_v2/statsbomb_axis_reference.json",
+      "sha256": "d3c17b3768f3978bba589d7272077dd88f1f0f9f6baddd16228fe8d399f2ab2a",
+      "size_bytes": 1076,
+      "verified_at_utc": "2026-12-10T02:54:00.653316+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/statsbomb_classifier_export.json",
+      "sha256": "e2b22b225e471b0ed03c922b472eed42284a3feb71e8000e3c53a3834a1424a4",
+      "size_bytes": 54460,
+      "verified_at_utc": "2026-12-10T02:54:00.672571+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/statsbomb_classifiers.joblib",
+      "sha256": "070fbc0ac810540b5e3146dc7ddfd1676bc5cea5d030c940a72fb65566bf8a67",
+      "size_bytes": 4649143,
+      "verified_at_utc": "2026-12-10T02:54:00.690053+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/statsbomb_clubunit_cluster_models.json",
+      "sha256": "7f093a995b73ef34e8e1a9b1cd17897cfa0bec53853c73cb08272ae9b68a35b5",
+      "size_bytes": 39812,
+      "verified_at_utc": "2026-12-10T02:54:00.711005+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/statsbomb_cluster_models.json",
+      "sha256": "d16d86837a27d8407c9ab1299cfbcfafa4ebf85efe360fbc16326630654475da",
+      "size_bytes": 40769,
+      "verified_at_utc": "2026-12-10T02:54:00.727325+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/wyscout_axis_reference.json",
+      "sha256": "7043dd53a114b97738ff00f24a7ce4e46992f03b17a1a8eb1f7e0c6f63b3c37e",
+      "size_bytes": 1042,
+      "verified_at_utc": "2026-12-10T02:54:00.729773+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/wyscout_classifier_export.json",
+      "sha256": "9be067b3fd37e10ca4ddea98b54d890cf23172d4ea11451ab2b01bf49b53827a",
+      "size_bytes": 54873,
+      "verified_at_utc": "2026-12-10T02:54:00.749779+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/wyscout_classifiers.joblib",
+      "sha256": "c2be6c131f18ecad5a819ccab2544726efd88097eb9c6a50b51a9aa12f365214",
+      "size_bytes": 2367686,
+      "verified_at_utc": "2026-12-10T02:54:00.760362+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/wyscout_clubunit_cluster_models.json",
+      "sha256": "bea871ab3412096c82dafcb7629c695b133977e89a4bd84e0d0a8b76a846e890",
+      "size_bytes": 40473,
+      "verified_at_utc": "2026-12-10T02:54:00.778145+00:00"
+    },
+    {
+      "relative_path": "artifacts/revision_v2/wyscout_cluster_models.json",
+      "sha256": "f557e3232689f053b71bca1356aa681525e30c6d6f85b4bb6e1d16a3b59d9f7b",
+      "size_bytes": 41124,
+      "verified_at_utc": "2026-12-10T02:54:00.793940+00:00"
+    },
+    {
+      "relative_path": "configs/research_revision_v2.json",
+      "sha256": "bdc3977ae14a8826cb039a843b2cb41a54e1cf01994f50a4c910bfcbe9ce7ca5",
+      "size_bytes": 6081,
+      "verified_at_utc": "2026-12-10T02:54:00.802118+00:00"
+    },
+    {
+      "relative_path": "configs/research_unit_sensitivity.json",
+      "sha256": "6e42d7b1fc28689467b0e91f317bb62f4b65c8a7ebaa21265fcb988779bc1da6",
+      "size_bytes": 1216,
+      "verified_at_utc": "2026-12-10T02:54:00.813508+00:00"
+    },
+    {
+      "relative_path": "docs/method_decisions.md",
+      "sha256": "8068c85b1ca8565dc3d01334f525205c045fa3d6a78e86d751b6635b6a61333c",
+      "size_bytes": 8543,
+      "verified_at_utc": "2026-12-10T02:54:00.839863+00:00"
+    },
+    {
+      "relative_path": "docs/model_contract.md",
+      "sha256": "c8516429d85bcdf5a251d84cac541d828a13bc890ae7b7f5408cda229a70d72d",
+      "size_bytes": 7492,
+      "verified_at_utc": "2026-12-10T02:54:00.853311+00:00"
+    },
+    {
+      "relative_path": "docs/review_response.md",
+      "sha256": "573e043a21555730ac82359c97da5d6b8c3e62dee49bfef6617939a23d8a7c61",
+      "size_bytes": 6258,
+      "verified_at_utc": "2026-12-10T02:54:00.864316+00:00"
+    },
+    {
+      "relative_path": "docs/software_stage2.md",
+      "sha256": "4d38ad6a0e3865a6de9e3f70fc4fa1f2a3e1635200989882510b3d5fb414afa1",
+      "size_bytes": 7631,
+      "verified_at_utc": "2026-12-10T02:54:00.873309+00:00"
+    },
+    {
+      "relative_path": "README.md",
+      "sha256": "e41f24ebfd08a5079bc0aa196610b8db56ec295c3450a7fb3765528170d4521e",
+      "size_bytes": 6464,
+      "verified_at_utc": "2026-12-10T02:54:00.885313+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/axis_boundary_audit.csv",
+      "sha256": "b5e48ae5a25479078568b0d4a0f19846729be345887356155f75be1633352224",
+      "size_bytes": 20889,
+      "verified_at_utc": "2026-12-10T02:54:00.892217+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/content_receipt.json",
+      "sha256": "47b26ad8e5a3c43dae1d83cc881b80206c5323c9b3549d44ec32a5452bf21ead",
+      "size_bytes": 7817,
+      "verified_at_utc": "2026-12-10T02:54:00.899701+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/figures/conditional_structure.png",
+      "sha256": "0c5846f4ed8749b0ce1acaaf1f30dfc0011c5c3cd76ffe5d027dc6a714c13885",
+      "size_bytes": 103658,
+      "verified_at_utc": "2026-12-10T02:54:00.906219+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/figures/feature_reliability.png",
+      "sha256": "44bb154575b2591c354e02fa42bb8506fa0a59b3012001609a3fb08ab643eaef",
+      "size_bytes": 172875,
+      "verified_at_utc": "2026-12-10T02:54:00.913215+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/figures/guardiola_screened_comparison.png",
+      "sha256": "0be0f9c9eb0947c81126e66ef8a38e5ec0025602497bc3d073897ab23d6227ee",
+      "size_bytes": 169140,
+      "verified_at_utc": "2026-12-10T02:54:00.918217+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/figures/legacy_holdout_full_season.png",
+      "sha256": "377a3e7ac36e765758692475bcf6dcc74b66723f5484b9386301dcec8977be71",
+      "size_bytes": 117572,
+      "verified_at_utc": "2026-12-10T02:54:00.924677+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/figures/match_identification.png",
+      "sha256": "35dfd7473750da07e2338a70d73984d8b3bbd9e66343767fab0517f0407340a6",
+      "size_bytes": 109377,
+      "verified_at_utc": "2026-12-10T02:54:00.930473+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/figures/revised_axes.png",
+      "sha256": "8058e6417016f00cc166289f93fc8d7109e1bceb50766dea11c5e217256b9360",
+      "size_bytes": 121312,
+      "verified_at_utc": "2026-12-10T02:54:00.941476+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/fitted/statsbomb_axis_reference.json",
+      "sha256": "d3c17b3768f3978bba589d7272077dd88f1f0f9f6baddd16228fe8d399f2ab2a",
+      "size_bytes": 1076,
+      "verified_at_utc": "2026-12-10T02:54:00.944354+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/fitted/statsbomb_classifier_export.json",
+      "sha256": "e2b22b225e471b0ed03c922b472eed42284a3feb71e8000e3c53a3834a1424a4",
+      "size_bytes": 54460,
+      "verified_at_utc": "2026-12-10T02:54:00.952574+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/fitted/statsbomb_clubunit_cluster_models.json",
+      "sha256": "7f093a995b73ef34e8e1a9b1cd17897cfa0bec53853c73cb08272ae9b68a35b5",
+      "size_bytes": 39812,
+      "verified_at_utc": "2026-12-10T02:54:00.959164+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/fitted/statsbomb_cluster_models.json",
+      "sha256": "d16d86837a27d8407c9ab1299cfbcfafa4ebf85efe360fbc16326630654475da",
+      "size_bytes": 40769,
+      "verified_at_utc": "2026-12-10T02:54:00.966837+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/fitted/wyscout_axis_reference.json",
+      "sha256": "7043dd53a114b97738ff00f24a7ce4e46992f03b17a1a8eb1f7e0c6f63b3c37e",
+      "size_bytes": 1042,
+      "verified_at_utc": "2026-12-10T02:54:00.969831+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/fitted/wyscout_classifier_export.json",
+      "sha256": "9be067b3fd37e10ca4ddea98b54d890cf23172d4ea11451ab2b01bf49b53827a",
+      "size_bytes": 54873,
+      "verified_at_utc": "2026-12-10T02:54:00.978343+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/fitted/wyscout_clubunit_cluster_models.json",
+      "sha256": "bea871ab3412096c82dafcb7629c695b133977e89a4bd84e0d0a8b76a846e890",
+      "size_bytes": 40473,
+      "verified_at_utc": "2026-12-10T02:54:00.987861+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/fitted/wyscout_cluster_models.json",
+      "sha256": "f557e3232689f053b71bca1356aa681525e30c6d6f85b4bb6e1d16a3b59d9f7b",
+      "size_bytes": 41124,
+      "verified_at_utc": "2026-12-10T02:54:00.995843+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/guardiola_barcelona_city.csv",
+      "sha256": "f35fb945dab44918341e4868ce0c6dff1c5bdf63982cfcd4a9c925f2d7d6eeb2",
+      "size_bytes": 8116,
+      "verified_at_utc": "2026-12-10T02:54:00.997843+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/original_holdout_point_patterns.csv",
+      "sha256": "9ba983fcf71b3e7e09040a612ea447b16cb519864bb1d4c8efba608853fb5f9c",
+      "size_bytes": 491,
+      "verified_at_utc": "2026-12-10T02:54:00.999843+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/paired_classification_with_holm.csv",
+      "sha256": "a3c08f4c6fd09347afd7b0fc4d2122e2e903d04b62e8c9a42114680539310f8d",
+      "size_bytes": 5400,
+      "verified_at_utc": "2026-12-10T02:54:01.003382+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/research_findings.md",
+      "sha256": "0de0fb5b054b8fa89a0b25b1ff07cf5c959f9694b8751f6d2bb7903e7a2883de",
+      "size_bytes": 26478,
+      "verified_at_utc": "2026-12-10T02:54:01.042232+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/research_model_card.json",
+      "sha256": "7ba8e71573d80acd4360d8a259f2edc9c40c4b81832facb5f3705dd7e03886b1",
+      "size_bytes": 6723,
+      "verified_at_utc": "2026-12-10T02:54:01.057620+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/revision_lock.json",
+      "sha256": "2fe3b965638e2f11164fce8f9c765d009577581080dae50f768cffdb316d417e",
+      "size_bytes": 1662,
+      "verified_at_utc": "2026-12-10T02:54:01.063635+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/rq_evidence.csv",
+      "sha256": "eefa1e4366d38a450fdb52fe4badf9c9649edd524c6e1eeef6b0d01ac2f014ca",
+      "size_bytes": 1627,
+      "verified_at_utc": "2026-12-10T02:54:01.074706+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/run_receipt.json",
+      "sha256": "53f385489c8267af16403f0f2b941e94841f8c273d105d907d097ad93697fd35",
+      "size_bytes": 3769,
+      "verified_at_utc": "2026-12-10T02:54:01.080707+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/software_profile_summaries.csv",
+      "sha256": "c968030ce2fb19752cdbcaf90e3ff8f9d41e88e448959b69ea19c4fd8fbe69de",
+      "size_bytes": 449636,
+      "verified_at_utc": "2026-12-10T02:54:01.089827+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_classification.csv",
+      "sha256": "e766c91265cc96452d374e330d5f2b0ee653ff6419b746d8b62e3d82d0f48886",
+      "size_bytes": 2059,
+      "verified_at_utc": "2026-12-10T02:54:01.092825+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_clubunit_cluster_bootstrap.csv",
+      "sha256": "1f78bf95f49b93fbf421513857ea5ea503f015915a4a57211e1bdc0dffe130b4",
+      "size_bytes": 37095,
+      "verified_at_utc": "2026-12-10T02:54:01.099125+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_clubunit_cluster_candidates.csv",
+      "sha256": "d50af025d839831b38ff2505ae462a8a17c48eff00a0fa5b67585a787f71d2a1",
+      "size_bytes": 2278,
+      "verified_at_utc": "2026-12-10T02:54:01.100119+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_clubunit_cluster_diagnostics.csv",
+      "sha256": "0de924563c90fb669f4687192f228b6a3d04ecda646e9dbf6cc7f7d9a3b0006d",
+      "size_bytes": 1243,
+      "verified_at_utc": "2026-12-10T02:54:01.107916+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_clubunit_cluster_profiles.csv",
+      "sha256": "19e74f216515469e3ee5a46d616203d056724c951f965c5e9551b3ba81f3819b",
+      "size_bytes": 214137,
+      "verified_at_utc": "2026-12-10T02:54:01.114788+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_clubunit_residual_audit.csv",
+      "sha256": "024597869f6cb2617a089d9583b8761f3d22eaeeb8076288022966605d285e46",
+      "size_bytes": 3894,
+      "verified_at_utc": "2026-12-10T02:54:01.116789+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_cluster_bootstrap.csv",
+      "sha256": "5f6f6b7ef4743466a1d8c3566dacf527acaded00ec236fa8abcda203d54c03a3",
+      "size_bytes": 36794,
+      "verified_at_utc": "2026-12-10T02:54:01.123224+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_cluster_candidates.csv",
+      "sha256": "5e599659777c44747d4a0bd2bd68ce1f3fc8b7c5d224eccc3b6cd9ff44111d8f",
+      "size_bytes": 2283,
+      "verified_at_utc": "2026-12-10T02:54:01.125754+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_cluster_diagnostics.csv",
+      "sha256": "6b77f6b7a7f1ad7500ebe37faefa4ea3908d2e59693d3d8fed59638382fe6cbb",
+      "size_bytes": 1213,
+      "verified_at_utc": "2026-12-10T02:54:01.131278+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_cluster_profiles.csv",
+      "sha256": "4a74bcf9e3737832e779b058b87a000d9a04bc2c0b957b8c9f180827e6bc0c3c",
+      "size_bytes": 214063,
+      "verified_at_utc": "2026-12-10T02:54:01.147441+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_dominance_audit.csv",
+      "sha256": "8bd18860042af737199e6aa1c4f9ec72aec8e9a569b57d9ff01cfdc558256498",
+      "size_bytes": 2548,
+      "verified_at_utc": "2026-12-10T02:54:01.149437+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_feature_reliability.csv",
+      "sha256": "d76c0e64c27cf6182ba9572d67c497834cbf38f655adbd5c92ddac8b9444d87d",
+      "size_bytes": 7661,
+      "verified_at_utc": "2026-12-10T02:54:01.152432+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_full_season_axes.csv",
+      "sha256": "a3b494743c58bb2f07f9e148693ed7d4f955cbf8eeea79770220ffe150c0f50b",
+      "size_bytes": 14855,
+      "verified_at_utc": "2026-12-10T02:54:01.167723+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_inner_validation.csv",
+      "sha256": "d8c739b6d9c8123c85a096c9d1ac73eb4cdeb7767b09e45ab549205bcf208ae2",
+      "size_bytes": 9367,
+      "verified_at_utc": "2026-12-10T02:54:01.180726+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_legacy_full_season_axes.csv",
+      "sha256": "92e1e96793cf8b3baba9edb6930c1e4d783a797d3ce3b589bcb04b603c1b8a7f",
+      "size_bytes": 14351,
+      "verified_at_utc": "2026-12-10T02:54:01.192428+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_match_predictions.csv",
+      "sha256": "855d7aaad5b3a719d81906920d313c82587cfe5e9092b3a482276a5298998a94",
+      "size_bytes": 229594,
+      "verified_at_utc": "2026-12-10T02:54:01.203994+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_opportunity_counts.csv",
+      "sha256": "fa7d01930f3c019360856298fe9ab7e1565a12aa79caad95251fbc37adf5d54b",
+      "size_bytes": 589,
+      "verified_at_utc": "2026-12-10T02:54:01.206997+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_paired_classification.csv",
+      "sha256": "3fdd6e59ec041aab92d2c34d32003a9d4b78097cd35d2916818617a3b4d7e416",
+      "size_bytes": 1677,
+      "verified_at_utc": "2026-12-10T02:54:01.208993+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_permutation_importance.csv",
+      "sha256": "2883b8d9fdd58ee20af3d84abdf29d7e0193b3da8460c9ad186397c8dfa669ec",
+      "size_bytes": 15757,
+      "verified_at_utc": "2026-12-10T02:54:01.215334+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_residual_audit.csv",
+      "sha256": "52d2eb065bab876f2683c61120e75aba671b9d2915654b18e15ed4dc7eb70c1f",
+      "size_bytes": 3306,
+      "verified_at_utc": "2026-12-10T02:54:01.217334+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/statsbomb_temporal_profiles.csv",
+      "sha256": "3d9a01b3c7abfec7dc809df3514ab437c0a8c383841e30747aea5ecd74d95814",
+      "size_bytes": 28079,
+      "verified_at_utc": "2026-12-10T02:54:01.223334+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/unit_sensitivity_receipt.json",
+      "sha256": "c7cbd220028028958884ec31fe1744facb1806dc7686b4420237116eb7e9550d",
+      "size_bytes": 300,
+      "verified_at_utc": "2026-12-10T02:54:01.230353+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/validation_receipt.json",
+      "sha256": "59a7e28681ec840ee362048e8261bb04f6ea6bf1d1c50e0f98e9e4232db25b9d",
+      "size_bytes": 1527,
+      "verified_at_utc": "2026-12-10T02:54:01.240337+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_classification.csv",
+      "sha256": "2a7185087951e1e1af90176610ce25ead1a7df1bdf5228fa580aebd40844f56b",
+      "size_bytes": 2066,
+      "verified_at_utc": "2026-12-10T02:54:01.242340+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_clubunit_cluster_bootstrap.csv",
+      "sha256": "b4ed18f3c3d6f29f378145248f7e6a1aa4c067e6cd5c5825e8c6ca3e5a38e9ff",
+      "size_bytes": 34597,
+      "verified_at_utc": "2026-12-10T02:54:01.250761+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_clubunit_cluster_candidates.csv",
+      "sha256": "23b8138211046dd542f372f649a22b7d9e44d913175affe05b3a272aa2864997",
+      "size_bytes": 2232,
+      "verified_at_utc": "2026-12-10T02:54:01.252468+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_clubunit_cluster_diagnostics.csv",
+      "sha256": "409f84d2ac5c7bc9b7380b7f6e85d4644195d26a51538613e0a00cd6d687d5e8",
+      "size_bytes": 1197,
+      "verified_at_utc": "2026-12-10T02:54:01.258648+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_clubunit_cluster_profiles.csv",
+      "sha256": "27c16c8b4f00fd2a28ab78d479bb1b4d5b60ace1005d4b326a9d307342180d82",
+      "size_bytes": 211659,
+      "verified_at_utc": "2026-12-10T02:54:01.266733+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_clubunit_residual_audit.csv",
+      "sha256": "bd474da3296b266dea6be82d2aa7658e185727b2d77989c8f3842aa3ba215459",
+      "size_bytes": 3813,
+      "verified_at_utc": "2026-12-10T02:54:01.269796+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_cluster_bootstrap.csv",
+      "sha256": "953b042e900d6c782752fd55e8e9a1cc4476f58e0899ff2f2682ca2387898602",
+      "size_bytes": 33788,
+      "verified_at_utc": "2026-12-10T02:54:01.284695+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_cluster_candidates.csv",
+      "sha256": "e58c2fa939e2ebe123ca9e89b67f1ab4f8c46f8127a88b8eb601b323101aa52c",
+      "size_bytes": 2225,
+      "verified_at_utc": "2026-12-10T02:54:01.287704+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_cluster_diagnostics.csv",
+      "sha256": "94d72d8124371072781776d2750fd64b2d917bb9d2c41addcc63a52a950d9439",
+      "size_bytes": 1156,
+      "verified_at_utc": "2026-12-10T02:54:01.297043+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_cluster_profiles.csv",
+      "sha256": "d6cc98029ca3873f20caf8e391d8932d693b21e918f0539c2f1914390293b2b8",
+      "size_bytes": 211641,
+      "verified_at_utc": "2026-12-10T02:54:01.308806+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_dominance_audit.csv",
+      "sha256": "1fa0487d3e2a2bca126860ad1864d91492cb05facb60d16b76fb14a04927f6a7",
+      "size_bytes": 2476,
+      "verified_at_utc": "2026-12-10T02:54:01.310694+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_feature_reliability.csv",
+      "sha256": "0a226f454fc7dd2b6d8fc8a49789ba74fc4075a504f5c9e471a187c9d069ede4",
+      "size_bytes": 7590,
+      "verified_at_utc": "2026-12-10T02:54:01.313177+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_full_season_axes.csv",
+      "sha256": "94785c1d1677dd4c4f9b38fa7286d3c935147867f520d1ad972ee676b610a2c6",
+      "size_bytes": 17568,
+      "verified_at_utc": "2026-12-10T02:54:01.325903+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_inner_validation.csv",
+      "sha256": "b4c73190c4d08aa6017209d17a8d20653e8ed801e3d49b338b152c190da85902",
+      "size_bytes": 9198,
+      "verified_at_utc": "2026-12-10T02:54:01.337083+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_legacy_full_season_axes.csv",
+      "sha256": "63b4dcf30b16199a894fc3d5ad8dd18b3026fd451ec507fa59857a98fc19b332",
+      "size_bytes": 15253,
+      "verified_at_utc": "2026-12-10T02:54:01.349599+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_match_predictions.csv",
+      "sha256": "f01b7b99f7e39d99a788767d9f78ac61110df3ae69fd37a473c0700b3b96d293",
+      "size_bytes": 227178,
+      "verified_at_utc": "2026-12-10T02:54:01.363063+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_opportunity_counts.csv",
+      "sha256": "79fa33c21ea70b54345decf9617eada8c8166ef6fa1f36f633e17b0cdd4f35db",
+      "size_bytes": 578,
+      "verified_at_utc": "2026-12-10T02:54:01.366059+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_paired_classification.csv",
+      "sha256": "7110786dd9f1b5ff4b9b089802d74c7ea5f4c50dedab5fe6be58db93a8f0f56c",
+      "size_bytes": 1631,
+      "verified_at_utc": "2026-12-10T02:54:01.369358+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_permutation_importance.csv",
+      "sha256": "96c463b1e5fe7bf06b2fffcc77cfbbb5e06cc14a56717fa26303cd7f85ba1e63",
+      "size_bytes": 15643,
+      "verified_at_utc": "2026-12-10T02:54:01.380875+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_residual_audit.csv",
+      "sha256": "f4a9a887416c002d4f7562f079ee5a3811baa7ab41b3964756d2edd0aa5828c7",
+      "size_bytes": 3196,
+      "verified_at_utc": "2026-12-10T02:54:01.383180+00:00"
+    },
+    {
+      "relative_path": "reports/revision_v2/wyscout_temporal_profiles.csv",
+      "sha256": "33a3385675c6ff9814f3c111fbd5d60ce5913747da8420928db8eb9683f315e4",
+      "size_bytes": 26906,
+      "verified_at_utc": "2026-12-10T02:54:01.393520+00:00"
+    },
+    {
+      "relative_path": "scripts/build_revision_content.py",
+      "sha256": "fde80152c5521a278550d314b92427f6d61162aa38e3c807d03a756370eafeae",
+      "size_bytes": 35751,
+      "verified_at_utc": "2026-12-10T02:54:01.422538+00:00"
+    },
+    {
+      "relative_path": "scripts/preserve_research_revision.py",
+      "sha256": "5f136536b18e30cc77091ebd2a05122a65deeb7b167bacbf1c0136d363a73594",
+      "size_bytes": 1903,
+      "verified_at_utc": "2026-12-10T02:54:01.439551+00:00"
+    },
+    {
+      "relative_path": "scripts/run_research_revision.py",
+      "sha256": "cc39c15d40f23138da72c0ba1a02bb12ce1dfdb1a0bf027a4485f5cbb41ce85d",
+      "size_bytes": 240,
+      "verified_at_utc": "2026-12-10T02:54:01.451536+00:00"
+    },
+    {
+      "relative_path": "scripts/run_unit_sensitivity.py",
+      "sha256": "44df7d5d5acaa6e43476a763221e43ba479dc3c2434e5d102b203c2de0732069",
+      "size_bytes": 5113,
+      "verified_at_utc": "2026-12-10T02:54:01.465969+00:00"
+    },
+    {
+      "relative_path": "scripts/validate_research_revision.py",
+      "sha256": "8042d3032ae52d50523b965649999451d4d610c62612eb04c9bb563a79e891dc",
+      "size_bytes": 3833,
+      "verified_at_utc": "2026-12-10T02:54:01.485828+00:00"
+    },
+    {
+      "relative_path": "src/tacticmap/features.py",
+      "sha256": "0924cc2e570208f6c876925162daffdd84441646207480a77397e6fe4a7bbd78",
+      "size_bytes": 10672,
+      "verified_at_utc": "2026-12-10T02:54:01.501843+00:00"
+    },
+    {
+      "relative_path": "src/tacticmap/research_revision.py",
+      "sha256": "9d56f8139609afa7a7ebf9e43ee46de0fb803dd828c3bbc56e175e50ba9e660b",
+      "size_bytes": 38075,
+      "verified_at_utc": "2026-12-10T02:54:01.517455+00:00"
+    },
+    {
+      "relative_path": "src/tacticmap/revision_figures.py",
+      "sha256": "1f2dc7462a1d4c26b5607442df308ce660915232843d0137612e78f4bbaca0e9",
+      "size_bytes": 10107,
+      "verified_at_utc": "2026-12-10T02:54:01.530958+00:00"
+    },
+    {
+      "relative_path": "tests/test_research_revision.py",
+      "sha256": "e2df1be9650fdd2c5f9035a21f3969346dc373a8108631fec1dd0a97486d6a4d",
+      "size_bytes": 2368,
+      "verified_at_utc": "2026-12-10T02:54:01.543958+00:00"
+    },
+    {
+      "relative_path": "TODO.md",
+      "sha256": "bd3a64891539f40ff89f99d2fd238177a3cd09836d272e03413194656366daf1",
+      "size_bytes": 13727,
+      "verified_at_utc": "2026-12-10T02:54:01.570865+00:00"
+    }
+  ],
+  "file_count": 96,
+  "total_bytes": 10732364,
+  "original_inputs": "Pinned raw/processed v1 inputs remain in ../research_backups/tacticmap-data; protected v1 hashes verified separately.",
+  "scope": "Persistent separate local tree on the same drive, not offsite protection; no new raw data acquisition."
+}

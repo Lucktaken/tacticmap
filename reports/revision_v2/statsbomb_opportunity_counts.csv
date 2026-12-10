@@ -1,0 +1,11 @@
+provider,split,denominator,team_matches,median,q10,q90
+statsbomb,holdout,shots,228,8.0,4.0,14.0
+statsbomb,holdout,recoveries,228,90.0,75.0,109.30000000000001
+statsbomb,holdout,eligible_recoveries,228,84.0,68.7,102.0
+statsbomb,holdout,pass_attempts,228,386.5,272.7,511.6
+statsbomb,holdout,possessions,228,122.0,105.0,142.0
+statsbomb,train,shots,532,8.0,4.0,14.0
+statsbomb,train,recoveries,532,92.5,76.1,111.0
+statsbomb,train,eligible_recoveries,532,87.0,71.0,105.0
+statsbomb,train,pass_attempts,532,389.0,273.2,513.8000000000001
+statsbomb,train,possessions,532,125.0,105.0,147.0

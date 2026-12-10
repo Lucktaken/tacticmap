@@ -1,55 +1,52 @@
 # tacticmap
 
-Modeling Football Tactical Styles Across Coaches and Seasons
+Evidence-grounded football tactical modeling across coaches and seasons. SI 671 individual project by Yifei Xu.
 
-SI 671 individual project by Yifei Xu. The ultimate objective is an evidence-grounded, parameterized model of football tactics that can support football-game behavior. The course project builds a descriptive model from match events, compares coaching spells, and specifies how supported tactical parameters relate to behavior. A four-quadrant view summarizes the representation; executable short-horizon simulation depends on suitable spatial evidence.
+**Content review:** the revised research content in [PR18](https://github.com/Lucktaken/tacticmap/pull/18) was reviewed and accepted by the author for merge. The original proposal and v1 report/video are archived unchanged; their conclusions are superseded by the revised research content below. The next stage is inspectable software; this pass strengthens research content and supporting experiments.
 
-## Current status
+## Current review documents
 
-The repository contains the frozen proposal, an implementation checklist, proposed settings, and an initial evidence audit. The [research review](docs/evidence_review_zh.md) records 22 sources and their reading/provenance limits. Original-material verification, data acquisition, feature extraction, and experiments are pending. Checkboxes in [TODO.md](TODO.md) record actual progress. Main indicators require the material and prior-work review in M0A before interpretation.
+- [Revised research content and results](reports/revision_v2/research_findings.md)
+- [Response to each author comment](docs/review_response.md)
+- [Revised model contract](docs/model_contract.md)
+- [Stage-two software handoff and acceptance criteria](docs/software_stage2.md)
+- [RQ evidence](reports/revision_v2/rq_evidence.csv), [research model card](reports/revision_v2/research_model_card.json), [validation receipt](reports/revision_v2/validation_receipt.json)
 
-## Research questions
+## Research core
 
-The main question is how match data and documented tactical concepts can support an interpretable, parameterized model of football tactics across coaches and seasons. The frozen proposal is unpacked into four core RQs and one conditional extension:
+The ultimate goal is interpretable, parameterized football tactics with a path toward executable behavior. The current learned objects are descriptive profiles and diagnostics; observed event rates do not identify a named coach's decision policy.
 
-1. Which documented attacking and defensive tendencies can be represented by interpretable, measurable parameters?
-2. What tactical style structure does hierarchical clustering reveal, and how does it relate to the attributed four-quadrant framework?
-3. Which tendencies persist or change across a coach's spells and among coaches with documented professional ties?
-4. How stable and discriminative is the fitted representation on unseen matches, relative to a possession-share/forward-pass-share baseline?
-5. If suitable spatial data are available, can supported parameters drive a short defensive-transition model that resembles observed behavior?
+The revised study connects all-feature temporal stability and dominance audits to raw/conditional club-profile discovery and match-level supervised diagnostics. Twenty training club profiles per complete reference league are compared using Ward and k-means, with unit-aligned nuisance adjustment, refitted fixture bootstraps and a unimodal geometry diagnostic. Twenty-class logistic and random-forest models use training-only forward selection and the same 228 held-out team-match rows per provider. The proposal's Guardiola Barcelona-City comparison is restored on five provider-screened observables.
 
-Material-led interpretation defines concepts and constrains claims. Implemented and evaluated hierarchical clustering supplies the principal data-mining component. The core analysis includes match-level holdouts, uncertainty intervals, and sensitivity checks. See the [RQ/method/evaluation plan](TODO.md#research-questions-and-data-mining-contribution) for outputs and scope.
+**Main conclusion.** Tactical style can be quantified as continuous, strength-adjusted profiles, but these data do not support a small set of discrete schools. Passing structure is the most stable and discriminative signal; raw structure is dominated by match dominance; transition and forward-recovery concepts are weakly measured by events, so the attributed four-quadrant framework is neither confirmed nor refuted. See the [main conclusion](reports/revision_v2/research_findings.md#main-conclusion).
 
-## Repository guide
+Key findings are qualified rather than forced into named schools. Wyscout pooled defensive height correlates r=0.900 with possession. After possession adjustment at the club-profile unit, Ward bootstrap median ARI falls to about 0.20/0.22 across providers, leaving weak discrete structure. In StatsBomb, raw-forest club-identification accuracy is 0.224 versus 0.110 for the two-feature baseline; the paired difference is 0.114 [0.057, 0.175], with a supplementary Holm diagnostic p=0.0096. Wyscout evidence is weaker and learner-dependent. Club recognition is not tactical-school validity. Original-definition full-season attack intervals still cross zero for all four focal cases, and City's point changes sign relative to the held-out subset.
 
-| Path | Contents |
-|---|---|
-| [TODO.md](TODO.md) | Work packages, dependencies, acceptance criteria, and December 9 to 11 schedule |
-| [docs/model_contract.md](docs/model_contract.md) | Model inputs, fitted objects, inference, outputs, comparisons and validation boundaries |
-| [docs/method_decisions.md](docs/method_decisions.md) | Dated implementation decisions and deviations from the frozen proposal |
-| [docs/evidence_review_zh.md](docs/evidence_review_zh.md) | Chinese audit of principal materials, prior findings, data boundaries, and implementation implications |
-| [data/reference_catalog.csv](data/reference_catalog.csv) | Source IDs, findings, actual reading status, uses, and limitations |
-| [docs/references.bib](docs/references.bib) | Importable bibliography for the 22 cataloged sources; review status is retained |
-| [data/claim_evidence.csv](data/claim_evidence.csv) | Initial claim ledger, unsupported equivalences, and required follow-up evidence |
-| [SI671_Project_Proposal.docx](SI671_Project_Proposal.docx) | Latest local proposal with the author's name |
-| [SI671_Project_Proposal.pdf](SI671_Project_Proposal.pdf) | Existing proposal PDF |
-| [docs/proposal.md](docs/proposal.md) | Searchable text extracted from the DOCX at initialization |
-| [configs/analysis.json](configs/analysis.json) | Proposed thresholds, split policy, and analysis settings |
-| [data/source_manifest.csv](data/source_manifest.csv) | Candidate coaching spells and data audit status |
-| [data/feature_dictionary.csv](data/feature_dictionary.csv) | Sixteen proposed observable features and their definitions |
-| [tactical_parameters_v0.json](tactical_parameters_v0.json) | Earlier simulation parameter design with unestimated values |
-| [tactical_model_design_zh.md](tactical_model_design_zh.md) | Earlier exploratory design notes |
+These are retrospective exploratory revisions: the original holdout already informed the author's critique. Training-only fitting prevents direct fitting leakage but does not create a fresh confirmatory test. New-season and expert validation remain necessary.
 
-The proposal defines the frozen proposed scope; TODO records subsequent implementation reviews and deviations. Existing numerical settings and the earlier design notes are proposed choices pending evidence review. The simulation dictionary records proposed controls and evidence requirements. Estimated coach profiles will be stored separately when experiments produce them.
+## Reproduce this research revision
 
-## Reproduction plan
+Use Python 3.12 and the pinned environment in `requirements-tested.txt`. The original verified raw/features/models are prerequisites; [docs/reproduction.md](docs/reproduction.md) describes the v1 acquisition/build workflow. Once those inputs are available:
 
-The implementation will provide a sequence of commands for downloading data, normalizing events, building features, fitting profiles, evaluating held-out matches, and exporting figures. The exact commands and dependency versions will be documented here as each stage becomes runnable.
+```text
+python scripts/run_research_revision.py
+python scripts/run_unit_sensitivity.py
+python scripts/build_revision_content.py
+python scripts/validate_research_revision.py
+python -m pytest -q
+python scripts/check_repo.py
+```
 
-Downloaded raw data, processed event tables, environment files, and temporary outputs are ignored by Git. The download manifest will record source versions, checksums, retrieval dates, and applicable terms. Small final summary tables and figures can be committed under `reports/` after review.
+`configs/research_revision_v2.json` records the post-review protocol. `configs/research_unit_sensitivity.json` separately records the adjustment-unit correction. Small CSVs, fitted JSON and research figures are versioned under `reports/revision_v2/`; fitted forests and working artifacts remain local and persistently backed up. The portable JSON contains executable logistic coefficients but only metadata for forests, as labeled.
 
-## Attribution
+## Stage two: software remains to implement
 
-The four-quadrant idea is attributed to the commentator Angry Paul through the repost cited in the proposal. His articles and videos are the principal materials for interpreting the framework. The [source audit](docs/evidence_review_zh.md) distinguishes this attribution from verified original publication: recording metadata has been checked, but speech content and timestamps remain pending. Research papers supply comparison methods and prior findings; event datasets supply empirical observations. Each source's scope and each dataset's citation and distribution requirements must be recorded before use or redistribution.
+The next deliverable will provide lightweight profile inspection and an offline explorer using approved small tables/models. This research pass exports 1,920 derived profile-summary rows and research model objects, and defines provider/reference/aggregation keys, uncertainty, missing/support behavior and future policy-adapter boundaries. A new `explore` or `profile` command and three-line offline quick start are planned acceptance criteria, not existing functionality.
 
-OpenAI ChatGPT and Codex assisted with project planning, proposal drafting, and repository preparation. The project author reviews the work and is responsible for the submitted material.
+Continuous raw/conditional profiles should be the primary software representation. Weak clusters stay optional and visibly qualified. A V2 club-profile model cannot be applied to a single match as if it were a club mean; its support rule must be separately validated. Named-coach game controls require evidence beyond club classification and anonymous tracking. See [the stage-two contract](docs/software_stage2.md).
+
+## Preserved v1 evidence
+
+[Archived report](reports/final_report.pdf), [archived video](reports/project_presentation.mp4), [original fitted model](models/fitted_models.json), [source catalog](data/reference_catalog.csv), [decision log](docs/method_decisions.md) and [TODO](TODO.md) retain the implementation history. V1 covers 1,032 distinct fixtures and twelve eligible coaching-spell profiles; its anonymous movement prototype is appendix evidence rather than the main mining contribution. Its urgency value is conditional on the original grid, with a boundary optimum and an uncertain ADE advantage over constant velocity.
+
+Raw provider data are not redistributed. Wyscout/Figshare, Hudl StatsBomb Open Data and Metrica Sports are acknowledged in manifests and research content; provider terms apply and relevant figures retain the StatsBomb logo. The attributed Angry Paul source remains indexed secondary text with unresolved original authentication. OpenAI ChatGPT/Codex assisted with research, code and writing; no expert validation or author acceptance is implied. Course submission has not been performed.

@@ -1,0 +1,341 @@
+provider,team,feature,train,holdout
+statsbomb,AFC Bournemouth,quick_progression_rate,0.12275574112734865,0.1342434584755404
+statsbomb,AFC Bournemouth,transition_shot_share,0.24680851063829787,0.2375
+statsbomb,AFC Bournemouth,defensive_activity_height,35.5,35.0
+statsbomb,AFC Bournemouth,possession_share,0.5247140638422059,0.4896981773413405
+statsbomb,AFC Bournemouth,forward_pass_share,0.6126492702344095,0.5969942196531792
+statsbomb,AFC Bournemouth,long_pass_share,0.1290579389650597,0.1484393063583815
+statsbomb,AFC Bournemouth,pass_completion_rate,0.7823087129588677,0.7840462427745665
+statsbomb,AFC Bournemouth,passes_per_possession,3.23,3.1615497076023393
+statsbomb,AFC Bournemouth,progression_speed,1.5360983102918526,1.437925847270221
+statsbomb,AFC Bournemouth,ball_use_width,81.99999999999999,81.74999999999999
+statsbomb,AFC Bournemouth,wide_pass_share,0.45395842547545334,0.48393063583815027
+statsbomb,AFC Bournemouth,attacking_third_entry_rate,23.228571428571428,23.24561403508772
+statsbomb,AFC Bournemouth,shots_per_100_possessions,6.714285714285714,5.847953216374268
+statsbomb,AFC Bournemouth,high_defensive_action_share,0.10256410256410256,0.08333333333333333
+statsbomb,AFC Bournemouth,quick_recovery_rate,0.5016429353778752,0.4415954415954416
+statsbomb,AFC Bournemouth,recovery_to_shot_rate,0.02243211334120425,0.019067796610169493
+statsbomb,AFC Bournemouth,original_attack_index,-0.178636290663523,-0.07913996076952305
+statsbomb,Arsenal,quick_progression_rate,0.1383989145183175,0.1584754262788365
+statsbomb,Arsenal,transition_shot_share,0.1916376306620209,0.275
+statsbomb,Arsenal,defensive_activity_height,34.33333333333333,34.083333333333336
+statsbomb,Arsenal,possession_share,0.5327801481611598,0.5605035021965874
+statsbomb,Arsenal,forward_pass_share,0.6166791013843985,0.6136400717898515
+statsbomb,Arsenal,long_pass_share,0.09906325126419631,0.08500571055637135
+statsbomb,Arsenal,pass_completion_rate,0.8272403216446986,0.8432044379180943
+statsbomb,Arsenal,passes_per_possession,3.9331594391913924,4.374732334047109
+statsbomb,Arsenal,progression_speed,1.8907284048795452,1.924215512137401
+statsbomb,Arsenal,ball_use_width,78.0,76.74999999999999
+statsbomb,Arsenal,wide_pass_share,0.38870927629942803,0.36939141784956764
+statsbomb,Arsenal,attacking_third_entry_rate,28.39908705575481,32.262669521770164
+statsbomb,Arsenal,shots_per_100_possessions,9.357678513205087,8.565310492505352
+statsbomb,Arsenal,high_defensive_action_share,0.10142857142857142,0.11270983213429256
+statsbomb,Arsenal,quick_recovery_rate,0.5067817509247842,0.5334224598930482
+statsbomb,Arsenal,recovery_to_shot_rate,0.02322635135135135,0.028917910447761194
+statsbomb,Arsenal,original_attack_index,-0.15529931083378296,0.2815226464815295
+statsbomb,Aston Villa,quick_progression_rate,0.12548849326964828,0.12327188940092165
+statsbomb,Aston Villa,transition_shot_share,0.23737373737373738,0.24193548387096775
+statsbomb,Aston Villa,defensive_activity_height,31.583333333333332,29.5
+statsbomb,Aston Villa,possession_share,0.49585519855353716,0.42236557282866605
+statsbomb,Aston Villa,forward_pass_share,0.6121826412123598,0.6107561235356762
+statsbomb,Aston Villa,long_pass_share,0.14259004133044675,0.13791267305644303
+statsbomb,Aston Villa,pass_completion_rate,0.7701239913402873,0.7670394036208733
+statsbomb,Aston Villa,passes_per_possession,3.0571600481347776,2.985691573926868
+statsbomb,Aston Villa,progression_speed,1.6287893304717556,1.902196125773922
+statsbomb,Aston Villa,ball_use_width,78.76249999999997,79.66250000000001
+statsbomb,Aston Villa,wide_pass_share,0.418421570556977,0.42625133120340786
+statsbomb,Aston Villa,attacking_third_entry_rate,22.322503008423585,23.211446740858506
+statsbomb,Aston Villa,shots_per_100_possessions,5.956678700361011,4.92845786963434
+statsbomb,Aston Villa,high_defensive_action_share,0.06474820143884892,0.05405405405405406
+statsbomb,Aston Villa,quick_recovery_rate,0.5140515222482436,0.424597364568082
+statsbomb,Aston Villa,recovery_to_shot_rate,0.019365471775854966,0.015469613259668509
+statsbomb,Aston Villa,original_attack_index,-0.17402323902301392,-0.18592263242119905
+statsbomb,Chelsea,quick_progression_rate,0.15884159719175076,0.15280898876404495
+statsbomb,Chelsea,transition_shot_share,0.17407407407407408,0.21359223300970873
+statsbomb,Chelsea,defensive_activity_height,35.083333333333336,30.083333333333336
+statsbomb,Chelsea,possession_share,0.5385172781507288,0.5113625796797223
+statsbomb,Chelsea,forward_pass_share,0.6109270116407511,0.6141956477526948
+statsbomb,Chelsea,long_pass_share,0.1137734726824709,0.10860280658938377
+statsbomb,Chelsea,pass_completion_rate,0.8139179199592149,0.8283506202969291
+statsbomb,Chelsea,passes_per_possession,3.6674976628233096,3.8294392523364484
+statsbomb,Chelsea,progression_speed,1.8235632271069182,1.8820602583426527
+statsbomb,Chelsea,ball_use_width,77.99999999999999,77.87499999999999
+statsbomb,Chelsea,wide_pass_share,0.3973999490186082,0.4081757169005491
+statsbomb,Chelsea,attacking_third_entry_rate,27.796821439700842,27.180685358255452
+statsbomb,Chelsea,shots_per_100_possessions,8.413836086008102,8.021806853582554
+statsbomb,Chelsea,high_defensive_action_share,0.10493827160493827,0.09718670076726342
+statsbomb,Chelsea,quick_recovery_rate,0.5167493796526055,0.4620991253644315
+statsbomb,Chelsea,recovery_to_shot_rate,0.019333607568901685,0.022892819979188347
+statsbomb,Chelsea,original_attack_index,0.019120885867047202,0.05826458339227665
+statsbomb,Crystal Palace,quick_progression_rate,0.14333753678015973,0.1517094017094017
+statsbomb,Crystal Palace,transition_shot_share,0.32,0.26744186046511625
+statsbomb,Crystal Palace,defensive_activity_height,36.166666666666664,30.0
+statsbomb,Crystal Palace,possession_share,0.4879388110617971,0.4785291455700871
+statsbomb,Crystal Palace,forward_pass_share,0.6360198789974071,0.6355618776671408
+statsbomb,Crystal Palace,long_pass_share,0.17178046672428696,0.17155049786628734
+statsbomb,Crystal Palace,pass_completion_rate,0.7381158167675022,0.723470839260313
+statsbomb,Crystal Palace,passes_per_possession,2.6875725900116145,2.601776461880089
+statsbomb,Crystal Palace,progression_speed,1.6831976325431828,1.929843211800473
+statsbomb,Crystal Palace,ball_use_width,80.875,80.37499999999999
+statsbomb,Crystal Palace,wide_pass_share,0.4423076923076923,0.43897581792318635
+statsbomb,Crystal Palace,attacking_third_entry_rate,22.96747967479675,23.686158401184308
+statsbomb,Crystal Palace,shots_per_100_possessions,5.807200929152149,6.365655070318282
+statsbomb,Crystal Palace,high_defensive_action_share,0.09851551956815115,0.09392265193370165
+statsbomb,Crystal Palace,quick_recovery_rate,0.5280771412365286,0.523121387283237
+statsbomb,Crystal Palace,recovery_to_shot_rate,0.02477388910735352,0.023255813953488372
+statsbomb,Crystal Palace,original_attack_index,0.23680029070144154,0.18850545510679073
+statsbomb,Everton,quick_progression_rate,0.14476190476190476,0.1338100102145046
+statsbomb,Everton,transition_shot_share,0.21235521235521235,0.21052631578947367
+statsbomb,Everton,defensive_activity_height,31.583333333333332,29.666666666666668
+statsbomb,Everton,possession_share,0.5199762263407147,0.49289100341993397
+statsbomb,Everton,forward_pass_share,0.6118045649072753,0.6068092173552003
+statsbomb,Everton,long_pass_share,0.12945791726105563,0.1471870458791779
+statsbomb,Everton,pass_completion_rate,0.8125,0.7834751920282333
+statsbomb,Everton,passes_per_possession,3.713907284768212,3.4284697508896795
+statsbomb,Everton,progression_speed,1.6736414999394837,1.5038508172611131
+statsbomb,Everton,ball_use_width,77.69999999999999,78.6
+statsbomb,Everton,wide_pass_share,0.3743758915834522,0.3880008303923604
+statsbomb,Everton,attacking_third_entry_rate,28.11258278145695,22.704626334519574
+statsbomb,Everton,shots_per_100_possessions,8.57615894039735,5.409252669039146
+statsbomb,Everton,high_defensive_action_share,0.0915805022156573,0.08144796380090498
+statsbomb,Everton,quick_recovery_rate,0.5015518311607697,0.4860406091370558
+statsbomb,Everton,recovery_to_shot_rate,0.023925564909171467,0.014492753623188406
+statsbomb,Everton,original_attack_index,-0.03190529706410279,-0.1550079824932486
+statsbomb,Leicester City,quick_progression_rate,0.15681037771842807,0.1793179317931793
+statsbomb,Leicester City,transition_shot_share,0.376984126984127,0.32075471698113206
+statsbomb,Leicester City,defensive_activity_height,35.16666666666667,33.958333333333336
+statsbomb,Leicester City,possession_share,0.434360958798047,0.45533742154766477
+statsbomb,Leicester City,forward_pass_share,0.6720084220376652,0.6334757074212494
+statsbomb,Leicester City,long_pass_share,0.17861738214995906,0.14415376401494928
+statsbomb,Leicester City,pass_completion_rate,0.6875657971692596,0.7463961558996263
+statsbomb,Leicester City,passes_per_possession,2.296883396023643,2.752387950036738
+statsbomb,Leicester City,progression_speed,2.1087274212151605,2.1996053104298534
+statsbomb,Leicester City,ball_use_width,81.24999999999999,82.875
+statsbomb,Leicester City,wide_pass_share,0.4531524154871915,0.4706353443673251
+statsbomb,Leicester City,attacking_third_entry_rate,21.86996238581408,24.393828067597354
+statsbomb,Leicester City,shots_per_100_possessions,6.770553465878559,7.788390889052168
+statsbomb,Leicester City,high_defensive_action_share,0.10874704491725769,0.09953703703703703
+statsbomb,Leicester City,quick_recovery_rate,0.5526574803149606,0.48559077809798273
+statsbomb,Leicester City,recovery_to_shot_rate,0.03201970443349754,0.03406813627254509
+statsbomb,Leicester City,original_attack_index,0.5326897841496981,0.6273656827407921
+statsbomb,Liverpool,quick_progression_rate,0.14528850145288502,0.14109848484848486
+statsbomb,Liverpool,transition_shot_share,0.275974025974026,0.323943661971831
+statsbomb,Liverpool,defensive_activity_height,34.916666666666664,35.208333333333336
+statsbomb,Liverpool,possession_share,0.5704622529451745,0.5523453287880238
+statsbomb,Liverpool,forward_pass_share,0.6230318257956449,0.6078792341678939
+statsbomb,Liverpool,long_pass_share,0.11716917922948074,0.10898379970544919
+statsbomb,Liverpool,pass_completion_rate,0.7812395309882747,0.8133284241531664
+statsbomb,Liverpool,passes_per_possession,3.435971223021583,3.6261682242990654
+statsbomb,Liverpool,progression_speed,1.883865248226974,1.5675927363030016
+statsbomb,Liverpool,ball_use_width,77.625,77.99999999999999
+statsbomb,Liverpool,wide_pass_share,0.38584589614740367,0.38825478645066275
+statsbomb,Liverpool,attacking_third_entry_rate,26.618705035971225,26.90253671562083
+statsbomb,Liverpool,shots_per_100_possessions,8.863309352517986,9.479305740987984
+statsbomb,Liverpool,high_defensive_action_share,0.12325285895806862,0.1108695652173913
+statsbomb,Liverpool,quick_recovery_rate,0.5959367945823928,0.5255754475703325
+statsbomb,Liverpool,recovery_to_shot_rate,0.032357473035439135,0.04092526690391459
+statsbomb,Liverpool,original_attack_index,0.1416798115203664,0.22302726429838543
+statsbomb,Manchester City,quick_progression_rate,0.17870544090056284,0.14829659318637275
+statsbomb,Manchester City,transition_shot_share,0.21070234113712374,0.2636363636363636
+statsbomb,Manchester City,defensive_activity_height,39.04166666666667,35.25
+statsbomb,Manchester City,possession_share,0.5453665883649813,0.5573283982813381
+statsbomb,Manchester City,forward_pass_share,0.6068689563187729,0.5902236089443578
+statsbomb,Manchester City,long_pass_share,0.09561520506835612,0.09620384815392616
+statsbomb,Manchester City,pass_completion_rate,0.8147715905301767,0.8250996706534928
+statsbomb,Manchester City,passes_per_possession,3.83381271971876,4.00625
+statsbomb,Manchester City,progression_speed,1.6244585138287353,1.540667234396663
+statsbomb,Manchester City,ball_use_width,79.74999999999999,80.125
+statsbomb,Manchester City,wide_pass_share,0.42022340780260087,0.4300572022880915
+statsbomb,Manchester City,attacking_third_entry_rate,27.996164908916587,28.055555555555557
+statsbomb,Manchester City,shots_per_100_possessions,9.555768616171301,7.638888888888889
+statsbomb,Manchester City,high_defensive_action_share,0.1232876712328767,0.13082039911308205
+statsbomb,Manchester City,quick_recovery_rate,0.5685407454200885,0.5373525557011796
+statsbomb,Manchester City,recovery_to_shot_rate,0.026735661923242778,0.025830258302583026
+statsbomb,Manchester City,original_attack_index,0.3303089203222592,0.1416053278417732
+statsbomb,Manchester United,quick_progression_rate,0.1438689685701638,0.142570281124498
+statsbomb,Manchester United,transition_shot_share,0.2102803738317757,0.1951219512195122
+statsbomb,Manchester United,defensive_activity_height,38.25,36.00000000000001
+statsbomb,Manchester United,possession_share,0.5707557927789313,0.5629162144099049
+statsbomb,Manchester United,forward_pass_share,0.5876594720372302,0.5860215053763441
+statsbomb,Manchester United,long_pass_share,0.13183021744363316,0.13088616981831666
+statsbomb,Manchester United,pass_completion_rate,0.8107197304019899,0.8040415276232852
+statsbomb,Manchester United,passes_per_possession,3.8183210784313726,3.659430122116689
+statsbomb,Manchester United,progression_speed,1.3992696844296382,1.5062909799751922
+statsbomb,Manchester United,ball_use_width,80.29999999999998,82.375
+statsbomb,Manchester United,wide_pass_share,0.4135440905079034,0.47515758249907303
+statsbomb,Manchester United,attacking_third_entry_rate,27.512254901960787,26.797829036635008
+statsbomb,Manchester United,shots_per_100_possessions,6.556372549019608,5.563093622795115
+statsbomb,Manchester United,high_defensive_action_share,0.14285714285714285,0.1083844580777096
+statsbomb,Manchester United,quick_recovery_rate,0.5459363957597173,0.5474254742547425
+statsbomb,Manchester United,recovery_to_shot_rate,0.018541409147095178,0.014911463187325256
+statsbomb,Manchester United,original_attack_index,-0.047024404673503786,-0.10105469021644935
+statsbomb,Newcastle United,quick_progression_rate,0.11970869367319072,0.14510166358595195
+statsbomb,Newcastle United,transition_shot_share,0.21951219512195122,0.16831683168316833
+statsbomb,Newcastle United,defensive_activity_height,29.29166666666667,30.333333333333332
+statsbomb,Newcastle United,possession_share,0.46694928493693455,0.46843174049085073
+statsbomb,Newcastle United,forward_pass_share,0.6204117198562248,0.6230238254286351
+statsbomb,Newcastle United,long_pass_share,0.1449733144537632,0.15364061456245826
+statsbomb,Newcastle United,pass_completion_rate,0.7699596993791527,0.7421509686038744
+statsbomb,Newcastle United,passes_per_possession,2.9044606137298326,2.8514285714285714
+statsbomb,Newcastle United,progression_speed,1.903268097327838,1.781315974665732
+statsbomb,Newcastle United,ball_use_width,78.12499999999999,81.7375
+statsbomb,Newcastle United,wide_pass_share,0.4111752532403878,0.434647071921621
+statsbomb,Newcastle United,attacking_third_entry_rate,22.524517557734892,22.349206349206348
+statsbomb,Newcastle United,shots_per_100_possessions,6.485289465359063,6.412698412698413
+statsbomb,Newcastle United,high_defensive_action_share,0.07654320987654321,0.08768267223382047
+statsbomb,Newcastle United,quick_recovery_rate,0.4751348112642301,0.504093567251462
+statsbomb,Newcastle United,recovery_to_shot_rate,0.018663194444444444,0.014847161572052401
+statsbomb,Newcastle United,original_attack_index,-0.28358158297249464,-0.14445888530482992
+statsbomb,Norwich City,quick_progression_rate,0.13448134481344814,0.14344262295081966
+statsbomb,Norwich City,transition_shot_share,0.235,0.27380952380952384
+statsbomb,Norwich City,defensive_activity_height,31.958333333333332,32.333333333333336
+statsbomb,Norwich City,possession_share,0.4712643590329087,0.48132730273558727
+statsbomb,Norwich City,forward_pass_share,0.6226966065854396,0.6565737051792828
+statsbomb,Norwich City,long_pass_share,0.14852482126674052,0.17715803452855244
+statsbomb,Norwich City,pass_completion_rate,0.7367838082771121,0.7086321381142098
+statsbomb,Norwich City,passes_per_possession,2.8512776342233708,2.6145833333333335
+statsbomb,Norwich City,progression_speed,1.702864704966526,1.9194910606559252
+statsbomb,Norwich City,ball_use_width,81.74999999999999,81.5
+statsbomb,Norwich City,wide_pass_share,0.42573758936662975,0.43612217795484726
+statsbomb,Norwich City,attacking_third_entry_rate,22.423198392190642,23.958333333333336
+statsbomb,Norwich City,shots_per_100_possessions,5.7421762848119435,5.833333333333333
+statsbomb,Norwich City,high_defensive_action_share,0.11378205128205128,0.06685236768802229
+statsbomb,Norwich City,quick_recovery_rate,0.5265370467682606,0.49466666666666664
+statsbomb,Norwich City,recovery_to_shot_rate,0.01741486068111455,0.022351797862001945
+statsbomb,Norwich City,original_attack_index,-0.0831687008403308,0.11603268176217572
+statsbomb,Southampton,quick_progression_rate,0.15204678362573099,0.18551042810098792
+statsbomb,Southampton,transition_shot_share,0.26639344262295084,0.28846153846153844
+statsbomb,Southampton,defensive_activity_height,35.5,35.75
+statsbomb,Southampton,possession_share,0.49925844066063507,0.5022396206882558
+statsbomb,Southampton,forward_pass_share,0.6315039878465628,0.6305609284332688
+statsbomb,Southampton,long_pass_share,0.15229775921002658,0.15111218568665377
+statsbomb,Southampton,pass_completion_rate,0.7544625902012912,0.7584622823984526
+statsbomb,Southampton,passes_per_possession,3.0940070505287895,3.105105105105105
+statsbomb,Southampton,progression_speed,1.976273487141773,2.137443212400173
+statsbomb,Southampton,ball_use_width,80.37499999999999,80.25
+statsbomb,Southampton,wide_pass_share,0.385681731864793,0.38950676982591875
+statsbomb,Southampton,attacking_third_entry_rate,25.235017626321977,27.177177177177175
+statsbomb,Southampton,shots_per_100_possessions,7.1680376028202115,7.807807807807808
+statsbomb,Southampton,high_defensive_action_share,0.08640226628895184,0.10880829015544041
+statsbomb,Southampton,quick_recovery_rate,0.5,0.4984709480122324
+statsbomb,Southampton,recovery_to_shot_rate,0.025048923679060666,0.02920443101711984
+statsbomb,Southampton,original_attack_index,0.18938213525394426,0.6090163443837922
+statsbomb,Stoke City,quick_progression_rate,0.12297872340425532,0.13731656184486374
+statsbomb,Stoke City,transition_shot_share,0.23645320197044334,0.26881720430107525
+statsbomb,Stoke City,defensive_activity_height,29.041666666666664,29.583333333333336
+statsbomb,Stoke City,possession_share,0.5006385003900485,0.5140692341075737
+statsbomb,Stoke City,forward_pass_share,0.6164200477326969,0.6278123504068932
+statsbomb,Stoke City,long_pass_share,0.14386634844868734,0.14959310674964096
+statsbomb,Stoke City,pass_completion_rate,0.7831980906921241,0.7721397797989469
+statsbomb,Stoke City,passes_per_possession,3.157974072957492,3.148455162019593
+statsbomb,Stoke City,progression_speed,1.6266175408382686,1.7074637732773053
+statsbomb,Stoke City,ball_use_width,79.25,77.625
+statsbomb,Stoke City,wide_pass_share,0.4028639618138425,0.3781713738630924
+statsbomb,Stoke City,attacking_third_entry_rate,23.274042809767863,27.128862094951018
+statsbomb,Stoke City,shots_per_100_possessions,6.119987940910461,7.008289374529013
+statsbomb,Stoke City,high_defensive_action_share,0.06166219839142091,0.08923884514435695
+statsbomb,Stoke City,quick_recovery_rate,0.4875072632190587,0.48656294200848654
+statsbomb,Stoke City,recovery_to_shot_rate,0.018563357546408393,0.0249003984063745
+statsbomb,Stoke City,original_attack_index,-0.20355713957459065,0.036698357813597815
+statsbomb,Sunderland,quick_progression_rate,0.13634496919917866,0.15362035225048923
+statsbomb,Sunderland,transition_shot_share,0.3402061855670103,0.30097087378640774
+statsbomb,Sunderland,defensive_activity_height,30.500000000000004,33.625
+statsbomb,Sunderland,possession_share,0.42465085156206256,0.4644941149655082
+statsbomb,Sunderland,forward_pass_share,0.6568708122722464,0.6733212341197822
+statsbomb,Sunderland,long_pass_share,0.18749265310920418,0.2162734422262553
+statsbomb,Sunderland,pass_completion_rate,0.707064770189256,0.6830006049606776
+statsbomb,Sunderland,passes_per_possession,2.492528567242895,2.2958333333333334
+statsbomb,Sunderland,progression_speed,1.8563247061482802,1.8687822590204632
+statsbomb,Sunderland,ball_use_width,77.0,77.875
+statsbomb,Sunderland,wide_pass_share,0.36087927589044316,0.39443436176648516
+statsbomb,Sunderland,attacking_third_entry_rate,19.748022267799588,21.25
+statsbomb,Sunderland,shots_per_100_possessions,5.684148842660416,7.152777777777778
+statsbomb,Sunderland,high_defensive_action_share,0.0735826296743064,0.10483870967741936
+statsbomb,Sunderland,quick_recovery_rate,0.4777835859905907,0.5201037613488976
+statsbomb,Sunderland,recovery_to_shot_rate,0.023744647722849357,0.026556776556776556
+statsbomb,Sunderland,original_attack_index,0.21461008545874677,0.29763024007350586
+statsbomb,Swansea City,quick_progression_rate,0.11346863468634687,0.11363636363636363
+statsbomb,Swansea City,transition_shot_share,0.19523809523809524,0.33695652173913043
+statsbomb,Swansea City,defensive_activity_height,34.583333333333336,34.333333333333336
+statsbomb,Swansea City,possession_share,0.5119481078185288,0.4850365607828014
+statsbomb,Swansea City,forward_pass_share,0.6060929034550138,0.612916411199673
+statsbomb,Swansea City,long_pass_share,0.12922994937383428,0.12814224402207236
+statsbomb,Swansea City,pass_completion_rate,0.8034461319833023,0.7847946045370938
+statsbomb,Swansea City,passes_per_possession,3.6179305912596402,3.294949494949495
+statsbomb,Swansea City,progression_speed,1.6160654449652425,1.73717740284451
+statsbomb,Swansea City,ball_use_width,78.875,80.12499999999999
+statsbomb,Swansea City,wide_pass_share,0.4084732214228617,0.428367054976497
+statsbomb,Swansea City,attacking_third_entry_rate,24.22879177377892,22.424242424242426
+statsbomb,Swansea City,shots_per_100_possessions,6.748071979434448,6.1952861952861955
+statsbomb,Swansea City,high_defensive_action_share,0.09193548387096774,0.08639308855291576
+statsbomb,Swansea City,quick_recovery_rate,0.5162259615384616,0.5052083333333334
+statsbomb,Swansea City,recovery_to_shot_rate,0.0170082860880942,0.027624309392265192
+statsbomb,Swansea City,original_attack_index,-0.415034089684861,-0.03920987042368097
+statsbomb,Tottenham Hotspur,quick_progression_rate,0.15458333333333332,0.1513094083414161
+statsbomb,Tottenham Hotspur,transition_shot_share,0.2935153583617747,0.18181818181818182
+statsbomb,Tottenham Hotspur,defensive_activity_height,34.416666666666664,36.20833333333333
+statsbomb,Tottenham Hotspur,possession_share,0.5534113915042248,0.5784733677157489
+statsbomb,Tottenham Hotspur,forward_pass_share,0.6222361471667711,0.6208430007733952
+statsbomb,Tottenham Hotspur,long_pass_share,0.13776743353325574,0.13205723124516627
+statsbomb,Tottenham Hotspur,pass_completion_rate,0.7827410258705577,0.798723897911833
+statsbomb,Tottenham Hotspur,passes_per_possession,3.2407890919640265,3.3737769080234834
+statsbomb,Tottenham Hotspur,progression_speed,1.4855984340045127,1.7742474495226142
+statsbomb,Tottenham Hotspur,ball_use_width,78.49999999999999,78.87499999999999
+statsbomb,Tottenham Hotspur,wide_pass_share,0.39271327544534956,0.38921113689095127
+statsbomb,Tottenham Hotspur,attacking_third_entry_rate,24.74615607774877,27.65818656229615
+statsbomb,Tottenham Hotspur,shots_per_100_possessions,8.500145053669858,10.76320939334638
+statsbomb,Tottenham Hotspur,high_defensive_action_share,0.11397557666214382,0.10643564356435643
+statsbomb,Tottenham Hotspur,quick_recovery_rate,0.5603892386949055,0.5818908122503329
+statsbomb,Tottenham Hotspur,recovery_to_shot_rate,0.03245749613601236,0.026079136690647483
+statsbomb,Tottenham Hotspur,original_attack_index,0.28835399698014774,-0.04178600542231274
+statsbomb,Watford,quick_progression_rate,0.11592458884877657,0.1238390092879257
+statsbomb,Watford,transition_shot_share,0.3482142857142857,0.19101123595505617
+statsbomb,Watford,defensive_activity_height,34.083333333333336,32.583333333333336
+statsbomb,Watford,possession_share,0.44510500111301926,0.4748441478768106
+statsbomb,Watford,forward_pass_share,0.6298258894776685,0.639373262572656
+statsbomb,Watford,long_pass_share,0.1568076132799827,0.1635077078594895
+statsbomb,Watford,pass_completion_rate,0.7193684438196172,0.7371746272428608
+statsbomb,Watford,passes_per_possession,2.560077519379845,2.857039711191336
+statsbomb,Watford,progression_speed,1.6146589259796709,1.8320124258233825
+statsbomb,Watford,ball_use_width,79.75,79.24999999999999
+statsbomb,Watford,wide_pass_share,0.4124580945171407,0.40636846095526913
+statsbomb,Watford,attacking_third_entry_rate,18.964562569213733,23.75451263537906
+statsbomb,Watford,shots_per_100_possessions,6.2015503875969,6.425992779783393
+statsbomb,Watford,high_defensive_action_share,0.10163111668757842,0.10461538461538461
+statsbomb,Watford,quick_recovery_rate,0.5405544147843943,0.48598130841121495
+statsbomb,Watford,recovery_to_shot_rate,0.028132033008252063,0.016456921587608905
+statsbomb,Watford,original_attack_index,0.015212689135958343,-0.3141934866442392
+statsbomb,West Bromwich Albion,quick_progression_rate,0.12544802867383512,0.1228813559322034
+statsbomb,West Bromwich Albion,transition_shot_share,0.2138728323699422,0.2692307692307692
+statsbomb,West Bromwich Albion,defensive_activity_height,33.41666666666667,32.16666666666667
+statsbomb,West Bromwich Albion,possession_share,0.42904376248298437,0.4322226956395056
+statsbomb,West Bromwich Albion,forward_pass_share,0.6336217552533993,0.665506329113924
+statsbomb,West Bromwich Albion,long_pass_share,0.18294190358467244,0.18765822784810127
+statsbomb,West Bromwich Albion,pass_completion_rate,0.7054388133498146,0.674367088607595
+statsbomb,West Bromwich Albion,passes_per_possession,2.4984558369363805,2.27994227994228
+statsbomb,West Bromwich Albion,progression_speed,1.8638449901148455,1.8078512396680009
+statsbomb,West Bromwich Albion,ball_use_width,79.12499999999999,81.62499999999999
+statsbomb,West Bromwich Albion,wide_pass_share,0.3876390605686032,0.42753164556962026
+statsbomb,West Bromwich Albion,attacking_third_entry_rate,20.815318097591106,19.11976911976912
+statsbomb,West Bromwich Albion,shots_per_100_possessions,5.342804200123533,5.627705627705628
+statsbomb,West Bromwich Albion,high_defensive_action_share,0.12220566318926974,0.08635097493036212
+statsbomb,West Bromwich Albion,quick_recovery_rate,0.4650251818690543,0.49666221628838453
+statsbomb,West Bromwich Albion,recovery_to_shot_rate,0.014619883040935672,0.018590998043052837
+statsbomb,West Bromwich Albion,original_attack_index,-0.23648209470845738,-0.11810453145632265
+statsbomb,West Ham United,quick_progression_rate,0.12620508326029797,0.13692480359147025
+statsbomb,West Ham United,transition_shot_share,0.2777777777777778,0.2545454545454545
+statsbomb,West Ham United,defensive_activity_height,33.333333333333336,37.375
+statsbomb,West Ham United,possession_share,0.4798654665948947,0.49379281200493114
+statsbomb,West Ham United,forward_pass_share,0.6294432548179871,0.6237702738633342
+statsbomb,West Ham United,long_pass_share,0.1493576017130621,0.15075777718691838
+statsbomb,West Ham United,pass_completion_rate,0.7623126338329764,0.7721350704599841
+statsbomb,West Ham United,passes_per_possession,2.8064903846153846,2.899768696993061
+statsbomb,West Ham United,progression_speed,1.8286740272984603,1.9782204503762344
+statsbomb,West Ham United,ball_use_width,80.625,78.375
+statsbomb,West Ham United,wide_pass_share,0.4291220556745182,0.41079500132943364
+statsbomb,West Ham United,attacking_third_entry_rate,21.965144230769234,25.44333076329992
+statsbomb,West Ham United,shots_per_100_possessions,7.572115384615384,8.481110254433307
+statsbomb,West Ham United,high_defensive_action_share,0.08701472556894244,0.0702247191011236
+statsbomb,West Ham United,quick_recovery_rate,0.5038393384524513,0.513595166163142
+statsbomb,West Ham United,recovery_to_shot_rate,0.026573998364677023,0.029258098223615466
+statsbomb,West Ham United,original_attack_index,-0.05965299689309801,-0.005197420581239981

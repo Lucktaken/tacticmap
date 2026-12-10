@@ -1,0 +1,79 @@
+{
+  "version": "2.0.0-research-review",
+  "status": "declared_before_revision_fit_after_v1_holdout_review",
+  "review": "https://github.com/Lucktaken/tacticmap/pull/18#issuecomment-7570420948",
+  "inference_scope": "Retrospective exploratory revision. The original holdout has already informed review; training-only fitting does not make this a fresh confirmatory test.",
+  "seed": 1671,
+  "references": {"wyscout": "England_2017/2018", "statsbomb": "Premier League_2015/2016"},
+  "input": "data/processed/team_match_features.parquet",
+  "original_split": "Retain original whole-fixture chronological 70/30 split for predictive evaluation; all-season maps are descriptive only.",
+  "reliability": {
+    "features": "All sixteen original indicators and original attack index",
+    "units": "Twenty club profiles per complete reference season, pooled sufficient statistics",
+    "splits": ["original_train_vs_holdout", "chronological_early_half_vs_late_half"],
+    "correlations": ["Pearson", "Spearman"],
+    "bootstrap_team_profiles": 2000,
+    "interpretation": "Temporal rank stability plus opportunity counts, not a pure test-retest reliability coefficient or causal tactical validity."
+  },
+  "adjustment": {
+    "primary": ["possession_share"],
+    "sensitivity": ["possession_share", "opponent_prematch_ppg", "home"],
+    "estimator": "OLS with intercept and training-only nuisance/target median imputation",
+    "exclude_from_adjusted_features": ["possession_share"],
+    "interpretation": "Conditional descriptive sensitivity; possession can itself reflect tactics. Preserve raw results and do not call residuals true coach style."
+  },
+  "clustering": {
+    "primary_unit": "Mean match-feature profile of each club in the training portion of a complete league season",
+    "representations": ["raw_16", "possession_adjusted_15", "context_adjusted_15"],
+    "algorithms": ["ward_euclidean", "kmeans"],
+    "candidate_groups": [2,3,4,5,6],
+    "minimum_clubs_per_group": 2,
+    "kmeans_n_init": 20,
+    "selection": "Highest training silhouette among feasible candidates; ties within 0.01 prefer fewer groups. No expected coach labels or outer-holdout selection.",
+    "fixture_pipeline_bootstraps": 100,
+    "gaussian_null_repeats": 200,
+    "null": "Twenty Gaussian club profiles with Ledoit-Wolf covariance; repeat scaling and best-K selection. A sensitivity to a unimodal elliptical null, not proof of discrete schools.",
+    "diagnostics": ["silhouette", "prototype_assignment_fidelity", "bootstrap_ARI", "possession_eta_squared", "PC1_possession_correlation"]
+  },
+  "axes": {
+    "primary_attack": "Quick progression among eligible recoveries within ten seconds; remove the sparse transition-shot component from the revised axis",
+    "raw": "Pooled quick-progression rate and pooled defensive-action median, centered at medians of twenty pooled training club profiles",
+    "adjusted_attack": "Pooled quick progression minus eligible-recovery-weighted expected rate from training possession regression",
+    "adjusted_defense": "Median of defensive action x minus its match-specific expected action-median height from training possession regression",
+    "cutoffs": "Median across twenty training club profiles for each representation, fixed for all-season descriptive maps",
+    "descriptive_population": "All twenty full-season clubs plus four named-coach overlays restricted to verified coach identity",
+    "bootstrap_fixtures": 2000,
+    "timing_sensitivity_seconds": [10,15],
+    "interpretation": "Report point signs, modal quadrant, bootstrap frequencies and separate marginal intervals. Full-season summaries are not holdout validation; do not assume a fixed interval-width improvement."
+  },
+  "classification": {
+    "target": "Twenty club identities per complete league season; not coach identity or tactical-school ground truth",
+    "representations": ["two_feature_baseline", "raw_16", "possession_adjusted_15", "context_adjusted_15"],
+    "algorithms": ["multinomial_logistic", "random_forest"],
+    "logistic_C": [0.1,1.0,10.0],
+    "forest_trees": 300,
+    "forest_max_depth": [5,null],
+    "forest_min_samples_leaf": [3,8],
+    "inner_forward_fractions": [0.4,0.6,0.8,1.0],
+    "selection": "Mean inner forward-fold accuracy; equal cases and shared fixture folds; first declared parameter setting breaks ties",
+    "primary_metric": "Match-level accuracy; balanced accuracy, macro-F1 and log-loss are secondary",
+    "paired_bootstrap_fixtures": 2000,
+    "paired_fixture_sign_flips": 10000,
+    "permutation_importance_repeats": 20,
+    "importance": "Individual and joint feature-family permutations in paired fixture blocks on fixed holdout predictions; correlated features can share importance",
+    "interpretation": "Club identifiability is a diagnostic of repeatable observables, confounded with roster and strength. It is not tactical validity, independent coach recognition or cross-era generalization."
+  },
+  "historical": {
+    "core_restored": "Guardiola Barcelona 2010/11 versus Manchester City 2017/18, plus every covered Barcelona season as a prespecified sensitivity",
+    "features": "Only the five indicators passing the original World Cup parity screen",
+    "population": "Verified coaching-spell matches, all available seasons; report raw units and source/era/league confounding",
+    "bootstrap_matches": 2000,
+    "interpretation": "World Cup parity screening is limited evidence, not transportability proof for historical leagues; no common tactical-school score."
+  },
+  "delivery_scope": {
+    "now": "Research content, numerical experiments, interpretation, review response and software handoff specification",
+    "archived_unchanged": ["proposal DOCX/PDF/text", "v1 report and video", "v1 protocols, locks and model exports"],
+    "next_stage": "Lightweight inspectable software using small versioned tables and fitted models; interface and simulator expansion require separate implementation and validation",
+    "merge": "Forbidden until explicit author approval; PR18 remains draft with auto-merge disabled"
+  }
+}

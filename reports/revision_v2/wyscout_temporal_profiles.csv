@@ -1,0 +1,341 @@
+provider,team,feature,train,holdout
+wyscout,AFC Bournemouth,quick_progression_rate,0.11694386694386695,0.11507936507936507
+wyscout,AFC Bournemouth,transition_shot_share,0.36,0.32978723404255317
+wyscout,AFC Bournemouth,defensive_activity_height,31.0,29.0
+wyscout,AFC Bournemouth,possession_share,0.46162033601331104,0.497546829537286
+wyscout,AFC Bournemouth,forward_pass_share,0.6189371340183405,0.6450637286670987
+wyscout,AFC Bournemouth,long_pass_share,0.16175008286377196,0.17282350399654353
+wyscout,AFC Bournemouth,pass_completion_rate,0.8119544801679373,0.8047094404839058
+wyscout,AFC Bournemouth,passes_per_possession,3.1514623955431755,3.1192722371967654
+wyscout,AFC Bournemouth,progression_speed,1.2707170765710587,1.4931920274800339
+wyscout,AFC Bournemouth,ball_use_width,81.0,81.0
+wyscout,AFC Bournemouth,wide_pass_share,0.46613633852612973,0.4670555195506589
+wyscout,AFC Bournemouth,attacking_third_entry_rate,19.289693593314762,20.21563342318059
+wyscout,AFC Bournemouth,shots_per_100_possessions,6.963788300835655,6.334231805929918
+wyscout,AFC Bournemouth,high_defensive_action_share,0.12886405959031658,0.12074554294975688
+wyscout,AFC Bournemouth,quick_recovery_rate,0.4367816091954023,0.49529411764705883
+wyscout,AFC Bournemouth,recovery_to_shot_rate,0.03299856527977044,0.028105167724388033
+wyscout,AFC Bournemouth,original_attack_index,-0.026569281875199538,-0.11747299723541266
+wyscout,Arsenal,quick_progression_rate,0.14794383149448345,0.1214017521902378
+wyscout,Arsenal,transition_shot_share,0.24675324675324675,0.1836734693877551
+wyscout,Arsenal,defensive_activity_height,32.0,33.0
+wyscout,Arsenal,possession_share,0.5978534836755667,0.5792308480850835
+wyscout,Arsenal,forward_pass_share,0.5974708036763181,0.5886744355426075
+wyscout,Arsenal,long_pass_share,0.14186994679013198,0.11471230881281864
+wyscout,Arsenal,pass_completion_rate,0.8652477368530164,0.8587035688273853
+wyscout,Arsenal,passes_per_possession,4.930494037478705,4.763226366001734
+wyscout,Arsenal,progression_speed,1.258034552762334,1.254896449082259
+wyscout,Arsenal,ball_use_width,75.0,76.0
+wyscout,Arsenal,wide_pass_share,0.36728629673139385,0.3588856518572469
+wyscout,Arsenal,attacking_third_entry_rate,29.574105621805792,27.49349522983521
+wyscout,Arsenal,shots_per_100_possessions,10.494037478705282,8.49956634865568
+wyscout,Arsenal,high_defensive_action_share,0.15362629510539477,0.13051146384479717
+wyscout,Arsenal,quick_recovery_rate,0.5006459948320413,0.45868465430016864
+wyscout,Arsenal,recovery_to_shot_rate,0.0334841628959276,0.021052631578947368
+wyscout,Arsenal,original_attack_index,0.021962898851167173,-0.3999160338555028
+wyscout,Brighton & Hove Albion,quick_progression_rate,0.12113899613899613,0.1211031175059952
+wyscout,Brighton & Hove Albion,transition_shot_share,0.35555555555555557,0.32
+wyscout,Brighton & Hove Albion,defensive_activity_height,29.0,30.0
+wyscout,Brighton & Hove Albion,possession_share,0.46916069876399485,0.41137538058183515
+wyscout,Brighton & Hove Albion,forward_pass_share,0.5991162884113276,0.6134603930911257
+wyscout,Brighton & Hove Albion,long_pass_share,0.21329584253866238,0.21292435973793924
+wyscout,Brighton & Hove Albion,pass_completion_rate,0.8047800763205463,0.7802263251935676
+wyscout,Brighton & Hove Albion,passes_per_possession,3.300629764666888,2.727863525588952
+wyscout,Brighton & Hove Albion,progression_speed,1.148873772163469,1.3599416766924686
+wyscout,Brighton & Hove Albion,ball_use_width,80.0,80.0
+wyscout,Brighton & Hove Albion,wide_pass_share,0.4705764209680659,0.46783799880881477
+wyscout,Brighton & Hove Albion,attacking_third_entry_rate,19.821014252568776,17.384240454914703
+wyscout,Brighton & Hove Albion,shots_per_100_possessions,5.966191581040769,6.092607636068237
+wyscout,Brighton & Hove Albion,high_defensive_action_share,0.10048176187198898,0.09805510534846029
+wyscout,Brighton & Hove Albion,quick_recovery_rate,0.4420731707317073,0.4365781710914454
+wyscout,Brighton & Hove Albion,recovery_to_shot_rate,0.027690933452434122,0.026519337016574586
+wyscout,Brighton & Hove Albion,original_attack_index,0.005856017031922407,-0.07900665827250947
+wyscout,Burnley,quick_progression_rate,0.1161688003793267,0.11705685618729098
+wyscout,Burnley,transition_shot_share,0.32903225806451614,0.39705882352941174
+wyscout,Burnley,defensive_activity_height,29.0,31.0
+wyscout,Burnley,possession_share,0.42887702477252676,0.46274231414703104
+wyscout,Burnley,forward_pass_share,0.6164960866947622,0.6091301998919503
+wyscout,Burnley,long_pass_share,0.23503913305237809,0.23554835224203133
+wyscout,Burnley,pass_completion_rate,0.7749548464780253,0.7798487304159913
+wyscout,Burnley,passes_per_possession,2.6721364221364223,2.8088012139605465
+wyscout,Burnley,progression_speed,1.1761173360162474,1.0792989724876283
+wyscout,Burnley,ball_use_width,80.0,80.0
+wyscout,Burnley,wide_pass_share,0.424683925346177,0.42706645056726095
+wyscout,Burnley,attacking_third_entry_rate,17.052767052767052,17.223065250379364
+wyscout,Burnley,shots_per_100_possessions,4.987129987129987,5.159332321699544
+wyscout,Burnley,high_defensive_action_share,0.10529891304347826,0.11971830985915492
+wyscout,Burnley,quick_recovery_rate,0.44412607449856734,0.48641304347826086
+wyscout,Burnley,recovery_to_shot_rate,0.021075268817204302,0.026557711950970377
+wyscout,Burnley,original_attack_index,-0.10810377660444172,0.06265594028221305
+wyscout,Chelsea,quick_progression_rate,0.13599568267674042,0.13945578231292516
+wyscout,Chelsea,transition_shot_share,0.2825278810408922,0.28225806451612906
+wyscout,Chelsea,defensive_activity_height,32.0,30.0
+wyscout,Chelsea,possession_share,0.5594376824440489,0.5262139181238722
+wyscout,Chelsea,forward_pass_share,0.598801910467093,0.6033459255261737
+wyscout,Chelsea,long_pass_share,0.15931352707844249,0.13545601726929304
+wyscout,Chelsea,pass_completion_rate,0.8589006719015624,0.8569886670264436
+wyscout,Chelsea,passes_per_possession,4.526566507878344,4.315993788819876
+wyscout,Chelsea,progression_speed,1.1315618920507249,1.1313878322008901
+wyscout,Chelsea,ball_use_width,74.0,76.0
+wyscout,Chelsea,wide_pass_share,0.3566744920262285,0.3797445583738082
+wyscout,Chelsea,attacking_third_entry_rate,26.969585928911687,25.465838509316768
+wyscout,Chelsea,shots_per_100_possessions,9.857090509344083,9.627329192546584
+wyscout,Chelsea,high_defensive_action_share,0.13217253660466957,0.12736236647493837
+wyscout,Chelsea,quick_recovery_rate,0.4739764052741152,0.4658119658119658
+wyscout,Chelsea,recovery_to_shot_rate,0.03727317312408043,0.034736842105263156
+wyscout,Chelsea,original_attack_index,-0.01545324231492981,0.019360943821849566
+wyscout,Crystal Palace,quick_progression_rate,0.1309408341416101,0.1338862559241706
+wyscout,Crystal Palace,transition_shot_share,0.32857142857142857,0.4533333333333333
+wyscout,Crystal Palace,defensive_activity_height,31.0,28.0
+wyscout,Crystal Palace,possession_share,0.45346327406476955,0.43202115282995585
+wyscout,Crystal Palace,forward_pass_share,0.6353470140650219,0.6352364475201846
+wyscout,Crystal Palace,long_pass_share,0.19702559372838369,0.16262975778546712
+wyscout,Crystal Palace,pass_completion_rate,0.7915609868572746,0.801038062283737
+wyscout,Crystal Palace,passes_per_possession,2.8355671788166066,2.817221770917953
+wyscout,Crystal Palace,progression_speed,1.315207326858089,1.6742483343545003
+wyscout,Crystal Palace,ball_use_width,79.0,79.0
+wyscout,Crystal Palace,wide_pass_share,0.42022135116439935,0.419838523644752
+wyscout,Crystal Palace,attacking_third_entry_rate,19.77770513239621,17.303005686433796
+wyscout,Crystal Palace,shots_per_100_possessions,6.864988558352403,6.092607636068237
+wyscout,Crystal Palace,high_defensive_action_share,0.11291390728476822,0.08852963818321787
+wyscout,Crystal Palace,quick_recovery_rate,0.4788909892879647,0.4426470588235294
+wyscout,Crystal Palace,recovery_to_shot_rate,0.03000447828034035,0.036105032822757115
+wyscout,Crystal Palace,original_attack_index,0.042169031688876125,0.3688375737184645
+wyscout,Everton,quick_progression_rate,0.1049698095680446,0.0977620730270907
+wyscout,Everton,transition_shot_share,0.4,0.3230769230769231
+wyscout,Everton,defensive_activity_height,30.0,31.0
+wyscout,Everton,possession_share,0.4634446663780939,0.4795457160453845
+wyscout,Everton,forward_pass_share,0.6072122651695099,0.6057280513918629
+wyscout,Everton,long_pass_share,0.209134096307493,0.19994646680942185
+wyscout,Everton,pass_completion_rate,0.7954005614338155,0.7872055674518201
+wyscout,Everton,passes_per_possession,2.907093534212178,2.9792663476874
+wyscout,Everton,progression_speed,1.0379750161258654,1.347276411803128
+wyscout,Everton,ball_use_width,79.0,81.0
+wyscout,Everton,wide_pass_share,0.4168646080760095,0.43736616702355463
+wyscout,Everton,attacking_third_entry_rate,16.72944130571249,17.62360446570973
+wyscout,Everton,shots_per_100_possessions,5.335844318895166,5.18341307814992
+wyscout,Everton,high_defensive_action_share,0.13552671294898883,0.12672623883021933
+wyscout,Everton,quick_recovery_rate,0.47613504074505236,0.4737631184407796
+wyscout,Everton,recovery_to_shot_rate,0.0283657917019475,0.022850924918389554
+wyscout,Everton,original_attack_index,-0.05420965108567333,-0.3108685394108591
+wyscout,Huddersfield Town,quick_progression_rate,0.10983524712930604,0.13585291113381
+wyscout,Huddersfield Town,transition_shot_share,0.4206896551724138,0.4090909090909091
+wyscout,Huddersfield Town,defensive_activity_height,32.0,32.0
+wyscout,Huddersfield Town,possession_share,0.4674060268382044,0.4523657625896296
+wyscout,Huddersfield Town,forward_pass_share,0.601270207852194,0.6289761431411531
+wyscout,Huddersfield Town,long_pass_share,0.20046189376443418,0.18588469184890655
+wyscout,Huddersfield Town,pass_completion_rate,0.789607390300231,0.7701292246520874
+wyscout,Huddersfield Town,passes_per_possession,2.910924369747899,2.700671140939597
+wyscout,Huddersfield Town,progression_speed,0.9884618939852472,0.9570783842411771
+wyscout,Huddersfield Town,ball_use_width,82.0,82.0
+wyscout,Huddersfield Town,wide_pass_share,0.48602771362586605,0.4875745526838966
+wyscout,Huddersfield Town,attacking_third_entry_rate,16.30252100840336,18.79194630872483
+wyscout,Huddersfield Town,shots_per_100_possessions,4.873949579831933,5.906040268456376
+wyscout,Huddersfield Town,high_defensive_action_share,0.12326043737574553,0.1348747591522158
+wyscout,Huddersfield Town,quick_recovery_rate,0.48017902813299235,0.51375
+wyscout,Huddersfield Town,recovery_to_shot_rate,0.027264325323475048,0.03164556962025317
+wyscout,Huddersfield Town,original_attack_index,0.04481349298831819,0.2838510421155006
+wyscout,Leicester City,quick_progression_rate,0.11360381861575179,0.12354312354312354
+wyscout,Leicester City,transition_shot_share,0.37349397590361444,0.3225806451612903
+wyscout,Leicester City,defensive_activity_height,30.0,32.0
+wyscout,Leicester City,possession_share,0.45683082967017347,0.5402876589214949
+wyscout,Leicester City,forward_pass_share,0.6258622577466331,0.6308470290771175
+wyscout,Leicester City,long_pass_share,0.19796342932223804,0.20404551201011378
+wyscout,Leicester City,pass_completion_rate,0.7869265301653345,0.7989886219974716
+wyscout,Leicester City,passes_per_possession,2.9123086734693877,3.0995297805642634
+wyscout,Leicester City,progression_speed,1.2962632015765942,1.3438206656130665
+wyscout,Leicester City,ball_use_width,80.0,81.0
+wyscout,Leicester City,wide_pass_share,0.44749808387167417,0.45562579013906446
+wyscout,Leicester City,attacking_third_entry_rate,18.01658163265306,21.70846394984326
+wyscout,Leicester City,shots_per_100_possessions,5.293367346938775,7.2884012539184955
+wyscout,Leicester City,high_defensive_action_share,0.11157289002557545,0.12521150592216582
+wyscout,Leicester City,quick_recovery_rate,0.46162927981109797,0.5255813953488372
+wyscout,Leicester City,recovery_to_shot_rate,0.0263042525208242,0.030982905982905984
+wyscout,Leicester City,original_attack_index,-0.028727118524554493,-0.04787139368166643
+wyscout,Liverpool,quick_progression_rate,0.15093411996066863,0.13553895410885805
+wyscout,Liverpool,transition_shot_share,0.303951367781155,0.30935251798561153
+wyscout,Liverpool,defensive_activity_height,35.0,36.0
+wyscout,Liverpool,possession_share,0.5856981202786301,0.6268106583845405
+wyscout,Liverpool,forward_pass_share,0.6003653802237954,0.5958587814687919
+wyscout,Liverpool,long_pass_share,0.15467762807338054,0.15090123640697153
+wyscout,Liverpool,pass_completion_rate,0.8523254928826978,0.8657828094741546
+wyscout,Liverpool,passes_per_possession,4.360106206438766,4.903579254930606
+wyscout,Liverpool,progression_speed,1.2629355306789976,1.1707207425178476
+wyscout,Liverpool,ball_use_width,76.0,76.0
+wyscout,Liverpool,wide_pass_share,0.3687295425135115,0.36585729182183824
+wyscout,Liverpool,attacking_third_entry_rate,27.215399933620976,27.611395178962745
+wyscout,Liverpool,shots_per_100_possessions,10.919349485562563,10.153396639883127
+wyscout,Liverpool,high_defensive_action_share,0.14660083554880365,0.15163934426229508
+wyscout,Liverpool,quick_recovery_rate,0.5360248447204969,0.552054794520548
+wyscout,Liverpool,recovery_to_shot_rate,0.042309387395328336,0.03868471953578337
+wyscout,Liverpool,original_attack_index,0.18853107656222565,0.043613370302996154
+wyscout,Manchester City,quick_progression_rate,0.17663656884875847,0.11661807580174927
+wyscout,Manchester City,transition_shot_share,0.2345679012345679,0.3277310924369748
+wyscout,Manchester City,defensive_activity_height,40.0,36.0
+wyscout,Manchester City,possession_share,0.6880427219027762,0.681609959777214
+wyscout,Manchester City,forward_pass_share,0.5721947949046139,0.5479527342676559
+wyscout,Manchester City,long_pass_share,0.11367099408788932,0.09906567738389667
+wyscout,Manchester City,pass_completion_rate,0.8955933443042604,0.9058807364660622
+wyscout,Manchester City,passes_per_possession,6.131165919282512,6.918250950570342
+wyscout,Manchester City,progression_speed,1.2275107476935334,0.8822201967779164
+wyscout,Manchester City,ball_use_width,77.0,75.0
+wyscout,Manchester City,wide_pass_share,0.39330773450356554,0.36988183566913985
+wyscout,Manchester City,attacking_third_entry_rate,36.50971599402092,33.07984790874524
+wyscout,Manchester City,shots_per_100_possessions,12.10762331838565,11.311787072243346
+wyscout,Manchester City,high_defensive_action_share,0.20351648351648352,0.1759465478841871
+wyscout,Manchester City,quick_recovery_rate,0.539568345323741,0.5247524752475248
+wyscout,Manchester City,recovery_to_shot_rate,0.03795546558704453,0.04974489795918367
+wyscout,Manchester City,original_attack_index,0.28701771789599795,-0.1065922042284612
+wyscout,Manchester United,quick_progression_rate,0.13537604456824512,0.13810741687979539
+wyscout,Manchester United,transition_shot_share,0.31640625,0.23300970873786409
+wyscout,Manchester United,defensive_activity_height,32.0,31.5
+wyscout,Manchester United,possession_share,0.533391201595059,0.5500196056832288
+wyscout,Manchester United,forward_pass_share,0.5880549960591995,0.58716540837337
+wyscout,Manchester United,long_pass_share,0.15693143007268587,0.12903225806451613
+wyscout,Manchester United,pass_completion_rate,0.8505998773973202,0.8711393273850377
+wyscout,Manchester United,passes_per_possession,4.135820354943861,4.8046166529266285
+wyscout,Manchester United,progression_speed,1.1756223389241707,1.1670420289219523
+wyscout,Manchester United,ball_use_width,80.0,78.0
+wyscout,Manchester United,wide_pass_share,0.41080655048603204,0.38967055593685657
+wyscout,Manchester United,attacking_third_entry_rate,25.063382832307134,27.86479802143446
+wyscout,Manchester United,shots_per_100_possessions,9.272002897500906,8.491343775762573
+wyscout,Manchester United,high_defensive_action_share,0.1356443104747551,0.1325
+wyscout,Manchester United,quick_recovery_rate,0.43002717391304346,0.42966360856269115
+wyscout,Manchester United,recovery_to_shot_rate,0.03838484546360917,0.02640642939150402
+wyscout,Manchester United,original_attack_index,0.058706697261653715,-0.1114905677287153
+wyscout,Newcastle United,quick_progression_rate,0.1205564142194745,0.10440122824974411
+wyscout,Newcastle United,transition_shot_share,0.40186915887850466,0.37894736842105264
+wyscout,Newcastle United,defensive_activity_height,30.0,31.0
+wyscout,Newcastle United,possession_share,0.4169734100211876,0.42200735429774494
+wyscout,Newcastle United,forward_pass_share,0.6219222597175353,0.6465093411996067
+wyscout,Newcastle United,long_pass_share,0.19835020622422198,0.1900196656833825
+wyscout,Newcastle United,pass_completion_rate,0.7885264341957255,0.782448377581121
+wyscout,Newcastle United,passes_per_possession,2.7551652892561984,2.887154009936125
+wyscout,Newcastle United,progression_speed,1.4237984659683929,1.4773536459610093
+wyscout,Newcastle United,ball_use_width,78.0,81.0
+wyscout,Newcastle United,wide_pass_share,0.42694663167104113,0.42895771878072764
+wyscout,Newcastle United,attacking_third_entry_rate,18.044077134986225,18.23988644428673
+wyscout,Newcastle United,shots_per_100_possessions,7.369146005509641,6.742370475514549
+wyscout,Newcastle United,high_defensive_action_share,0.11958347329526368,0.11907983761840325
+wyscout,Newcastle United,quick_recovery_rate,0.45391414141414144,0.46055979643765904
+wyscout,Newcastle United,recovery_to_shot_rate,0.039169419537517694,0.03210576015108593
+wyscout,Newcastle United,original_attack_index,0.10994704194780193,-0.11006581341411219
+wyscout,Southampton,quick_progression_rate,0.1188707280832095,0.1358695652173913
+wyscout,Southampton,transition_shot_share,0.2971698113207547,0.3048780487804878
+wyscout,Southampton,defensive_activity_height,32.0,32.0
+wyscout,Southampton,possession_share,0.5414127637130225,0.4819961879235902
+wyscout,Southampton,forward_pass_share,0.596346118887475,0.6033683182816695
+wyscout,Southampton,long_pass_share,0.1796946009816397,0.18354893824749816
+wyscout,Southampton,pass_completion_rate,0.8212143246682422,0.792042958262143
+wyscout,Southampton,passes_per_possession,3.7106239460370993,2.949604031677466
+wyscout,Southampton,progression_speed,1.1644059295425224,1.1109088022747773
+wyscout,Southampton,ball_use_width,80.0,80.0
+wyscout,Southampton,wide_pass_share,0.4241956007998546,0.46887966804979253
+wyscout,Southampton,attacking_third_entry_rate,23.170320404721753,18.934485241180706
+wyscout,Southampton,shots_per_100_possessions,7.15008431703204,5.903527717782577
+wyscout,Southampton,high_defensive_action_share,0.13928067700987307,0.1342281879194631
+wyscout,Southampton,quick_recovery_rate,0.49609375,0.4582723279648609
+wyscout,Southampton,recovery_to_shot_rate,0.02806699864191942,0.02540650406504065
+wyscout,Southampton,original_attack_index,-0.15613596586068093,0.03636788757792647
+wyscout,Stoke City,quick_progression_rate,0.121524201853759,0.1117717003567182
+wyscout,Stoke City,transition_shot_share,0.3370165745856354,0.34545454545454546
+wyscout,Stoke City,defensive_activity_height,30.0,29.0
+wyscout,Stoke City,possession_share,0.433109059083209,0.37734031434187243
+wyscout,Stoke City,forward_pass_share,0.6228495275018173,0.6470588235294118
+wyscout,Stoke City,long_pass_share,0.20947419433002182,0.23417721518987342
+wyscout,Stoke City,pass_completion_rate,0.7815604555367095,0.7304542069992555
+wyscout,Stoke City,passes_per_possession,2.76701307408649,2.2052545155993433
+wyscout,Stoke City,progression_speed,1.5626909255445403,1.6312028263377825
+wyscout,Stoke City,ball_use_width,79.0,77.0
+wyscout,Stoke City,wide_pass_share,0.4359098618851466,0.41325390915860016
+wyscout,Stoke City,attacking_third_entry_rate,19.242373449547433,14.942528735632186
+wyscout,Stoke City,shots_per_100_possessions,6.0677170633590345,4.51559934318555
+wyscout,Stoke City,high_defensive_action_share,0.11024734982332156,0.09392265193370165
+wyscout,Stoke City,quick_recovery_rate,0.4254914394419784,0.4152777777777778
+wyscout,Stoke City,recovery_to_shot_rate,0.028155795401220086,0.0208105147864184
+wyscout,Stoke City,original_attack_index,-0.034253263947028795,-0.11413423762822074
+wyscout,Swansea City,quick_progression_rate,0.09619341563786009,0.09472259810554803
+wyscout,Swansea City,transition_shot_share,0.26490066225165565,0.2602739726027397
+wyscout,Swansea City,defensive_activity_height,30.0,30.0
+wyscout,Swansea City,possession_share,0.4537891794617115,0.4320494862315082
+wyscout,Swansea City,forward_pass_share,0.593332632243138,0.5883468834688347
+wyscout,Swansea City,long_pass_share,0.1994952150594174,0.1850948509485095
+wyscout,Swansea City,pass_completion_rate,0.8214323272689031,0.8178861788617886
+wyscout,Swansea City,passes_per_possession,3.289173296437219,3.205907906168549
+wyscout,Swansea City,progression_speed,0.9857169491614124,0.6687298680213616
+wyscout,Swansea City,ball_use_width,82.0,76.0
+wyscout,Swansea City,wide_pass_share,0.47018613944683985,0.4176151761517615
+wyscout,Swansea City,attacking_third_entry_rate,18.50570736769284,16.594265855777586
+wyscout,Swansea City,shots_per_100_possessions,5.223106191629194,6.34231103388358
+wyscout,Swansea City,high_defensive_action_share,0.11701363962670495,0.14929328621908128
+wyscout,Swansea City,quick_recovery_rate,0.41904145077720206,0.4246153846153846
+wyscout,Swansea City,recovery_to_shot_rate,0.018225419664268584,0.023170731707317073
+wyscout,Swansea City,original_attack_index,-0.46519384257886665,-0.4912601710506316
+wyscout,Tottenham Hotspur,quick_progression_rate,0.15818921668362157,0.15695600475624258
+wyscout,Tottenham Hotspur,transition_shot_share,0.3762057877813505,0.336734693877551
+wyscout,Tottenham Hotspur,defensive_activity_height,35.0,36.0
+wyscout,Tottenham Hotspur,possession_share,0.5981873807148315,0.6121147113849974
+wyscout,Tottenham Hotspur,forward_pass_share,0.6009604213461389,0.6084578928180824
+wyscout,Tottenham Hotspur,long_pass_share,0.15459685539462473,0.14509660955158585
+wyscout,Tottenham Hotspur,pass_completion_rate,0.8512895980171946,0.8516223113379512
+wyscout,Tottenham Hotspur,passes_per_possession,4.265279154278163,4.252713178294574
+wyscout,Tottenham Hotspur,progression_speed,1.1589939054622302,1.192470175225952
+wyscout,Tottenham Hotspur,ball_use_width,78.0,74.0
+wyscout,Tottenham Hotspur,wide_pass_share,0.3857176051429014,0.34706525701786367
+wyscout,Tottenham Hotspur,attacking_third_entry_rate,26.957383548067394,26.744186046511626
+wyscout,Tottenham Hotspur,shots_per_100_possessions,10.274198876775685,7.596899224806202
+wyscout,Tottenham Hotspur,high_defensive_action_share,0.16685541713854285,0.15595463137996218
+wyscout,Tottenham Hotspur,quick_recovery_rate,0.5129568106312292,0.5508720930232558
+wyscout,Tottenham Hotspur,recovery_to_shot_rate,0.0504774897680764,0.03492063492063492
+wyscout,Tottenham Hotspur,original_attack_index,0.4345805588316044,0.3281439238502811
+wyscout,Watford,quick_progression_rate,0.1303501945525292,0.14336492890995262
+wyscout,Watford,transition_shot_share,0.30180180180180183,0.4358974358974359
+wyscout,Watford,defensive_activity_height,32.0,34.0
+wyscout,Watford,possession_share,0.5016911276970804,0.49713298655770893
+wyscout,Watford,forward_pass_share,0.6233234360602027,0.6059895833333333
+wyscout,Watford,long_pass_share,0.18562506399099007,0.19114583333333332
+wyscout,Watford,pass_completion_rate,0.812224838742705,0.7911458333333333
+wyscout,Watford,passes_per_possession,3.1344672657252888,3.0260047281323876
+wyscout,Watford,progression_speed,1.3950054147363191,1.1879867528222456
+wyscout,Watford,ball_use_width,80.0,80.0
+wyscout,Watford,wide_pass_share,0.45356813760622505,0.43776041666666665
+wyscout,Watford,attacking_third_entry_rate,20.69961489088575,18.124507486209616
+wyscout,Watford,shots_per_100_possessions,7.124518613607189,6.1465721040189125
+wyscout,Watford,high_defensive_action_share,0.12879298718813217,0.14703425229741018
+wyscout,Watford,quick_recovery_rate,0.4936247723132969,0.5260029717682021
+wyscout,Watford,recovery_to_shot_rate,0.028268551236749116,0.03433922996878252
+wyscout,Watford,original_attack_index,-0.027499157295715504,0.42452976994347036
+wyscout,West Bromwich Albion,quick_progression_rate,0.10526315789473684,0.08932238193018481
+wyscout,West Bromwich Albion,transition_shot_share,0.3609467455621302,0.3625
+wyscout,West Bromwich Albion,defensive_activity_height,29.0,30.0
+wyscout,West Bromwich Albion,possession_share,0.41829017473096125,0.45310153967402167
+wyscout,West Bromwich Albion,forward_pass_share,0.6324080051646224,0.6112092905831861
+wyscout,West Bromwich Albion,long_pass_share,0.22440284054228535,0.21307750568038375
+wyscout,West Bromwich Albion,pass_completion_rate,0.7772756617172369,0.7790961878313557
+wyscout,West Bromwich Albion,passes_per_possession,2.6670110192837466,2.805240793201133
+wyscout,West Bromwich Albion,progression_speed,1.2105344072563025,1.1615398022957888
+wyscout,West Bromwich Albion,ball_use_width,81.0,78.0
+wyscout,West Bromwich Albion,wide_pass_share,0.44415752098127825,0.44130270133804594
+wyscout,West Bromwich Albion,attacking_third_entry_rate,17.183195592286502,16.78470254957507
+wyscout,West Bromwich Albion,shots_per_100_possessions,5.819559228650138,5.6657223796034
+wyscout,West Bromwich Albion,high_defensive_action_share,0.1132007233273056,0.11734317343173432
+wyscout,West Bromwich Albion,quick_recovery_rate,0.4218455743879473,0.4354005167958656
+wyscout,West Bromwich Albion,recovery_to_shot_rate,0.0273972602739726,0.02666666666666667
+wyscout,West Bromwich Albion,original_attack_index,-0.14401077321012096,-0.3036635326909206
+wyscout,West Ham United,quick_progression_rate,0.10196870267541645,0.10810810810810811
+wyscout,West Ham United,transition_shot_share,0.3597560975609756,0.4189189189189189
+wyscout,West Ham United,defensive_activity_height,29.0,29.5
+wyscout,West Ham United,possession_share,0.44469839233475456,0.44669213845501154
+wyscout,West Ham United,forward_pass_share,0.6170537180389397,0.5894489422825803
+wyscout,West Ham United,long_pass_share,0.21264367816091953,0.1687124575607208
+wyscout,West Ham United,pass_completion_rate,0.7914614121510674,0.8059545573256724
+wyscout,West Ham United,passes_per_possession,2.8120052770448547,3.2366863905325443
+wyscout,West Ham United,progression_speed,1.1603498832407433,1.2619231161102995
+wyscout,West Ham United,ball_use_width,81.0,79.0
+wyscout,West Ham United,wide_pass_share,0.47056063804832277,0.4518150953251502
+wyscout,West Ham United,attacking_third_entry_rate,16.127968337730874,18.08960270498732
+wyscout,West Ham United,shots_per_100_possessions,5.408970976253298,6.255283178360102
+wyscout,West Ham United,high_defensive_action_share,0.11030176899063475,0.10575139146567718
+wyscout,West Ham United,quick_recovery_rate,0.434103685196752,0.44684129429892144
+wyscout,West Ham United,recovery_to_shot_rate,0.026814609338881183,0.03329506314580941
+wyscout,West Ham United,original_attack_index,-0.18059829436058725,0.0229076097390373
