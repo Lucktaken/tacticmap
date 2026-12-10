@@ -6,8 +6,8 @@
   ],
   "generated_table_rows_checked": 104,
   "independent_prose_value_checks": 46,
-  "citations_resolved": 22,
-  "clickable_links": 25,
+  "citations_resolved": 21,
+  "clickable_links": 26,
   "embedded_fonts": [
     "/AAAAAA+DejaVuSans",
     "/AAAAAA+DejaVuSans-Bold",
@@ -15,7 +15,9 @@
     "/AAAAAA+DejaVuSerif",
     "/AAAAAA+DejaVuSerif-Bold"
   ],
+  "active_reference_access_records": 21,
+  "retired_unavailable_reference": "AP01",
   "frozen_v1_files_unchanged": 13,
-  "pdf_sha256": "2cf4b524e1e781038e6dab70f0ed94bb184faa269b6beda70c36268597cd30cf",
+  "pdf_sha256": "464f75acaad73d5ef3380d500786655b2d7ff6818c4c936de19677205ff8b045",
   "scope": "Artifact, source and numerical checks; not expert validation, author approval or teaching-team access verification"
 }

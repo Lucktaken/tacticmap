@@ -6,7 +6,7 @@ Owner: Yifei Xu. Research release: December 9, 2026 (America/New_York). The supp
 
 Merged PR18 at `5e7ab76` is the accepted research baseline. The report, software and video are now separate stages; old M4 checks below describe archived v1 production, not current deliverable acceptance.
 
-- [x] Stage 1 / #19: draft a self-contained 14-page English report with RQ1-4, methods/results, principal-material provenance, 22 references including AI attribution, qualified quadrant/history analysis, and the conditional simulation appendix.
+- [x] Stage 1 / #19: draft a self-contained 14-page English report with RQ1-4, methods/results, principal-material provenance, 21 active references including AI attribution, qualified quadrant/history analysis, and the conditional simulation appendix. The access audit retires unavailable AP01, repairs paper entry points and distinguishes abstract/record/full-text access.
 - [x] Supply editable manuscript, expanded Markdown, reproducible report builder, numerical/source audit and layout review evidence under `reports/stage1_report/`.
 - [ ] Obtain author review and approval of the report PR; do not merge automatically or unblock #20 based on file production alone.
 - [ ] Stage 2 / #20: implement the approved offline research explorer, validate installation and synchronize actual run/inspection instructions into the report.

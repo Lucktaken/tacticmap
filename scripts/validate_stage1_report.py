@@ -141,6 +141,12 @@ def main():
                 cited.add(token)
     bibliography = set(re.findall(r"^\[([A-Z]+\d+)\]", markdown, re.M))
     assert cited == bibliography, (cited-bibliography, bibliography-cited)
+    access = pd.read_csv(OUT / "reference_access.csv", keep_default_na=False)
+    active = access[access.active_report.eq(True)]
+    assert set(active.id) == bibliography and len(active) == 21
+    assert all(url in links for url in active.selected_url), "Citation URL does not match the access-checked entry point."
+    assert "AP01" not in bibliography and "https://tcbd8888.cn/tiyuzixun/9589.html" not in links
+    assert all(active.verification_method.str.len() > 0) and all(active.access_scope.str.len() > 0)
     with (OUT / "numeric_audit.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(audit[0]), lineterminator="\n")
         writer.writeheader()
@@ -148,6 +154,7 @@ def main():
     receipt = {"pages": len(pdf.pages), "permitted_pages": [10, 15], "generated_table_rows_checked": row_count,
                "independent_prose_value_checks": len(audit), "citations_resolved": len(cited),
                "clickable_links": len(links), "embedded_fonts": sorted(embedded),
+               "active_reference_access_records": len(active), "retired_unavailable_reference": "AP01",
                "frozen_v1_files_unchanged": len(lock["protected_v1_sha256"]),
                "pdf_sha256": build.sha(OUT / "tacticmap_report.pdf"),
                "scope": "Artifact, source and numerical checks; not expert validation, author approval or teaching-team access verification"}

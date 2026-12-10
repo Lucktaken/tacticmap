@@ -24,9 +24,9 @@ The contribution is an evaluated chain from source concepts to observables, cond
 
 ### 2.1 The principal tactical material
 
-The starting point is commentary attributed to Angry Paul, whose four-school account separates attacking intent from the location or emphasis of defensive recovery [AP01]. It suggests an organized/transition dimension and a high/deep recovery dimension, with expected examples associated with Guardiola, Klopp, Mourinho and Wenger. Those expectations are hypotheses to inspect, not class labels used to train the algorithms.
+The project began from the four-school account associated with Angry Paul. The currently readable textual source is Salvatore-zz's secondary article [AP04], which credits the commentator and describes attacking intent alongside the location of defensive recovery. It associates Guardiola, Klopp, Mourinho and Wenger with the resulting four combinations. These expectations motivate inspection; they are not labels used to train the algorithms or authenticated wording from the original speaker.
 
-The accessible text is an indexed third-party repost, dated May 19, 2025. Its original authorship, original publication date and equivalence to the speaker's full explanation remain unverified. A Bilibili recording has verified public metadata, but no reviewed audio or transcript [AP02]. An additional database analogy credits the same framework and is secondary interpretation [AP04]. Consequently, the report says "attributed framework" and uses passage descriptions in the material ledger rather than invented original paragraph numbers or speech timestamps. Source verification is a substantive unfinished part of the research.
+The earlier indexed repost could not be opened in either HTTPS checks or Chrome and has been removed from the active bibliography. Its historical passage codes remain discovery notes, not independently recheckable primary evidence. A Bilibili recording page and its metadata are accessible [AP02], but complete speech and equivalence to the original explanation have not been verified. The report therefore uses "attributed framework" and clearly identifies its current textual basis as secondary. Recovering and independently coding the complete original material remains necessary for a stronger theoretical claim.
 
 ### 2.2 What earlier work establishes
 
@@ -72,7 +72,7 @@ The sixteen features below are calculated from traceable events and possession s
 
 ::: table features
 
-Table 2. Project operational definitions; sources [AP01, R06, R08-R10, I01] inform concepts, not these exact formulas or thresholds.
+Table 2. Project operational definitions; sources [AP04, R06, R08-R10, I01] inform concepts, not these exact formulas or thresholds.
 
 ### 4.1 Aggregation and interpretation
 
@@ -246,7 +246,7 @@ Calibrated minus retreat ADE is -1.284 [-1.512, -1.069] m. Against constant velo
 
 ## Appendix C. Evidence and reproducibility audit
 
-Source review depth is recorded in data/reference_catalog.csv: R01/R02/R04 are abstract or indexed-summary evidence, R05/R07 selected introductory text, R06 selected method sections, R08/R09 selected methods, and R10 selected validity/evaluation sections. None is presented as a full independent reproduction. AP02 is a metadata lead only. The material ledger codes seven attributed-text claims with passage descriptors and uncertainty.
+Source review depth is recorded in data/reference_catalog.csv: R01/R02/R04 support abstract-level claims, R05 selected introductory text, R06 selected methods, R08/R09 selected methods, and R10 selected validity/evaluation sections. R07 now links to a public bibliographic record and the author's explanatory code repository; the old paper PDF is unavailable. AP02 supplies page metadata only. The earlier seven-claim material ledger is retained as a historical discovery record, not verified primary evidence. Current access scope is recorded in reference_access.csv.
 
 The report's evidence_manifest.json maps every generated table/figure to its input files and SHA-256 hashes. Protocols, splits and seed 1671 are retained. The v1 proposal, feature/model locks, archived PDF and video remain unchanged and checksum-checked. Accepted derived outputs and separate persistent backups preserve important data; raw provider records are not redistributed in this report. StatsBomb attribution and branding accompany the report [D02]. Stage 1 produces this PDF and source; Stage 2 supplies inspectable software, and Stage 3 supplies the separate five-minute video. Report approval and actual submission/access checks remain pending.
 
@@ -254,9 +254,9 @@ The report's evidence_manifest.json maps every generated table/figure to its inp
 
 ## References (1 of 2)
 
-Citation keys connect the report to the source catalog and review-depth ledger. URLs identify sources, not evidence that an unavailable full text or recording was reviewed. Source checks are dated December 9, 2026.
+All 21 active reference entry points were checked on December 9, 2026, using normal HTTPS retrieval or Chrome. Access scope differs: R01 has a public abstract; R07 has a bibliographic record and author code; AP02 has an accessible recording page, without verified playback/full speech. Other entries provide readable papers, secondary text or official resources. Browser checks distinguished real content from automated challenge responses. The failed repost is excluded; reference_access.csv retains its audit trail. This check does not guarantee future availability or subscription-free full text for every entry.
 
-::: references AP01 AP02 AP04 R01 R02 R03 R04 R05 R06 R07 R08
+::: references AP02 AP04 R01 R02 R03 R04 R05 R06 R07 R08
 
 <!-- pagebreak -->
 

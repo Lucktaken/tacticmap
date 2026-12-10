@@ -30,9 +30,9 @@ The contribution is an evaluated chain from source concepts to observables, cond
 
 ### 2.1 The principal tactical material
 
-The starting point is commentary attributed to Angry Paul, whose four-school account separates attacking intent from the location or emphasis of defensive recovery [AP01]. It suggests an organized/transition dimension and a high/deep recovery dimension, with expected examples associated with Guardiola, Klopp, Mourinho and Wenger. Those expectations are hypotheses to inspect, not class labels used to train the algorithms.
+The project began from the four-school account associated with Angry Paul. The currently readable textual source is Salvatore-zz's secondary article [AP04], which credits the commentator and describes attacking intent alongside the location of defensive recovery. It associates Guardiola, Klopp, Mourinho and Wenger with the resulting four combinations. These expectations motivate inspection; they are not labels used to train the algorithms or authenticated wording from the original speaker.
 
-The accessible text is an indexed third-party repost, dated May 19, 2025. Its original authorship, original publication date and equivalence to the speaker's full explanation remain unverified. A Bilibili recording has verified public metadata, but no reviewed audio or transcript [AP02]. An additional database analogy credits the same framework and is secondary interpretation [AP04]. Consequently, the report says "attributed framework" and uses passage descriptions in the material ledger rather than invented original paragraph numbers or speech timestamps. Source verification is a substantive unfinished part of the research.
+The earlier indexed repost could not be opened in either HTTPS checks or Chrome and has been removed from the active bibliography. Its historical passage codes remain discovery notes, not independently recheckable primary evidence. A Bilibili recording page and its metadata are accessible [AP02], but complete speech and equivalence to the original explanation have not been verified. The report therefore uses "attributed framework" and clearly identifies its current textual basis as secondary. Recovering and independently coding the complete original material remains necessary for a stronger theoretical claim.
 
 ### 2.2 What earlier work establishes
 
@@ -108,7 +108,7 @@ The sixteen features below are calculated from traceable events and possession s
 | Quick-regain rate | Fraction | Regains within 10 s / observable live-ball losses. |
 | Recovery-to-shot rate | Fraction | Recovery possessions yielding a shot within 10 s / recoveries. |
 
-Table 2. Project operational definitions; sources [AP01, R06, R08-R10, I01] inform concepts, not these exact formulas or thresholds.
+Table 2. Project operational definitions; sources [AP04, R06, R08-R10, I01] inform concepts, not these exact formulas or thresholds.
 
 ### 4.1 Aggregation and interpretation
 
@@ -361,7 +361,7 @@ Calibrated minus retreat ADE is -1.284 [-1.512, -1.069] m. Against constant velo
 
 ## Appendix C. Evidence and reproducibility audit
 
-Source review depth is recorded in data/reference_catalog.csv: R01/R02/R04 are abstract or indexed-summary evidence, R05/R07 selected introductory text, R06 selected method sections, R08/R09 selected methods, and R10 selected validity/evaluation sections. None is presented as a full independent reproduction. AP02 is a metadata lead only. The material ledger codes seven attributed-text claims with passage descriptors and uncertainty.
+Source review depth is recorded in data/reference_catalog.csv: R01/R02/R04 support abstract-level claims, R05 selected introductory text, R06 selected methods, R08/R09 selected methods, and R10 selected validity/evaluation sections. R07 now links to a public bibliographic record and the author's explanatory code repository; the old paper PDF is unavailable. AP02 supplies page metadata only. The earlier seven-claim material ledger is retained as a historical discovery record, not verified primary evidence. Current access scope is recorded in reference_access.csv.
 
 The report's evidence_manifest.json maps every generated table/figure to its input files and SHA-256 hashes. Protocols, splits and seed 1671 are retained. The v1 proposal, feature/model locks, archived PDF and video remain unchanged and checksum-checked. Accepted derived outputs and separate persistent backups preserve important data; raw provider records are not redistributed in this report. StatsBomb attribution and branding accompany the report [D02]. Stage 1 produces this PDF and source; Stage 2 supplies inspectable software, and Stage 3 supplies the separate five-minute video. Report approval and actual submission/access checks remain pending.
 
@@ -369,17 +369,15 @@ The report's evidence_manifest.json maps every generated table/figure to its inp
 
 ## References (1 of 2)
 
-Citation keys connect the report to the source catalog and review-depth ledger. URLs identify sources, not evidence that an unavailable full text or recording was reviewed. Source checks are dated December 9, 2026.
-
-[AP01] Attributed to Angry Paul; third-party transcript repost (2025). Modern football tactical styles: four schools [translated title]. Transcript repost dated 2025-05-19. https://tcbd8888.cn/tiyuzixun/9589.html
+All 21 active reference entry points were checked on December 9, 2026, using normal HTTPS retrieval or Chrome. Access scope differs: R01 has a public abstract; R07 has a bibliographic record and author code; AP02 has an accessible recording page, without verified playback/full speech. Other entries provide readable papers, secondary text or official resources. Browser checks distinguished real content from automated challenge responses. The failed repost is excluded; reference_access.csv retains its audit trail. This check does not guarantee future availability or subscription-free full text for every entry.
 
 [AP02] Yingsun__ (third-party uploader); speech attributed to Angry Paul (2022). Angry Paul March 20 livestream, part 2 [translated title]. Bilibili recording uploaded 2022-03-20. https://www.bilibili.com/video/BV1A3411p7ad/
 
 [AP04] Salvatore-zz (2024). If Guardiola opened a database company in China [translated title]. MoTianLun secondary interpretation. https://www.modb.pro/db/1820680570255458304
 
-[R01] Adam Hewitt; Grace Greenham; Kevin Norton (2016). Game style in soccer: what is it and can we quantify it?. International Journal of Performance Analysis in Sport 16, 355-372. https://doi.org/10.1080/24748668.2016.11868892
+[R01] Adam Hewitt; Grace Greenham; Kevin Norton (2016). Game style in soccer: what is it and can we quantify it?. International Journal of Performance Analysis in Sport 16, 355-372. https://www.tandfonline.com/doi/abs/10.1080/24748668.2016.11868892
 
-[R02] Javier Fernandez-Navarro; Luis Fradua; Asier Zubillaga; Paul R. Ford; Allistair P. McRobert (2016). Attacking and defensive styles of play in soccer: analysis of Spanish and English elite teams. Journal of Sports Sciences 34(24), 2195-2204. https://pubmed.ncbi.nlm.nih.gov/27052355/
+[R02] Javier Fernandez-Navarro; Luis Fradua; Asier Zubillaga; Paul R. Ford; Allistair P. McRobert (2016). Attacking and defensive styles of play in soccer: analysis of Spanish and English elite teams. Journal of Sports Sciences 34(24), 2195-2204. https://researchonline.ljmu.ac.uk/id/eprint/3791/
 
 [R03] Stuart Gollan; Clint Bellenger; Kevin Norton (2020). Contextual Factors Impact Styles of Play in the English Premier League. Journal of Sports Science and Medicine 19, 78-83. https://www.jssm.org/hf.php?id=jssm-19-78.xml
 
@@ -389,9 +387,9 @@ Citation keys connect the report to the source catalog and review-depth ledger. 
 
 [R06] Tom Decroos; Maaike Van Roy; Jesse Davis (2020). SoccerMix: Representing Soccer Actions with Mixture Models. ECML PKDD 2020; proceedings published 2021, 459-474. https://tomdecroos.github.io/reports/ecml_2020.pdf
 
-[R07] Jeroen Clijmans; Maaike Van Roy; Jesse Davis (2022). Looking Beyond the Past: Analyzing the Intrinsic Playing Style of Soccer Teams. ECML PKDD 2022; proceedings 370-385. https://verilearn.cs.kuleuven.be/sites/verilearn.cs.kuleuven.be/files/sub_1025.pdf
+[R07] Jeroen Clijmans; Maaike Van Roy; Jesse Davis (2022). Looking Beyond the Past: Analyzing the Intrinsic Playing Style of Soccer Teams. ECML PKDD 2022; proceedings 370-385. https://mlanthology.org/ecmlpkdd/2022/clijmans2022ecmlpkdd-looking/ Public record; author implementation: https://github.com/JeroenClijmans/MarkovSoccer. Old paper PDF unavailable.
 
-[R08] Pascal Bauer; Gabriel Anzer (2021). Data-driven detection of counterpressing in professional football. Data Mining and Knowledge Discovery 35, 2009-2049. https://doi.org/10.1007/s10618-021-00763-7
+[R08] Pascal Bauer; Gabriel Anzer (2021). Data-driven detection of counterpressing in professional football. Data Mining and Knowledge Discovery 35, 2009-2049. https://link.springer.com/article/10.1007/s10618-021-00763-7
 
 ---
 
@@ -399,9 +397,9 @@ Citation keys connect the report to the source catalog and review-depth ledger. 
 
 [R09] Vanja Misuric-Ramljak; Michel van de Velden (2026). Identifying playing styles in football using topic modeling. Journal of Quantitative Analysis in Sports 22(3), 325-335. https://www.degruyterbrill.com/document/doi/10.1515/jqas-2025-0154/html
 
-[R10] Jesse Davis; Lotte Bransen; Laurens Devos; Arne Jaspers; Wannes Meert; Pieter Robberechts; Jan Van Haaren; Maaike Van Roy (2024). Methodology and evaluation in sports analytics: challenges, approaches, and lessons learned. Machine Learning 113, 6977-7010. https://doi.org/10.1007/s10994-024-06585-0
+[R10] Jesse Davis; Lotte Bransen; Laurens Devos; Arne Jaspers; Wannes Meert; Pieter Robberechts; Jan Van Haaren; Maaike Van Roy (2024). Methodology and evaluation in sports analytics: challenges, approaches, and lessons learned. Machine Learning 113, 6977-7010. https://lirias.kuleuven.be/retrieve/179dd2ff-3aff-46da-bd23-7041e4baef3f
 
-[R11] Zhe Wang et al. (2024). TacticAI: an AI assistant for football tactics. Nature Communications 15, 1906. https://www.nature.com/articles/s41467-024-45965-x
+[R11] Zhe Wang et al. (2024). TacticAI: an AI assistant for football tactics. Nature Communications 15, 1906. https://www.nature.com/articles/s41467-024-45965-x Author preprint (2023): https://arxiv.org/abs/2310.10553.
 
 [R12] Spyridon Plakias et al. (2023). Identifying Soccer Teams' Styles of Play: A Scoping and Critical Review. Journal of Functional Morphology and Kinesiology 8(2), 39. https://pmc.ncbi.nlm.nih.gov/articles/PMC10123610/
 

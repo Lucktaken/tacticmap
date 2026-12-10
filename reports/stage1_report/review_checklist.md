@@ -17,7 +17,7 @@ The guide states December 11, 2026, 11:59 p.m. Eastern. A software/artifact uplo
 | Results and evidence | Sections 6-9; complete model tables in Appendix A | Included |
 | Conclusions, limitations and specific follow-up | Section 10 | Included |
 | Individual contributions and AI attribution | Section 10.4, AI01 | Included; author review pending |
-| Principal material and prior work | Section 2, provenance audit, 22 bibliography entries | Included; original-commentary authentication remains unresolved |
+| Principal material and prior work | Section 2, provenance audit, 21 active bibliography entries and per-reference access records | AP01 retired after connection failures; readable AP04 is explicitly secondary; original-commentary authentication remains unresolved |
 | Software/artifact inspection | Section 10.3 links the research repository and build/reproduction path | Current research artifact inspectable; Stage 2 product and final quick start pending |
 | Video | Appendix C distinguishes the separate Stage 3 deliverable | Pending #21; archived v1 video is not presented as the revised submission |
 | Instructor can access artifacts | Section 10.3, #14 | Pending; private GitHub access must be granted/verified or an uploaded bundle supplied |
@@ -32,7 +32,7 @@ The guide states December 11, 2026, 11:59 p.m. Eastern. A software/artifact uplo
 - [x] Restrict cross-provider Guardiola comparison to five screened fields; retain complete core-pair figure and accessible raw differences.
 - [x] Keep the anonymous simulation in an appendix, with boundary optimum and uncertain ADE difference versus constant velocity.
 - [x] Check 104 generated table rows, 46 independent prose-value extractions and the four-coach robustness matrix against source files; see `numeric_audit.csv` and validation receipt.
-- [x] Resolve all 22 citation keys and inspect source-review depth rather than claim unavailable full-text/audio review.
+- [x] Resolve all 21 active citation keys and inspect source-review depth rather than claim unavailable full-text/audio review. Each active URL has an HTTP or ordinary-browser content check; `reference_access.csv` separates abstracts, bibliographic record/author code, page metadata and full text. AP01 is retained only as a retired audit record.
 - [x] Embed fonts, inspect every rendered page and check captions, labels, links, page numbering and table readability.
 - [x] Verify thirteen frozen v1 files, including proposal and archived PDF/video, by SHA-256.
 - [ ] Obtain the author's content, authorship and final formatting review.

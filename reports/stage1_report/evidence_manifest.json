@@ -10,8 +10,8 @@
     "configs/research_unit_sensitivity.json": "6e42d7b1fc28689467b0e91f317bb62f4b65c8a7ebaa21265fcb988779bc1da6",
     "data/feature_dictionary.csv": "eb9f6cf942f45a80ec78f19b797efd0f06ea90dae0b3b598318b0c27dbb71277",
     "data/material_codes.csv": "b84644a7c3df370a64d8a12b1f996a00c328fdaab1fd291c9d0ecfcedbf3d705",
-    "data/reference_catalog.csv": "3a828a6b35cba9891d51da607ee832fcbe66053dd004dcee64f5181da8e360ac",
-    "docs/source_provenance.md": "e2dd55d127dc875a1beecdcefaf05cbc8b25b8c7b2f32712f1b642de7b975307",
+    "data/reference_catalog.csv": "8d6bb55b4e02c3bd68e9a450b6f0fbef7eec3f1b3b78aa3362c91b31a614ca25",
+    "docs/source_provenance.md": "6d1b7c248d15bcc939834e195dd19827b6faaf5dacec3fc84dfd322d6094d102",
     "reports/coach_identity_exclusions.csv": "751d54722b9ccbb148b16b3b37fc574a877e45c27621ad038836b146a8617e0f",
     "reports/core_case_comparison.csv": "fec53f261d265f4e691e262d1f2c12aab8560e2fdfc7037cdd7f0043076a4ab3",
     "reports/data_quality.csv": "a70b346a9afd789c4de64a02ca3b3b1596cdb58d183dc7920ab5cdaf4544c5eb",
@@ -40,16 +40,17 @@
     "reports/simulation_metrics.csv": "654114616d1c41e2650386e8ef5291a6ed641730bf061dcf0ca003c2dab9d9d1",
     "reports/simulation_summary.json": "983a791f1a702e2d4fc621e746675d7d94c3b2af346258cf6a074ac75a36f673",
     "reports/simulation_training_grid.csv": "919e9f39b28ad906c034c857870b436ae41ae8cccb067c389c9c4dec79508e03",
-    "reports/stage1_report/manuscript.md": "6b7ddb97cbee90a7e685a249dadde9272ec5c87495d7cb996ea76aeb40c9bc22",
+    "reports/stage1_report/manuscript.md": "9ac0ac61ab4d42ebc0989b560e7d8ce6ad87696e7fe36664bec52cf5f97881f8",
+    "reports/stage1_report/reference_access.csv": "fb9e07b17d191c37d04d908abf67e195db9ce2f20cb45e11bf0c35fe40e79266",
     "src/tacticmap/features.py": "0924cc2e570208f6c876925162daffdd84441646207480a77397e6fe4a7bbd78"
   },
-  "builder_sha256": "1f8bc920cc080705f72362c756e8909d2c8d344e28a66f8d51fdf81552f7c40c",
+  "builder_sha256": "9ed198238ad65f2647d87647c564892d2ca37958f1e440ec345a10e223d849ac",
   "outputs_sha256": {
     "reports/stage1_report/figures/classification.png": "72d896f189a0b8907306b3bba4776eb1bcc00659c56d3d9e95244b13643e610d",
     "reports/stage1_report/figures/historical.png": "fb9a59c2620836f70e3878dbadd7c0bf4f6e10aaf04141115f495e5c4496e8ed",
     "reports/stage1_report/figures/quadrants.png": "016e0bcc1b617ed478f8cb80a87bc1e59579ed29286be9b3fab99457d4cbf0ea",
-    "reports/stage1_report/report.md": "fe3ba3308300d7ed089807f05d6586ba96b7a2e5b16f610bc2f0c470686476f9",
-    "reports/stage1_report/tacticmap_report.pdf": "2cf4b524e1e781038e6dab70f0ed94bb184faa269b6beda70c36268597cd30cf"
+    "reports/stage1_report/report.md": "d4af23c864b799fa13f6aeb4d098de8d69875f7a0ac186836049238201cd2cc0",
+    "reports/stage1_report/tacticmap_report.pdf": "464f75acaad73d5ef3380d500786655b2d7ff6818c4c936de19677205ff8b045"
   },
   "frozen_v1_verified": 13,
   "include_sources": {

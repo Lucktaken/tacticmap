@@ -13,7 +13,8 @@ def main():
     assert backup.is_relative_to(ROOT.parent.resolve())
     paths = [p for p in OUT.rglob("*") if p.is_file() and p.name != "preservation_manifest.json"]
     paths += [ROOT / p for p in ["scripts/build_stage1_report.py", "scripts/validate_stage1_report.py",
-                                 "scripts/preserve_stage1_report.py", "README.md", "TODO.md", "docs/github_issues.md"]]
+                                 "scripts/preserve_stage1_report.py", "README.md", "TODO.md", "docs/github_issues.md",
+                                 "data/reference_catalog.csv", "docs/references.bib", "docs/source_provenance.md"]]
     records = {}
     for path in sorted(paths):
         relative = path.relative_to(ROOT)

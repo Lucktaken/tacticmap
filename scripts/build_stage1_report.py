@@ -295,6 +295,7 @@ def render():
     catalog = {r["id"]: r for r in csv.DictReader(source("data/reference_catalog.csv").open(encoding="utf-8"))}
     catalog["AI01"] = {"authors": "OpenAI", "year": "2026", "title": "Codex (AI-assisted research, code and writing)",
                        "venue": "Assistance disclosed in Section 10.4; human author responsible for final claims", "url": "https://openai.com/codex/"}
+    access = {r["id"]: r for r in csv.DictReader(source("reports/stage1_report/reference_access.csv").open(encoding="utf-8"))}
     manuscript = source("reports/stage1_report/manuscript.md").read_text(encoding="utf-8")
     assert manuscript.count("<!-- pagebreak -->") == 13
     story, expanded, paragraph = [], [], []
@@ -350,7 +351,13 @@ def render():
             flush()
             for key in line.split()[2:]:
                 r = catalog[key]
+                assert access[key]["active_report"] == "true", "Unavailable reference cannot enter the active bibliography: " + key
+                assert r["url"] == access[key]["selected_url"]
                 ref = f"[{key}] {r['authors']} ({r['year']}). {r['title']}. {r['venue']}. {r['url']}"
+                if key == "R07":
+                    ref += " Public record; author implementation: " + access[key]["fallback_url"] + ". Old paper PDF unavailable."
+                if key == "R11":
+                    ref += " Author preprint (2023): " + access[key]["fallback_url"] + "."
                 if key == "AI01":
                     ref += " This report was produced with assistance; no unassisted authorship is claimed."
                 story.append(Paragraph(inline(ref), styles["reference"]))
