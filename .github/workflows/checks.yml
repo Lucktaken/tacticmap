@@ -21,6 +21,8 @@ jobs:
         run: python -m pytest -q
       - name: Verify the isolated offline distribution
         run: python scripts/verify_software.py
+      - name: Check presentation notes, timing plan and frozen report
+        run: python presentation/validate_materials.py
   browser:
     runs-on: ubuntu-latest
     steps:

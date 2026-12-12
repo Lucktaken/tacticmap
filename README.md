@@ -59,8 +59,8 @@ python scripts/check_repo.py
 ## Delivery stages
 
 1. [Report #19](https://github.com/Lucktaken/tacticmap/issues/19): author reviewed and merged PR22. The synchronized report remains within the 10-15 page requirement, including references and appendices.
-2. [Software #20](https://github.com/Lucktaken/tacticmap/issues/20): working portable artifact, clean-environment/browser checks and synchronized report in a separate PR for author review; no automatic merge.
-3. [Video #21](https://github.com/Lucktaken/tacticmap/issues/21): a separate five-minute recording following accepted report/software evidence.
+2. [Software #20](https://github.com/Lucktaken/tacticmap/issues/20): the author accepted and merged [PR23](https://github.com/Lucktaken/tacticmap/pull/23); the portable software is complete.
+3. [Presentation/video #21](https://github.com/Lucktaken/tacticmap/issues/21): [eight-slide PPTX](presentation/tacticmap_five_minute.pptx), [500-word speaking pack](presentation/tacticmap_speaking_script.docx), [text script](presentation/speaking_script.md) and [recording guide](presentation/recording_guide.md) are prepared in a separate review PR. The 300-second plan includes all seven slide advances and an actual software segment. The author records the final video; recording, audio/captions and submission remain open. The accepted report is frozen.
 
 Build the report from the accepted derived inputs with `python scripts/build_stage1_report.py`, then run `python scripts/validate_stage1_report.py` using `requirements-tested.txt` (includes pypdf). The builder performs no model fitting, verifies the frozen v1 artifacts, and produces a deterministic PDF, expanded Markdown, figures and evidence hashes. Page-by-page visual review remains necessary after edits. These are research/report commands; the portable software quick start above needs no research environment.
 

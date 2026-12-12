@@ -1,12 +1,12 @@
 # GitHub issue map
 
-Updated on 2026-12-11. Research issues #1-#13 are closed after the author merged the accepted revision in PR18. The author merged the accepted report through PR22; #19 is complete. Software #20 is implemented in a separate review PR with auto-merge disabled. Parent #14 remains open for final submission. GitHub-facing content is English. See [TODO](../TODO.md), [model contract](model_contract.md), and the historical [machine-readable research packages](issue_plan.json).
+Updated on 2026-12-11. Research issues #1-#13 are closed after the author merged the accepted revision in PR18. Report #19 is accepted through PR22; software #20 is accepted and merged through PR23. Presentation materials are prepared separately under #21; the author records the final video. Parent #14 remains open for final submission. GitHub-facing content is English. See [TODO](../TODO.md), [model contract](model_contract.md), and the historical [machine-readable research packages](issue_plan.json).
 
 | Current stage | Issue | Dependency and acceptance |
 |---|---|---|
 | Report | [#19](https://github.com/Lucktaken/tacticmap/issues/19) | Accepted and merged by the author through PR22; software instructions synchronized separately |
-| Software deliverable | [#20](https://github.com/Lucktaken/tacticmap/issues/20) | Portable v0.2.0, offline HTML/CLI, verified bundle and synchronized 15-page report; author acceptance remains open |
-| Five-minute video | [#21](https://github.com/Lucktaken/tacticmap/issues/21) | Accepted report and working software; separate Canvas assignment |
+| Software deliverable | [#20](https://github.com/Lucktaken/tacticmap/issues/20) | Author accepted and merged PR23; complete |
+| Five-minute video | [#21](https://github.com/Lucktaken/tacticmap/issues/21) | Slides/script/actions prepared in a separate PR; actual author recording, video review and separate Canvas assignment remain open; report frozen |
 | Submission tracker | [#14](https://github.com/Lucktaken/tacticmap/issues/14) | All three stages, instructor access and actual submission receipts |
 
 The report requirement is 10-15 pages. The supplied guide gives December 11, 2026, 11:59 p.m. Eastern. Research completion, report production, author acceptance and Canvas submission are distinct states.

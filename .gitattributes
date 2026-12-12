@@ -11,6 +11,7 @@
 *.html text eol=lf
 *.txt text eol=lf
 *.docx binary
+*.pptx binary
 *.pdf binary
 *.png binary
 *.jpg binary

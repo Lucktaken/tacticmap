@@ -1,0 +1,43 @@
+{
+  "slides": 8,
+  "planned_seconds": 300,
+  "spoken_words": 500,
+  "slide_seconds": [
+    20,
+    35,
+    50,
+    40,
+    40,
+    40,
+    50,
+    25
+  ],
+  "manual_slide_advance": true,
+  "build_animations": false,
+  "speaker_notes_and_sources_retained": true,
+  "native_editable_charts": 4,
+  "embedded_source_workbooks": 4,
+  "report_files_unchanged": 17,
+  "frozen_report_sha256": {
+    "reports/stage1_report/evidence_manifest.json": "dffa7d5d11d08e800b18152167e1824575edc8fd40336b18c5f2583ebb453f3e",
+    "reports/stage1_report/figures/classification.png": "e9fcb0b36e33ba472438db562d8e8bba9724af119d2cc6436988ca2b8f3c74c2",
+    "reports/stage1_report/figures/historical.png": "69b6e2aec44a54cac6808aad4119763caee3eff7ac699ce3c2c6ee07b2892f3c",
+    "reports/stage1_report/figures/quadrants.png": "a8dc92db35356086ec72afcba7b11c82f8bf0482430f2030d5492b1a0705cb1d",
+    "reports/stage1_report/figures/software_explorer.png": "fb7e3126842e22e0573630e092a0f4e5d6f77e438722a7df4c4acf0fad7abf3b",
+    "reports/stage1_report/layout_review.json": "b8be9d58730fb8f8c405888051b39d0249878c667442c0e7a6f24f3dd441950a",
+    "reports/stage1_report/manuscript.md": "ed3563f5f87fd45236382440af639f8e3ede8614c9245f1a7742b2291938fefa",
+    "reports/stage1_report/numeric_audit.csv": "8af413cdfbe8610e4227fb376dc084a88df18a6c62d324ea25ad46c0f04cca6f",
+    "reports/stage1_report/preservation_manifest.json": "14de69822f9ba01c8f8a15eb5a4d2c9b6e60714b3d134a02d1651e91646547b1",
+    "reports/stage1_report/reference_access.csv": "fb9e07b17d191c37d04d908abf67e195db9ce2f20cb45e11bf0c35fe40e79266",
+    "reports/stage1_report/reference_access.md": "1e6c70920dea496e1c6ef62d6bf56aaece225676472ceb31ca50b1091c366306",
+    "reports/stage1_report/report.md": "0165664d0407c70e94079608630184db89cb6d26b93d42f72dddd36d7218bc47",
+    "reports/stage1_report/review_checklist.md": "7515c5ed79f7cb413ae546016e5751ba1cfcdc91c427da28467a67c4a1b452f0",
+    "reports/stage1_report/tacticmap_report.pdf": "e3d9cff10793827251f081643c2881988e898716554cf64efeed8fa1b245565f",
+    "reports/stage1_report/tacticmap_report_editorial.pdf": "e3d9cff10793827251f081643c2881988e898716554cf64efeed8fa1b245565f",
+    "reports/stage1_report/template_design.md": "ec7b275b4077268df9abda8aff8315ebd1221305d1ff2b18f2159fd88fb90b5c",
+    "reports/stage1_report/validation_receipt.json": "90199a591de66cea75fbbdaf93c2f95a5fbdc5f59ca64dbd563df82f76d86fdd"
+  },
+  "pptx_sha256": "1ae094a477839a0ca17ecb7dd34f0ac793ee2a18490a8531e889767a85db4630",
+  "docx_sha256": "ab87724bc14098912a649350ccf6a1ec90b2d2666985647ee5960a7b23145cea",
+  "scope": "Prepared presentation and timing plan. Author rehearsal, actual narration, final video duration and Canvas submission remain unperformed."
+}

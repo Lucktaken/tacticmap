@@ -1,0 +1,45 @@
+{
+  "reviewer": "OpenAI Codex visual inspection of native application renders",
+  "pptx_sha256": "1ae094a477839a0ca17ecb7dd34f0ac793ee2a18490a8531e889767a85db4630",
+  "slides_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "presentation_render_method": "Opened read-only in Microsoft PowerPoint via COM and exported all eight slides to PNG at 1280x720; each final slide inspected individually.",
+  "docx_sha256": "ab87724bc14098912a649350ccf6a1ec90b2d2666985647ee5960a7b23145cea",
+  "script_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "document_render_method": "Native Microsoft Word PDF export, then Poppler PNG rendering; all six final pages inspected. Bundled LibreOffice was unavailable.",
+  "checks": {
+    "clipping_or_unintended_overlap_observed": false,
+    "title_and_axis_labels_readable": true,
+    "actual_software_image_embedded": true,
+    "source_and_ai_attribution_present": true,
+    "native_charts_and_source_workbooks": 4,
+    "cue_and_narration_roles_distinct": true,
+    "manual_advance_no_builds": true
+  },
+  "slide_preview_sha256": {
+    "slide-1.png": "b3d7bd3ab4d1b67c346c69c05bd26f60364c5839c9f02797145a136d3a264a80",
+    "slide-2.png": "e0016790dd61ebd4d16da37c52d9eaa2c31760cda4ef0cbd787ee2292f0c5c2b",
+    "slide-3.png": "2009b8c8c6df38018c9cbd15cc2ad32c14a0eeb9a285fe7c6c18d4ed12131d82",
+    "slide-4.png": "17295d7bd72e4e0b5288288fb2df4b8cce3f33085775e834aa57f528d7da01e6",
+    "slide-5.png": "f91e48d2d94f80c58876b8746c80cb8ae9cad1fc3bb6798867689aecd965e8b3",
+    "slide-6.png": "a6f5b5e57dd600b1a49ad12debab26ecfb2f4e69b953a5dca63eca6cb05b51e0",
+    "slide-7.png": "2540bd4c29330a5c5fb429763e61287c1fae46553d8a079a935d0fcdc95b5a65",
+    "slide-8.png": "1d1f3e940882fb1ce08e3264b91e2a67e5a2f906a9565d359ae5251d4ac8b8da"
+  },
+  "actual_video_recorded": false
+}
