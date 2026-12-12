@@ -1,6 +1,6 @@
 # Stage 1 report review and submission mapping
 
-Status: author-review draft. Research baseline: merged PR18, commit `5e7ab765ee5a201b50ecd4de970d8ed6eb071221`. This stage tracks #19, leaves it open for author acceptance, and does not implement #20 or #21.
+Administrative record, separate from the report. The author confirmed report review on December 11, 2026 and requested the contribution/AI statement and formal-prose correction. Research baseline: merged PR18, commit `5e7ab765ee5a201b50ecd4de970d8ed6eb071221`. PR22 remains unmerged by instruction; this wording revision does not implement #20 or #21.
 
 Current presentation: `tacticmap_report_editorial.pdf`, the regenerated editorial edition. Its title panel, STIX text, chapter navigation, interpretation callouts, table rules and figure palette replace the earlier plain template. The complete source content and accepted numerical results are retained. The canonical `tacticmap_report.pdf` has identical bytes; the distinct filename makes the current design easy to distinguish in document viewers.
 
@@ -18,7 +18,7 @@ The guide states December 11, 2026, 11:59 p.m. Eastern. A software/artifact uplo
 | Algorithms and enough procedural detail | Unit-aligned OLS, Ward/k-means, resampling/null, temporal inner selection, LR/RF and paired inference in Section 5 | Included |
 | Results and evidence | Sections 6-9; complete model tables in Appendix A | Included |
 | Conclusions, limitations and specific follow-up | Section 10 | Included |
-| Individual contributions and AI attribution | Section 10.4, AI01 | Included; author review pending |
+| Individual contributions and AI attribution | Section 10.4, AI01 | Author's concept/objectives/design distinguished from AI-assisted elaboration, implementation, analysis and writing; author review confirmed December 11 |
 | Principal material and prior work | Section 2, provenance audit, 21 active bibliography entries and per-reference access records | AP01 retired after connection failures; readable AP04 is explicitly secondary; original-commentary authentication remains unresolved |
 | Software/artifact inspection | Section 10.3 links the research repository and build/reproduction path | Current research artifact inspectable; Stage 2 product and final quick start pending |
 | Video | Appendix C distinguishes the separate Stage 3 deliverable | Pending #21; archived v1 video is not presented as the revised submission |
@@ -37,8 +37,9 @@ The guide states December 11, 2026, 11:59 p.m. Eastern. A software/artifact uplo
 - [x] Resolve all 21 active citation keys and inspect source-review depth rather than claim unavailable full-text/audio review. Each active URL has an HTTP or ordinary-browser content check; `reference_access.csv` separates abstracts, bibliographic record/author code, page metadata and full text. AP01 is retained only as a retired audit record.
 - [x] Embed fonts, inspect every rendered page and check captions, labels, links, page numbering and table readability.
 - [x] Verify thirteen frozen v1 files, including proposal and archived PDF/video, by SHA-256.
-- [ ] Obtain the author's content, authorship and final formatting review.
-- [ ] Approve a report revision before unblocking Stage 2; synchronize actual product instructions afterwards.
+- [x] Record the author's confirmation of report review on December 11 and apply the requested contribution and prose corrections.
+- [x] Remove conversational directions, approval/submission reminders, delivery-stage notes and draft labels from the report, including generated reference text and footers.
+- [ ] Merge only on explicit instruction; software implementation and final product documentation remain separately tracked.
 - [ ] Verify final links/uploads and retain Canvas submission receipts under #14.
 
 ## Build and preservation

@@ -1,10 +1,10 @@
 # tacticmap: Modeling Football Tactical Style from Event Data
 
-Yifei Xu | SI 671: Data Mining Methods and Applications | December 9, 2026
+Yifei Xu | SI 671: Data Mining Methods and Applications | December 11, 2026
 
 ## Abstract
 
-Can football tactics be represented by measurable parameters without turning familiar coaching labels into assumed ground truth? This project builds contextual team profiles from open event data and tests their temporal stability, discrete structure and predictive information. Two complete English league seasons provide twenty clubs each; additional historical spells support qualified comparisons. Sixteen observables cover passing, progression, attacking opportunities and recorded defensive activity. Ward clustering and k-means are evaluated before and after possession/context adjustment, while multinomial logistic regression and random forests test twenty-class club recognition against a two-feature baseline.
+This project examines whether football tactics can be represented by measurable parameters without treating familiar coaching labels as ground truth. It builds contextual team profiles from open event data and tests their temporal stability, discrete structure and predictive information. Two complete English league seasons provide twenty clubs each; additional historical spells support qualified comparisons. Sixteen observables cover passing, progression, attacking opportunities and recorded defensive activity. Ward clustering and k-means are evaluated before and after possession/context adjustment, while multinomial logistic regression and random forests test twenty-class club recognition against a two-feature baseline.
 
 Passing structure is comparatively stable, but raw groups largely reflect possession-related dominance. After adjustment at the club-profile unit, Ward bootstrap median adjusted Rand index falls to 0.197 and 0.216 across the two providers. Richer features nevertheless contain repeatable club information: StatsBomb raw-forest accuracy is 0.224 versus 0.110 for the baseline, with a paired difference of 0.114 [0.057, 0.175]. These exploratory results favor continuous tactical descriptions over robust discrete schools in this sample. They do not identify a coach's decision policy. An attributed four-quadrant framework motivates the questions but is not validated by event proxies, and an anonymous movement experiment illustrates only a limited route toward executable behavior.
 
@@ -22,7 +22,7 @@ The long-term objective is an evidence-grounded, parameterized model of football
 | RQ4: Repeatability | Do richer features add club-identification signal beyond a simple baseline? |
 | RQ5: Mechanism | Can a supported control execute a short anonymous defensive transition? |
 
-The contribution is an evaluated chain from source concepts to observables, conditional structure discovery and supervised repeatability. It applies established algorithms to a football modeling question; it does not claim a new clustering or classification algorithm. RQ5 is explicitly conditional and appears in Appendix B.
+The contribution is an evaluated chain from source concepts to observables, conditional structure discovery and supervised repeatability using established data-mining algorithms. RQ5 concerns the conditional movement experiment in Appendix B.
 
 ---
 
@@ -30,11 +30,11 @@ The contribution is an evaluated chain from source concepts to observables, cond
 
 ### 2.1 The principal tactical material
 
-The project began from the four-school account associated with Angry Paul. The currently readable textual source is Salvatore-zz's secondary article [AP04], which credits the commentator and describes attacking intent alongside the location of defensive recovery. It associates Guardiola, Klopp, Mourinho and Wenger with the resulting four combinations. These expectations motivate inspection; they are not labels used to train the algorithms or authenticated wording from the original speaker.
+The conceptual starting point is the four-school account associated with Angry Paul. Salvatore-zz's secondary article [AP04] credits the commentator and describes attacking intent alongside the location of defensive recovery. It associates Guardiola, Klopp, Mourinho and Wenger with the resulting four combinations. These expectations define hypotheses for comparison rather than training labels or authenticated wording from the original speaker.
 
-The earlier indexed repost could not be opened in either HTTPS checks or Chrome and has been removed from the active bibliography. Its historical passage codes remain discovery notes, not independently recheckable primary evidence. A Bilibili recording page and its metadata are accessible [AP02], but complete speech and equivalence to the original explanation have not been verified. The report therefore uses "attributed framework" and clearly identifies its current textual basis as secondary. Recovering and independently coding the complete original material remains necessary for a stronger theoretical claim.
+The textual evidence is secondary: an indexed repost is unavailable, and its passage codes do not constitute independently verifiable primary evidence. The Bilibili recording page [AP02] establishes the recording's public metadata, but the complete speech and its equivalence to the original explanation are unverified. Accordingly, the term "attributed framework" denotes a secondary account whose correspondence to the speaker's complete theory remains uncertain.
 
-### 2.2 What earlier work establishes
+### 2.2 Related empirical findings
 
 Style has been studied as recurring, multidimensional patterns rather than one universal label [R01, R12]. Fernandez-Navarro et al. report factor analysis of nineteen indicators from 97 matches, yielding six factors and twelve style poles [R02]. Context also matters: Gollan et al. examine associations with venue and opponent characteristics [R03]. These findings motivate multiple observables and context sensitivity, not an assumption that possession is merely noise.
 
@@ -114,7 +114,7 @@ Table 2. Project operational definitions; sources [AP04, R06, R08-R10, I01] info
 
 Descriptive season/spell rates pool their numerators and denominators, and location summaries pool the underlying locations. An average of match percentages is a different estimator. The clustering task deliberately uses each club's arithmetic mean of match features; its nuisance fit uses that same unit. This distinction is preserved in output keys and figure captions.
 
-For the original quadrants, attack is the equal-weight mean of training-standardized quick progression and transition-shot share, centered at the v1 cutoff; defense is recorded defensive-action height relative to its fixed cutoff. A revised sensitivity uses only quick progression. These summaries do not literally estimate organized attacking intent or the back line's position.
+For the two-component quadrants, attack is the equal-weight mean of training-standardized quick progression and transition-shot share, centered at the original cutoff; defense is recorded defensive-action height relative to its fixed cutoff. A recovery-only sensitivity uses quick progression alone. These summaries do not directly estimate organized attacking intent or the back line's position.
 
 An event table records where a tackle or interception happened, not where all eleven players stood. It cannot identify compactness, line height, man-marking rules or pressing triggers without additional evidence. The separate dictionary of 56 candidate controls is a requirements/evidence interface. Unsupported coefficients remain null; it is not a fitted 56-parameter policy. Only the two anonymous controls in Appendix B actually execute in the current movement prototype.
 
@@ -126,29 +126,29 @@ An event table records where a tackle or interception happened, not where all el
 
 For RQ1, pooled profiles of all twenty clubs are compared across the original training/later periods and across chronological halves. Pearson and Spearman correlations are retained; 2,000 club-profile bootstraps provide descriptive intervals. The correlations mix measurement variation with genuine change and are not pure test-retest reliability. Opportunity counts and possession associations accompany them.
 
-For each feature j other than possession, fit OLS with an intercept on training units: x_ij = a_j + b_j' c_i + e_ij. The primary context c is possession; a sensitivity adds pre-match opponent points per game and home venue. Training medians handle missing targets/context. Adjusted features are residuals, standardized using training parameters; possession itself is excluded, leaving fifteen features. Clustering fits this model to twenty training club means. Classification fits it to training team-match rows, including separately within every inner fold.
+For each feature j other than possession, OLS is fitted with an intercept on training units: x_ij = a_j + b_j' c_i + e_ij. The primary context c is possession; a sensitivity adds pre-match opponent points per game and home venue. Training medians handle missing targets/context. Adjusted features are residuals, standardized using training parameters; possession itself is excluded, leaving fifteen features. Clustering fits this model to twenty training club means. Classification fits it to training team-match rows, including separately within every inner fold.
 
-The preserved first pass adjusted match rows before club aggregation. This can remove a within-match association while retaining a between-club one. The later unit-aligned analysis is a documented retrospective correction. Residual orthogonality to possession at the fitting unit is algebraic, not proof of "true style." Possession can itself be an important tactical choice, so both raw and adjusted results are shown.
+Nuisance adjustment is evaluated at both the team-match and club-profile units. Adjusting match rows before aggregation can remove a match-level association while retaining a between-club one. The primary clustering analysis therefore fits the nuisance relationship to club means; the match-level alternative measures sensitivity to that choice. Residual orthogonality to possession at the fitting unit is algebraic, not proof of "true style." Possession can itself be an important tactical choice, so both raw and adjusted results are shown.
 
 ### 5.2 Unsupervised discovery (RQ2)
 
-Compare Ward/Euclidean and seeded k-means (twenty initializations) on raw sixteen-feature and two adjusted fifteen-feature representations. Candidate K ranges from two to six, with at least two clubs per group. Select the largest training silhouette, preferring smaller K within 0.01. Neither expected coach labels nor later classification accuracy selects K. Medoids provide interpretable representative club profiles.
+Ward/Euclidean and seeded k-means (twenty initializations) are compared on raw sixteen-feature and two adjusted fifteen-feature representations. Candidate K ranges from two to six, with at least two clubs per group. The largest training silhouette determines K, with smaller K preferred within 0.01. Neither expected coach labels nor later classification accuracy enters this selection. Medoids provide interpretable representative club profiles.
 
 One hundred joint-fixture bootstraps refit aggregation, nuisance regression, scaling, K selection and medoids. Adjusted Rand index (ARI) compares prototype-induced group assignments on the reference profiles. It measures stability of this procedure, not agreement with expert tactical labels. A regularized Ledoit-Wolf Gaussian null generates twenty-profile samples and repeats scaling and best-K selection. Two hundred attempts yield 197-200 feasible Ward replicates. The tail diagnostic asks whether the observed selected silhouette is unusual under a unimodal elliptical reference; it is not a universal test for tactical schools.
 
 ### 5.3 Supervised repeatability (RQ4)
 
-Predict twenty club identities from a single team-match row. The baseline contains possession and forward-pass share. Compare raw and adjusted features using multinomial logistic regression (C=0.1, 1, 10) and 300-tree random forests (depth 5 or unrestricted; minimum leaf 3 or 8). Three expanding inner splits train on the first 40%, 60% and 80% of training fixtures and validate on the following 20%. Every transformation is refitted inside each fold. Mean accuracy selects settings; declared order breaks ties.
+The supervised task predicts twenty club identities from a single team-match row. The baseline contains possession and forward-pass share. Raw and adjusted features are compared using multinomial logistic regression (C=0.1, 1, 10) and 300-tree random forests (depth 5 or unrestricted; minimum leaf 3 or 8). Three expanding inner splits train on the first 40%, 60% and 80% of training fixtures and validate on the following 20%. Every transformation is refitted inside each fold. Mean accuracy selects settings; declared order breaks ties.
 
-Evaluate once per fitted model on the same 228 later rows. Accuracy is primary; balanced accuracy, macro-F1 and log loss are secondary. Two thousand paired fixture bootstraps estimate accuracy differences; 10,000 fixture sign flips give diagnostics. A supplementary Holm correction covers twelve learner/representation/provider contrasts. Twenty paired-fixture permutations of individual features or complete feature families probe fixed-model sensitivity. Correlation can distribute importance across features; drops are not causal effects.
+Each fitted model is evaluated on the same 228 later rows. Accuracy is primary; balanced accuracy, macro-F1 and log loss are secondary. Two thousand paired fixture bootstraps estimate accuracy differences; 10,000 fixture sign flips give diagnostics. A supplementary Holm correction covers twelve learner/representation/provider contrasts. Twenty paired-fixture permutations of individual features or complete feature families probe fixed-model sensitivity. Correlation can distribute importance across features; drops are not causal effects.
 
-**Exploratory boundary.** The author had reviewed v1 later-period results before this revision. Training-only fitting avoids direct fitting leakage, but revised representations and analyses are retrospective. These are not fresh confirmatory tests; a separately reserved season is needed.
+**Exploratory interpretation.** The representations and adjustment analyses were developed after the initial later-period results had been inspected. Training-only fitting avoids direct fitting leakage, but the resulting estimates are retrospective exploratory evidence rather than fresh confirmatory tests. Confirmation would require a separately reserved season.
 
 ---
 
 ## 6. Results: measurement and conditional structure
 
-### 6.1 Which indicators repeat? (RQ1)
+### 6.1 Temporal stability (RQ1)
 
 | Indicator | Wy later | Wy halves | SB later | SB halves |
 | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@ Table 3. Pearson temporal correlations of twenty pooled club profiles; "later" u
 
 In Wyscout training club profiles, recorded defensive height correlates r=0.900 with possession; the original attack index correlates r=0.594. A median training team-match has seven shots but 75 eligible recoveries. The sparse shot component and the modest stability of the combined attack index limit a literal transition/organized interpretation. Passing structure is more consistent, especially long-pass share, completion and passes per possession. A stable rate can still reflect roster, opponent and dominance rather than coaching intent.
 
-### 6.2 Do stable groups survive adjustment? (RQ2)
+### 6.2 Conditional cluster structure (RQ2)
 
 | Provider | Representation | K | Silhouette | Median ARI | Null diag. |
 | --- | --- | --- | --- | --- | --- |
@@ -187,7 +187,7 @@ In Wyscout training club profiles, recorded defensive height correlates r=0.900 
 
 Table 4. Ward results on twenty training club means. Null values are approximate Gaussian geometry diagnostics.
 
-Raw Ward groups are stable but strongly associated with possession (eta-squared 0.775 Wyscout; 0.609 StatsBomb). After possession adjustment, silhouette falls and median ARI is about 0.20 in both leagues; tenth-percentile ARI is slightly negative. The context sensitivity is also unstable. K-means does not rescue a strong common conditional partition. At twenty clubs per league, weak structure and limited power are both plausible explanations. The data do not justify naming these groups universal tactical schools. Full algorithm diagnostics, including k-means and the first-pass unit mismatch, appear on page 11.
+Raw Ward groups are stable but strongly associated with possession (eta-squared 0.775 Wyscout; 0.609 StatsBomb). After possession adjustment, silhouette falls and median ARI is about 0.20 in both leagues; tenth-percentile ARI is slightly negative. The context sensitivity is also unstable. K-means does not rescue a strong common conditional partition. At twenty clubs per league, weak structure and limited power are both plausible explanations. The data do not justify naming these groups universal tactical schools. Appendix A reports both algorithms and the adjustment-unit sensitivity.
 
 ---
 
@@ -195,7 +195,7 @@ Raw Ward groups are stable but strongly associated with possession (eta-squared 
 
 ![classification](figures/classification.png)
 
-Figure 1. Club-recognition accuracy with 95% fixture-bootstrap intervals; twenty classes and 228 later team rows per provider. Baseline uses possession and forward-pass share. Each representation is tuned on training folds only. Source: the two revision classification tables; all model metrics are on page 11.
+Figure 1. Club-recognition accuracy with 95% fixture-bootstrap intervals; twenty classes and 228 later team rows per provider. Baseline uses possession and forward-pass share. Each representation is tuned on training folds only. Complete model metrics appear in Appendix A.
 
 | Provider | Learner | Representation | Accuracy gain [95%] | Holm p |
 | --- | --- | --- | --- | --- |
@@ -216,9 +216,9 @@ For raw forests, the largest individual permutation drops include long-pass shar
 
 ---
 
-## 8. What happens to the four-quadrant account?
+## 8. Robustness of the four-quadrant framework
 
-The original held-out display has two complete point-sign agreements (Guardiola and Klopp), one attack-only agreement (Wenger), and Mourinho's opposed attack sign with defense exactly on the boundary. All four cases remain interval-uncertain. This is more informative than treating all uncertain cases as identical or counting a boundary point as a deep-defense label.
+The original held-out display has two complete point-sign agreements (Guardiola and Klopp), one attack-only agreement (Wenger), and Mourinho's opposed attack sign with defense exactly on the boundary. All four cases remain interval-uncertain, but their point-sign patterns differ; the defensive boundary point does not establish a deep-defense placement.
 
 | Coach: expected | H | F | R | P |
 | --- | --- | --- | --- | --- |
@@ -227,13 +227,13 @@ The original held-out display has two complete point-sign agreements (Guardiola 
 | Mourinho: transition / deep | O / B | A / O | A / O | A / O |
 | Wenger: organized / deep | A / O | A / O | O / O | A / A |
 
-Table 6. Point-sign agreement with each attributed expectation; cells give attack/defense. H = v1 holdout; F = full season with the same original formula and cutoffs; R = recovery-only full-season axes; P = possession-adjusted full-season axes. A = agreement, O = opposed, B = exact boundary. These are sign summaries, not interval support or theory probabilities.
+Table 6. Point-sign agreement with each attributed expectation; cells give attack/defense. H = original holdout; F = full season with the same formula and cutoffs; R = recovery-only full-season axes; P = possession-adjusted full-season axes. A = agreement, O = opposed, B = exact boundary. These are sign summaries, not interval support or theory probabilities.
 
-Increasing the sample while retaining the original definition does not settle the attack labels. Full-season attack estimates are Guardiola 0.175 [-0.080, 0.428], Klopp 0.095 [-0.139, 0.293], Mourinho 0.027 [-0.209, 0.255] and Wenger -0.073 [-0.233, 0.063]. Every interval crosses zero. City changes sign from its negative later-period point. A separate pooled-training-cutoff sensitivity is preserved; changing the measure or cutoff must not be called a pure sample-size improvement.
+Increasing the sample while retaining the original definition does not settle the attack labels. Full-season attack estimates are Guardiola 0.175 [-0.080, 0.428], Klopp 0.095 [-0.139, 0.293], Mourinho 0.027 [-0.209, 0.255] and Wenger -0.073 [-0.233, 0.063]. Every interval crosses zero. City changes sign from its negative later-period point. A separate sensitivity uses pooled-training-club cutoffs. Changes in the measure or cutoff alter the estimand, so their effects cannot be attributed to sample size alone.
 
 ![quadrants](figures/quadrants.png)
 
-Figure 2. Full-season descriptive profiles for all twenty Wyscout clubs (gray), with verified-coach overlays (colored). Axes are centered at training-club reference medians and scaled in training-club units. The left panel changes to recovery-only attack; the right conditions on possession. No full-season point is reused as predictive holdout evidence. Intervals are reported in the text/source tables rather than hidden by the scatter.
+Figure 2. Full-season descriptive profiles for all twenty Wyscout clubs (gray), with verified-coach overlays (colored). Axes are centered at training-club reference medians and scaled in training-club units. The left panel uses recovery-only attack; the right conditions on possession. Full-season descriptions are separate from predictive holdout evaluation. Marginal intervals are reported in the text and source tables.
 
 No coach matches both expected signs in every version. Guardiola and Klopp remain on the higher defensive-activity side at the point level. After possession adjustment, Guardiola is 1.14 [-1.01, 3.72], whereas Klopp is 1.28 [0.09, 2.34]. Only Klopp's interval stays above zero: higher recorded defensive activity than the fitted possession relationship predicts. This does not establish back-line height, pressing intent or a causal coach effect. Bootstrap quadrant frequencies are descriptive; draws on either axis form an explicit boundary state, so the four quadrant frequencies alone need not sum to one.
 
@@ -257,7 +257,7 @@ Table 7. City minus Barcelona, with marginal 95% bootstrap intervals. Shares are
 
 City has higher observed wide-pass usage and shot density. The other intervals cross zero, not establishing equality. Provider, era, league, squad and opponents change together; World Cup parity cannot isolate a coach effect here. No cross-provider sixteen-feature score is computed.
 
-### 9.2 Same-provider core pairs
+### 9.2 Same-provider comparisons
 
 The same-provider Wenger and Guardiola-Alonso comparisons retain all sixteen differences and marginal intervals. They use original later-period subsets: Wenger 2003/04 versus 2015/16 has 11/12 matches; Guardiola Barcelona 2010/11 versus Alonso Leverkusen 2023/24 has 9/11.
 
@@ -283,17 +283,17 @@ Historical coverage is selective and coach identity incomplete. Provider agreeme
 
 ### 10.2 Specific next studies
 
-Reserve a new season before revising the representation again, then test the stability and predictive contribution of the same passing dimensions. Obtain complete principal recordings and independently coded passages, followed by expert-labeled transition/pressing attempts to assess construct validity. Use repeated coach-linked tracking to estimate off-ball organization and distinguish attempts from outcomes. A sequence-based model, such as chain/topic or state-transition descriptions [R07, R09], is a targeted extension if aggregate profiles miss that structure. Any controller revision needs training-only selection and genuinely new trajectory validation.
+A prospective study on a separately reserved season would test the stability and predictive contribution of the same passing dimensions. Complete principal recordings, independently coded passages and expert-labeled transition/pressing attempts would strengthen construct validation. Repeated coach-linked tracking would help estimate off-ball organization and distinguish attempts from outcomes. A sequence-based model, such as chain/topic or state-transition descriptions [R07, R09], could capture structure omitted by aggregate profiles. Further controller studies would combine training-only parameter selection with evaluation on new trajectories.
 
-### 10.3 Deliverable inspection and the software handoff
+### 10.3 Research artifacts and software extension
 
-The current research artifact is the repository at https://github.com/Lucktaken/tacticmap. Inspect this report's editable manuscript, the CSV tables under reports/revision_v2, and docs/reproduction.md for the full research workflow. The report build command is `python scripts/build_stage1_report.py` in the pinned environment. It reads existing accepted outputs and performs no model fitting. The report evidence manifest records its inputs and hashes.
+Research code and derived results are available at https://github.com/Lucktaken/tacticmap. The CSV tables in reports/revision_v2 and the workflow in docs/reproduction.md document the analyses. In the pinned environment, `python scripts/build_stage1_report.py` generates the report from fixed analysis outputs without fitting models. The accompanying evidence manifest links figures and tables to their inputs and hashes.
 
-The Stage 2 deliverable is pending: a small offline profile explorer with raw/adjusted comparisons, uncertainty, missing/support states and provider checks. Its contract is docs/software_stage2.md. Its interface must preserve provider, season, coaching subset, population, period, representation, aggregation and model version. Club-profile medoids cannot classify single matches; the old v1 support threshold cannot be reused for v2 or a new season. Final run commands and screenshots will be added only after that interface works. Teaching-team repository access must be checked or a directly uploaded bundle supplied before submission.
+A natural software extension is an offline profile explorer comparing raw and adjusted measurements, uncertainty and observation coverage. Each profile is identified by provider, season, coaching subset, population, period, representation, aggregation and model version. These distinctions prevent comparisons between incompatible research objects. Club-profile medoids describe aggregated clubs rather than individual matches; single-match application and new-season assignment would require separate calibration. The observable profiles provide an interpretable input layer for future behavioral models without implying identified coach policies.
 
-### 10.4 Contributions and AI attribution
+### 10.4 Author contributions and AI assistance
 
-This is an individual project by Yifei Xu. OpenAI Codex [AI01] assisted with source discovery, extraction, code, preparation, experiments, diagnostics, figures and drafting. No independent expert annotation is claimed. The author remains responsible for claims, citations and submission. This version awaits author review; it has not been submitted to Canvas.
+Yifei Xu developed the project idea, research objectives and overall study design, including the attack-defense framework, comparisons across coaches and seasons, and the connection to game-oriented tactical parameters. OpenAI Codex [AI01] assisted with developing these ideas in greater detail, literature and data-source searches, methodological specification, data processing, coding, experiments, visualization and language editing. Yifei Xu evaluated and revised the resulting analysis and text and determined the interpretations and conclusions presented in this report.
 
 ---
 
@@ -337,15 +337,15 @@ Table A1. All sixteen model/representation/provider combinations on 228 later te
 
 Table A2. Both algorithms and all representations at the twenty-club unit. S = silhouette; ARI = median refitted-bootstrap adjusted Rand index; K is selected on training profiles. Gaussian diagnostics are evaluated for Ward: raw/P/C = 0.020/0.483/0.462 (Wyscout), 0.076/0.114/0.226 (StatsBomb). They are approximate geometry sensitivities, not confirmation of a school count.
 
-The initial Wyscout match-adjusted clustering retained a PC1-possession correlation of 0.730 after aggregation. The club-unit nuisance fit makes that linear association approximately zero at the fitted unit by construction. The first-pass diagnostics remain archived alongside the aligned sensitivity. This change addresses the estimand mismatch and does not create a fresh holdout. Prototype assignment fidelity is an in-reference approximation, not unseen-season accuracy; all candidates and bootstrap draws remain available.
+Wyscout match-level adjustment leaves a PC1-possession correlation of 0.730 after club aggregation. The club-unit nuisance fit makes that linear association approximately zero at the fitted unit by construction. The difference illustrates sensitivity to the adjustment unit rather than independent confirmation of a preferred representation. Prototype assignment fidelity is an in-reference approximation, not unseen-season accuracy. Candidate scores and bootstrap draws accompany the model summaries.
 
 ---
 
 ## Appendix B. Conditional movement experiment (RQ5)
 
-Metrica's anonymous synchronized sample tracking [D03] supplies two 25 Hz games on a 105 by 68 m pitch. The locked prototype calibrates on game 1 and evaluates on game 2. Eligibility requires an opposing recovery within two seconds of a loss, a continuous five-second interval without a shot, foul, restart or out-of-play interruption, visible eleven-player teams, a shared period and six-second segment separation. This leaves 82 of 257 candidate losses for training and 71 of 233 for testing.
+Metrica's anonymous synchronized sample tracking [D03] supplies two 25 Hz games on a 105 by 68 m pitch. Calibration uses game 1 and evaluation uses game 2. Eligibility requires an opposing recovery within two seconds of a loss, a continuous five-second interval without a shot, foul, restart or out-of-play interruption, visible eleven-player teams, a shared period and six-second segment separation. This leaves 82 of 257 candidate losses for training and 71 of 233 for testing.
 
-The mechanism moves two nearest outfield defenders toward an extrapolated carrier, while the others retreat toward a target eight meters back. It uses a 0.2-second step, a 0.4-second velocity history, 7 m/s maximum speed and 0.5 velocity smoothing. The carrier follows its initial constant velocity inside pitch bounds; no future observed ball location is fed to the controller. The first-listed goalkeeper assumption is excluded from trajectory error. These choices deliberately restrict what the experiment can claim.
+The mechanism moves two nearest outfield defenders toward an extrapolated carrier, while the others retreat toward a target eight meters back. It uses a 0.2-second step, a 0.4-second velocity history, 7 m/s maximum speed and 0.5 velocity smoothing. The carrier follows its initial constant velocity inside pitch bounds; no future observed ball location is fed to the controller. The first-listed goalkeeper assumption is excluded from trajectory error. The experiment therefore evaluates short-horizon defender motion under fixed opponent extrapolation.
 
 Training searches pursuit duration {0, 1, 2, 3, 5} seconds and recovery urgency {0.25, 0.5, 0.75, 1}. Minimum training average displacement error (ADE) selects duration 1 and urgency 0.25, with a declared simplicity rule for ties within 0.01 m. Urgency is at the grid boundary. This identifies a winner among tested settings, not a well-identified behavioral coefficient or an interior optimum.
 
@@ -357,19 +357,19 @@ Training searches pursuit duration {0, 1, 2, 3, 5} seconds and recovery urgency 
 
 Table B1. Game-2 trajectory results. ADE and final displacement error (FDE) are meters; occupancy is Jensen-Shannon distance. Lower is better for these three metrics. Each interval below resamples the 71 eligible segments conditionally within this one held-out game.
 
-Calibrated minus retreat ADE is -1.284 [-1.512, -1.069] m. Against constant velocity it is -0.502 [-1.043, 0.074] m, so the ADE advantage remains uncertain. FDE improves against constant velocity by -3.174 [-4.409, -1.863] m, while occupancy is worse at the point level (0.278 versus 0.272). There is no claim of superiority on every metric, game-level population inference or transfer to a named coach. Grid expansion and evaluation on new trajectories are prerequisites for further calibration claims.
+Calibrated minus retreat ADE is -1.284 [-1.512, -1.069] m. Against constant velocity it is -0.502 [-1.043, 0.074] m, so the ADE advantage remains uncertain. FDE improves against constant velocity by -3.174 [-4.409, -1.863] m, while occupancy is worse at the point level (0.278 versus 0.272). These mixed metrics and the single-game sample support a bounded mechanism result rather than population-level superiority or named-coach transfer. An expanded training grid and new trajectory samples would test parameter sensitivity and generalization.
 
-## Appendix C. Evidence and reproducibility audit
+## Appendix C. Source scope and reproducibility
 
-Source review depth is recorded in data/reference_catalog.csv: R01/R02/R04 support abstract-level claims, R05 selected introductory text, R06 selected methods, R08/R09 selected methods, and R10 selected validity/evaluation sections. R07 now links to a public bibliographic record and the author's explanatory code repository; the old paper PDF is unavailable. AP02 supplies page metadata only. The earlier seven-claim material ledger is retained as a historical discovery record, not verified primary evidence. Current access scope is recorded in reference_access.csv.
+The literature supports different levels of detail. R01/R02/R04 support abstract-level findings, R05 introductory context, R06 selected methods, R08/R09 selected methods, and R10 validity and evaluation principles. R07 provides a public bibliographic record and the author's explanatory code repository; its former paper PDF is unavailable. AP02 supplies recording metadata rather than verified speech. The unavailable repost and its passage codes do not supply independently verified primary evidence. Source locations and access scope are documented in data/reference_catalog.csv and reference_access.csv.
 
-The report's evidence_manifest.json maps every generated table/figure to its input files and SHA-256 hashes. Protocols, splits and seed 1671 are retained. The v1 proposal, feature/model locks, archived PDF and video remain unchanged and checksum-checked. Accepted derived outputs and separate persistent backups preserve important data; raw provider records are not redistributed in this report. StatsBomb attribution and branding accompany the report [D02]. Stage 1 produces this PDF and source; Stage 2 supplies inspectable software, and Stage 3 supplies the separate five-minute video. Report approval and actual submission/access checks remain pending.
+The computational record includes protocols, fixture splits, seed 1671, fitted research objects and derived tables. The evidence_manifest.json file maps each generated table and figure to its input files and SHA-256 hashes, enabling numerical traceability. Raw provider records are obtained separately under their respective terms. StatsBomb attribution and branding accompany the derived research outputs [D02]. The repository's reproduction documentation specifies the data preparation and analysis workflow.
 
 ---
 
 ## References (1 of 2)
 
-All 21 active reference entry points were checked on December 9, 2026, using normal HTTPS retrieval or Chrome. Access scope differs: R01 has a public abstract; R07 has a bibliographic record and author code; AP02 has an accessible recording page, without verified playback/full speech. Other entries provide readable papers, secondary text or official resources. Browser checks distinguished real content from automated challenge responses. The failed repost is excluded; reference_access.csv retains its audit trail. This check does not guarantee future availability or subscription-free full text for every entry.
+The references identify the source versions used in this study. R01 provides a public abstract; R07 provides a bibliographic record and author code; AP02 identifies a recording whose complete speech is unverified. Other entries provide readable papers, secondary text or official resources. Access scope and locations were documented on December 9, 2026 in reference_access.csv.
 
 [AP02] Yingsun__ (third-party uploader); speech attributed to Angry Paul (2022). Angry Paul March 20 livestream, part 2 [translated title]. Bilibili recording uploaded 2022-03-20. https://www.bilibili.com/video/BV1A3411p7ad/
 
@@ -387,7 +387,7 @@ All 21 active reference entry points were checked on December 9, 2026, using nor
 
 [R06] Tom Decroos; Maaike Van Roy; Jesse Davis (2020). SoccerMix: Representing Soccer Actions with Mixture Models. ECML PKDD 2020; proceedings published 2021, 459-474. https://tomdecroos.github.io/reports/ecml_2020.pdf
 
-[R07] Jeroen Clijmans; Maaike Van Roy; Jesse Davis (2022). Looking Beyond the Past: Analyzing the Intrinsic Playing Style of Soccer Teams. ECML PKDD 2022; proceedings 370-385. https://mlanthology.org/ecmlpkdd/2022/clijmans2022ecmlpkdd-looking/ Public record; author implementation: https://github.com/JeroenClijmans/MarkovSoccer. Old paper PDF unavailable.
+[R07] Jeroen Clijmans; Maaike Van Roy; Jesse Davis (2022). Looking Beyond the Past: Analyzing the Intrinsic Playing Style of Soccer Teams. ECML PKDD 2022; proceedings 370-385. https://mlanthology.org/ecmlpkdd/2022/clijmans2022ecmlpkdd-looking/ Bibliographic record; author implementation: https://github.com/JeroenClijmans/MarkovSoccer. Former paper PDF unavailable.
 
 [R08] Pascal Bauer; Gabriel Anzer (2021). Data-driven detection of counterpressing in professional football. Data Mining and Knowledge Discovery 35, 2009-2049. https://link.springer.com/article/10.1007/s10618-021-00763-7
 
@@ -415,7 +415,7 @@ All 21 active reference entry points were checked on December 9, 2026, using nor
 
 [S01] Phil Rober / UEFA (2014). Alonso adds to Bayern's Spanish influx. UEFA official report dated 2014-08-29. https://www.uefa.com/uefachampionsleague/news/0218-0e8bf56d7797-7ebf54c26d66-1000--alonso-adds-to-bayern-s-spanish-influx/
 
-[AI01] OpenAI (2026). Codex (AI-assisted research, code and writing). Assistance disclosed in Section 10.4; human author responsible for final claims. https://openai.com/codex/ This report was produced with assistance; no unassisted authorship is claimed.
+[AI01] OpenAI (2026). Codex (AI-assisted research, code and writing). Research, programming, analysis and writing assistance; usage described in Section 10.4. https://openai.com/codex/
 
 ![StatsBomb attribution](../../assets/statsbomb-logo.png)
 

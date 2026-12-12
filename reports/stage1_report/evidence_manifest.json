@@ -1,5 +1,5 @@
 {
-  "stage": "Stage 1 report; author review pending; no software interface implementation",
+  "stage": "Stage 1 report; author reviewed the content; formal report prose and AI attribution revised on 2026-12-11",
   "research_base_commit": "5e7ab765ee5a201b50ecd4de970d8ed6eb071221",
   "submission_constraint": "10-15 pages inclusive, including references and appendices; latest author-supplied guide overrides earlier incomplete PDF",
   "inference_scope": "Retrospective exploratory revision. The original holdout has already informed review; training-only fitting does not make this a fresh confirmatory test.",
@@ -41,18 +41,18 @@
     "reports/simulation_metrics.csv": "654114616d1c41e2650386e8ef5291a6ed641730bf061dcf0ca003c2dab9d9d1",
     "reports/simulation_summary.json": "983a791f1a702e2d4fc621e746675d7d94c3b2af346258cf6a074ac75a36f673",
     "reports/simulation_training_grid.csv": "919e9f39b28ad906c034c857870b436ae41ae8cccb067c389c9c4dec79508e03",
-    "reports/stage1_report/manuscript.md": "9ac0ac61ab4d42ebc0989b560e7d8ce6ad87696e7fe36664bec52cf5f97881f8",
+    "reports/stage1_report/manuscript.md": "c5d4a57660088798784bfd9376b88abbfd0677617a81d0518a918987a564a1c9",
     "reports/stage1_report/reference_access.csv": "fb9e07b17d191c37d04d908abf67e195db9ce2f20cb45e11bf0c35fe40e79266",
     "src/tacticmap/features.py": "0924cc2e570208f6c876925162daffdd84441646207480a77397e6fe4a7bbd78"
   },
-  "builder_sha256": "9cc248006a0b7cc91789bc9cd72cec87a63ffd35791d5cf0b33853d74165e68c",
+  "builder_sha256": "d2c9ce8a1d92257b448640962c744b2f00283fba9de156e2f912461c31ffe546",
   "outputs_sha256": {
     "reports/stage1_report/figures/classification.png": "e9fcb0b36e33ba472438db562d8e8bba9724af119d2cc6436988ca2b8f3c74c2",
     "reports/stage1_report/figures/historical.png": "69b6e2aec44a54cac6808aad4119763caee3eff7ac699ce3c2c6ee07b2892f3c",
     "reports/stage1_report/figures/quadrants.png": "a8dc92db35356086ec72afcba7b11c82f8bf0482430f2030d5492b1a0705cb1d",
-    "reports/stage1_report/report.md": "d4af23c864b799fa13f6aeb4d098de8d69875f7a0ac186836049238201cd2cc0",
-    "reports/stage1_report/tacticmap_report.pdf": "9ac218904dd2d525908d9792cebd1b77d43fed1108f5444990c4a583e1bc4119",
-    "reports/stage1_report/tacticmap_report_editorial.pdf": "9ac218904dd2d525908d9792cebd1b77d43fed1108f5444990c4a583e1bc4119"
+    "reports/stage1_report/report.md": "4c81518ad30eaa73b853dbcf64bddbe8a4377e7efce85445e4583cf80008e293",
+    "reports/stage1_report/tacticmap_report.pdf": "77f18394bb5318809ac29c1a77a1441111875e9527c6e57fc6063696ae0919b5",
+    "reports/stage1_report/tacticmap_report_editorial.pdf": "77f18394bb5318809ac29c1a77a1441111875e9527c6e57fc6063696ae0919b5"
   },
   "frozen_v1_verified": 13,
   "include_sources": {

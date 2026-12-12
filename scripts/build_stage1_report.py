@@ -353,7 +353,7 @@ def render():
     styles = setup_styles()
     catalog = {r["id"]: r for r in csv.DictReader(source("data/reference_catalog.csv").open(encoding="utf-8"))}
     catalog["AI01"] = {"authors": "OpenAI", "year": "2026", "title": "Codex (AI-assisted research, code and writing)",
-                       "venue": "Assistance disclosed in Section 10.4; human author responsible for final claims", "url": "https://openai.com/codex/"}
+                       "venue": "Research, programming, analysis and writing assistance; usage described in Section 10.4", "url": "https://openai.com/codex/"}
     access = {r["id"]: r for r in csv.DictReader(source("reports/stage1_report/reference_access.csv").open(encoding="utf-8"))}
     manuscript = source("reports/stage1_report/manuscript.md").read_text(encoding="utf-8")
     assert manuscript.count("<!-- pagebreak -->") == 13
@@ -375,7 +375,7 @@ def render():
                     story.append(InsetNote(txt, styles["inset"], "KEY FINDING / EXPLORATORY EVIDENCE"))
                 else:
                     story.append(Paragraph(inline(txt), styles["body"]))
-            elif txt.startswith("**Exploratory boundary.**"):
+            elif txt.startswith("**Exploratory interpretation.**"):
                 story.append(InsetNote(txt, styles["inset"], "EVALUATION BOUNDARY"))
             else:
                 story.append(Paragraph(inline(txt), styles[kind]))
@@ -440,11 +440,9 @@ def render():
                 assert r["url"] == access[key]["selected_url"]
                 ref = f"[{key}] {r['authors']} ({r['year']}). {r['title']}. {r['venue']}. {r['url']}"
                 if key == "R07":
-                    ref += " Public record; author implementation: " + access[key]["fallback_url"] + ". Old paper PDF unavailable."
+                    ref += " Bibliographic record; author implementation: " + access[key]["fallback_url"] + ". Former paper PDF unavailable."
                 if key == "R11":
                     ref += " Author preprint (2023): " + access[key]["fallback_url"] + "."
-                if key == "AI01":
-                    ref += " This report was produced with assistance; no unassisted authorship is claimed."
                 story.append(Paragraph(inline(ref), styles["reference"]))
                 expanded.extend([ref, ""])
         elif line.startswith("::: logo "):
@@ -488,7 +486,7 @@ def render():
             canvas.drawString(54, 681, "from Event Data")
             canvas.setFont("Sans", 8)
             canvas.setFillColor(colors.HexColor("#DAE5E0"))
-            canvas.drawString(54, 659, "Yifei Xu   /   Individual project   /   December 9, 2026")
+            canvas.drawString(54, 659, "Yifei Xu   /   Individual project   /   December 11, 2026")
         else:
             canvas.setFillColor(TEAL)
             canvas.rect(54, 762, 16, 3, fill=1, stroke=0)
@@ -507,7 +505,7 @@ def render():
         canvas.drawString(54, 27, "tacticmap")
         canvas.setFont("Sans", 7)
         canvas.setFillColor(colors.HexColor("#74827D"))
-        canvas.drawString(115, 27, "EDITORIAL EDITION / AUTHOR-REVIEW DRAFT")
+        canvas.drawString(115, 27, "SI 671 / DATA MINING RESEARCH")
         canvas.setFont("SansBold", 13)
         canvas.setFillColor(COPPER)
         canvas.drawRightString(539, 25, f"{doc.page:02d}")
@@ -545,7 +543,7 @@ def main():
     for name, expected in lock["protected_v1_sha256"].items():
         assert sha(ROOT / name) == expected, name
     manifest = {
-        "stage": "Stage 1 report; author review pending; no software interface implementation",
+        "stage": "Stage 1 report; author reviewed the content; formal report prose and AI attribution revised on 2026-12-11",
         "research_base_commit": "5e7ab765ee5a201b50ecd4de970d8ed6eb071221",
         "submission_constraint": "10-15 pages inclusive, including references and appendices; latest author-supplied guide overrides earlier incomplete PDF",
         "inference_scope": lock["inference_scope"],

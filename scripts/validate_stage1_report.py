@@ -32,11 +32,20 @@ def main():
     markdown = (OUT / "report.md").read_text(encoding="utf-8")
     assert not re.search(r"[\u3400-\u9fff\ufffd\u25a0]", text)
     assert ":::" not in text and ":::" not in markdown
+    normalized_text = re.sub(r"\s+", " ", text).lower()
+    process_patterns = [r"\bproject owner\b", r"\bmust\b", r"\bpending\b", r"\bawaits?\b",
+                        r"\bplease\b", r"\bdraft\b", r"\bstage [123]\b", r"\bhandoff\b",
+                        r"author.review", r"before submission", r"teaching.team", r"submitted to canvas",
+                        r"this version", r"no unassisted authorship", r"inspect this report"]
+    for pattern in process_patterns:
+        assert not re.search(pattern, normalized_text), "Process language in report: " + pattern
+    assert "yifei xu developed the project idea, research objectives and overall study design" in normalized_text
+    assert "openai codex [ai01] assisted with developing these ideas in greater detail" in normalized_text
     assert pdf.metadata.author == "Yifei Xu"
     assert "Modeling Football Tactical Style" in pdf.metadata.title
     assert all(len(p.extract_text()) > 1500 for p in pdf.pages), "Sparse overflow page."
     headings = ["ABSTRACT", "2. Sources", "3. Data", "4. Representation", "5. Data-mining",
-                "6. Results", "7. Results", "8. What", "9. Across", "10. Conclusions",
+                "6. Results", "7. Results", "8. Robustness", "9. Across", "10. Conclusions",
                 "Appendix A.", "Appendix B.", "References (1", "References (2"]
     for p, h in zip(pdf.pages, headings):
         assert h in p.extract_text(), h
@@ -157,6 +166,7 @@ def main():
                "clickable_links": len(links), "embedded_fonts": sorted(embedded),
                "active_reference_access_records": len(active), "retired_unavailable_reference": "AP01",
                "template": "editorial-1.0", "named_editorial_pdf_matches_canonical": True,
+               "formal_report_tone_scan": "passed", "author_concept_and_ai_assistance_attribution": "passed",
                "frozen_v1_files_unchanged": len(lock["protected_v1_sha256"]),
                "pdf_sha256": build.sha(OUT / "tacticmap_report.pdf"),
                "scope": "Artifact, source and numerical checks; not expert validation, author approval or teaching-team access verification"}

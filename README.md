@@ -6,7 +6,7 @@ Evidence-grounded football tactical modeling across coaches and seasons. SI 671 
 
 ## Current review documents
 
-- [Stage 1 report PDF - editorial edition](reports/stage1_report/tacticmap_report_editorial.pdf), [readable report](reports/stage1_report/report.md), and [editable manuscript](reports/stage1_report/manuscript.md): 14-page author-review draft based on merged PR18; not yet approved for submission. The named editorial PDF uses the new ink/teal/copper template; the canonical report PDF is regenerated with identical bytes.
+- [Stage 1 report PDF - editorial edition](reports/stage1_report/tacticmap_report_editorial.pdf), [readable report](reports/stage1_report/report.md), and [editable manuscript](reports/stage1_report/manuscript.md): 14-page individual research report based on merged PR18. The author confirmed content review on December 11; the report now uses formal research prose and a contribution statement crediting the author's concept/design and AI-assisted elaboration. PR22 remains unmerged. The named editorial PDF and canonical PDF have identical bytes.
 - [Report compliance and review checklist](reports/stage1_report/review_checklist.md), [numerical audit](reports/stage1_report/numeric_audit.csv), and [validation receipt](reports/stage1_report/validation_receipt.json).
 - [Citation access audit](reports/stage1_report/reference_access.csv): 21 active references checked by content retrieval or Chrome, with access scope recorded. Unavailable AP01 is retired; the current quadrant account uses explicitly secondary AP04, and the broken R07 PDF is replaced by a public record plus author code.
 - [Revised research content and results](reports/revision_v2/research_findings.md)

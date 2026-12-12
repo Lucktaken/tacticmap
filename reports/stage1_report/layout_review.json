@@ -1,11 +1,11 @@
 {
   "reviewer": "OpenAI Codex visual inspection; not independent human review",
-  "pdf_sha256": "9ac218904dd2d525908d9792cebd1b77d43fed1108f5444990c4a583e1bc4119",
+  "pdf_sha256": "77f18394bb5318809ac29c1a77a1441111875e9527c6e57fc6063696ae0919b5",
   "previous_plain_template_pdf_sha256": "464f75acaad73d5ef3380d500786655b2d7ff6818c4c936de19677205ff8b045",
   "current_review_file": "tacticmap_report_editorial.pdf",
   "template": "editorial-1.0",
   "pages_reviewed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
-  "method": "New editorial template: all 14 pages rendered with Poppler at 100 dpi and visually inspected in contact sheets. The title page and final changed source-header pages 3, 6, 7, 11 and reference page 14 were additionally inspected individually at 100-130 dpi. Scientific prose is byte-identical to the preceding citation-corrected Markdown.",
+  "method": "After the December 11 contribution and report-tone revision, all 14 pages were rendered with Poppler at 100 dpi and visually inspected in contact sheets. The dense methods page, author-contribution page and reference page 14 were also inspected individually. Numerical results and source-access scopes are unchanged.",
   "checks": {
     "page_count_includes_references_and_appendices": 14,
     "clipping_or_text_overlap_observed": false,
@@ -23,7 +23,8 @@
     "Added all numbered table captions and corrected occupancy metric to Jensen-Shannon distance.",
     "Retired unavailable AP01, repaired reference entry points, labeled access scopes and rechecked both reference pages.",
     "Rebuilt the complete PDF using the editorial title panel, STIX body, chapter headers, callouts and light table rules.",
-    "Used SOURCE for the narrow provider header to avoid an awkward split; verified the named editorial PDF and canonical PDF have identical bytes."
+    "Used SOURCE for the narrow provider header to avoid an awkward split; verified the named editorial PDF and canonical PDF have identical bytes.",
+    "Removed draft/author-review footer text and administrative or conversational prose; attributed concept/design to Yifei Xu and detailed assistance to Codex."
   ],
-  "remaining_gate": "Author review and instructor artifact access are pending; software and video remain separate stages."
+  "author_review_record": "The author confirmed prior report review on December 11, 2026."
 }
