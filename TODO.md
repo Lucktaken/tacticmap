@@ -1,6 +1,20 @@
 # tacticmap implementation TODO
 
-Owner: Yifei Xu. Research release: December 9, 2026 (America/New_York). The syllabus gives December 11 as the hard deadline; exact Canvas cutoff and submission receipt remain unverified. The proposal DOCX, PDF and extracted text remain frozen. This file records implementation corrections and actual evidence, including uncertain results.
+Owner: Yifei Xu. Research release: December 9, 2026 (America/New_York). The supplied submission guide gives December 11, 2026, 11:59 p.m. Eastern; the author's latest instructions require 10-15 report pages. Actual Canvas submission/access and receipt remain unverified. The proposal DOCX, PDF and extracted text remain frozen. This file records implementation corrections and actual evidence, including uncertain results.
+
+## Current delivery stages
+
+Merged PR18 at `5e7ab76` is the accepted research baseline. The report, software and video are now separate stages; old M4 checks below describe archived v1 production, not current deliverable acceptance.
+
+- [x] Stage 1 / #19: draft a self-contained 14-page English report with RQ1-4, methods/results, principal-material provenance, 21 active references including AI attribution, qualified quadrant/history analysis, and the conditional simulation appendix. The access audit retires unavailable AP01, repairs paper entry points and distinguishes abstract/record/full-text access.
+- [x] Supply editable manuscript, expanded Markdown, reproducible report builder, numerical/source audit and layout review evidence under `reports/stage1_report/`.
+- [x] Replace the plain report template with the editorial edition; regenerate `tacticmap_report_editorial.pdf` and the canonical PDF, retain 14 pages and byte-identical manuscript content, and inspect the new layout page by page.
+- [x] Record the author's December 11 confirmation that the report has been reviewed; apply the requested author-contribution/AI disclosure and remove conversational or delivery-process prose from the report. PR22 remains unmerged; no merge or software execution is inferred from this wording revision.
+- [ ] Stage 2 / #20: implement the approved offline research explorer, validate installation and synchronize actual run/inspection instructions into the report.
+- [ ] Stage 3 / #21: produce a separate five-minute video from the accepted report and working software.
+- [ ] Parent #14: verify instructor access, submit both Canvas assignments and retain actual receipts.
+
+Stage 1 preserves the frozen proposal and archived v1 PDF/video. The latest author-supplied requirements override the earlier incomplete one-page guide on report length. Production and artifact checks do not imply author acceptance or course submission.
 
 ## Active content revision after PR18 review
 
@@ -44,7 +58,7 @@ The handoff specification is docs/software_stage2.md. Research scripts and model
 
 ## Execution and issue tracking
 
-Current review uses [PR #18](https://github.com/Lucktaken/tacticmap/pull/18) and the [14-issue dependency map](docs/github_issues.md). GitHub text is English. Important data have checksum-verified persistent storage; Colab was not needed. Completion means the analysis was performed, not that a hypothesis was supported. Repository release and course submission are separate.
+Accepted research is in [merged PR #18](https://github.com/Lucktaken/tacticmap/pull/18); current delivery is tracked by #19-#21 and parent #14 in the [issue map](docs/github_issues.md). GitHub text is English. Important data have checksum-verified persistent storage; Colab was not needed. Completion means the analysis was performed, not that a hypothesis was supported. Repository release and course submission are separate.
 
 ## M0A Principal materials and prior research P0
 
@@ -106,7 +120,7 @@ Evidence: coach relations, `reports/core_case_comparison.csv`, `context_checks.c
 - [x] Produce the five-minute narrated English walkthrough, captions, script and timing receipt.
 - [x] Complete independent clean-clone numerical reproduction: 4384 feature rows, 12 core tables and byte-identical fitted JSON; see reproduction receipt.
 - [x] Complete 13-page visual review, full 300.02-second video decode/audio checks and verified restore of 1438 files; see delivery and backup/restore receipts.
-- [x] Preserve the historical v1 publication evidence. Its merge was reset; current PR18 is draft and requires author approval before any merge.
+- [x] Preserve the historical v1 publication evidence. Its merge was reset; the author subsequently merged the accepted research revision through PR18. New delivery PRs require separate review and must not merge automatically.
 - [x] Tag and verify tacticmap-research-v1 at research-artifact commit 5209caa; remote annotated tag and target checked.
 - [ ] Verify Canvas cutoff/fields, submit author-reviewed artifacts and retain actual receipt.
 

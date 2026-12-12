@@ -1,0 +1,27 @@
+{
+  "pages": 14,
+  "permitted_pages": [
+    10,
+    15
+  ],
+  "generated_table_rows_checked": 104,
+  "independent_prose_value_checks": 46,
+  "citations_resolved": 21,
+  "clickable_links": 26,
+  "embedded_fonts": [
+    "/AAAAAA+DejaVuSans",
+    "/AAAAAA+DejaVuSans-Bold",
+    "/AAAAAA+DejaVuSansMono",
+    "/AAAAAA+STIXGeneral-Bold",
+    "/AAAAAA+STIXGeneral-Regular"
+  ],
+  "active_reference_access_records": 21,
+  "retired_unavailable_reference": "AP01",
+  "template": "editorial-1.0",
+  "named_editorial_pdf_matches_canonical": true,
+  "formal_report_tone_scan": "passed",
+  "author_concept_and_ai_assistance_attribution": "passed",
+  "frozen_v1_files_unchanged": 13,
+  "pdf_sha256": "77f18394bb5318809ac29c1a77a1441111875e9527c6e57fc6063696ae0919b5",
+  "scope": "Artifact, source and numerical checks; not expert validation, author approval or teaching-team access verification"
+}

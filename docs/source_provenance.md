@@ -1,5 +1,11 @@
 # Principal-material provenance record
 
+## Current report access correction
+
+The Stage 1 access audit found AP01 unavailable in two ordinary HTTPS attempts and Chrome (`ERR_CONNECTION_TIMED_OUT`). It is retired from the active report bibliography; its earlier indexed passages and seven material codes remain historical discovery notes rather than independently recheckable primary evidence. No archived original was recovered. The currently readable textual explanation is AP04, Salvatore-zz's secondary article, which explicitly credits Angry Paul. It is not a replacement copy of AP01 and does not authenticate the speaker's complete original explanation. AP02's recording page is accessible, but complete speech/playback remains unverified. See `reports/stage1_report/reference_access.csv` for the current per-reference scope.
+
+## Earlier discovery record
+
 Reviewed on 2026-12-09. The project uses the framework attributed to Angry Paul as a source of hypotheses, with explicit attribution uncertainty.
 
 - AP01: the attributed repost's indexed introduction and definition/conclusion passages were read. Its direct URL timed out in an independent HTTP retrieval and was unavailable through the web reader. Paragraph-level descriptors in `data/material_codes.csv` locate the indexed passages actually used. They are not fabricated video timestamps or a claim of full original-text authentication.
