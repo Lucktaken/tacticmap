@@ -1,9 +1,9 @@
 {
   "backup_path": "D:/UMSI/671/research_backups/tacticmap-presentation/1ae094a47783",
   "files_verified": 27,
-  "bytes": 1359964,
+  "bytes": 1359982,
   "files_sha256": {
-    ".gitattributes": "9cab62ab891df487be95dc4f6e193c6ad38a6536b5ea7b035ff647d1e6d3d595",
+    ".gitattributes": "5cf04ca90463b20281a3de61e5b40c6b6035abdbbe13be0448173fce94421f0d",
     ".github/workflows/checks.yml": "c0ec8c298f9e6f5c35d57a95ba92e0cf9b23dbd58670d7c8078541c6c884086c",
     ".gitignore": "8e8fb6012e86164ba7007b71a1149f2e35751f4a68b395067b311a6f96a8db4f",
     "docs/github_issues.md": "1889902d3c8dd99fffa25eb303812a968e1ee9f08c9ec1361426190230cb386e",
