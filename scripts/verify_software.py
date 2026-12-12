@@ -24,6 +24,14 @@ def main():
     assert digest(archive) == release["archive_sha256"]
     for name, expected in release["files_sha256"].items():
         assert digest(ROOT/name) == expected, name
+    provenance = json.loads((ROOT/"src/tacticmap/demo/manifest.json").read_text())["inputs_sha256"]
+    source_checked, source_absent = [], []
+    for name, expected in provenance.items():
+        if (ROOT/name).exists():
+            assert digest(ROOT/name) == expected, "Producer input hash mismatch: " + name
+            source_checked.append(name)
+        else:
+            source_absent.append(name)
     checks = []
     with tempfile.TemporaryDirectory(prefix="tacticmap-clean-") as temp:
         clean = Path(temp)
@@ -74,6 +82,7 @@ def main():
         "isolated_environment": "Fresh venv with no pip/site packages; Python -I -S; release ZIP only, no research inputs",
         "commands": checks, "generated_html_matches_distribution": True, "raw_data_or_pickle_in_package": False,
         "protected_v1_files_unchanged": len(checked), "protected_local_inputs_absent": absent, "network_required": False,
+        "producer_inputs_verified": len(source_checked), "producer_local_inputs_absent": source_absent,
         "scope": "Release/CLI verification; browser behavior and screenshots are recorded separately."}
     (OUT/"clean_environment.json").write_text(json.dumps(receipt, indent=2)+"\n", encoding="utf-8", newline="\n")
     print(f"Verified portable release in a fresh dependency-free environment: {len(checks)} commands; HTML byte-identical.")

@@ -1,6 +1,6 @@
 {
   "software_version": "0.2.0",
-  "archive_sha256": "59dfe385344a8e66c525d5eb4901b9d11c24661221c202f914046aeca81411f9",
+  "archive_sha256": "979c488f38501c3e0f028232011c1ed7a61d760efbe3b47907417ed6029a6137",
   "profiles": 156,
   "isolated_environment": "Fresh venv with no pip/site packages; Python -I -S; release ZIP only, no research inputs",
   "commands": [
@@ -91,5 +91,7 @@
   "protected_v1_files_unchanged": 13,
   "protected_local_inputs_absent": [],
   "network_required": false,
+  "producer_inputs_verified": 28,
+  "producer_local_inputs_absent": [],
   "scope": "Release/CLI verification; browser behavior and screenshots are recorded separately."
 }
