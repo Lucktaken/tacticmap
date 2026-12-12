@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tacticmap"
-version = "0.1.0"
+version = "0.2.0"
 description = "Evidence-led, interpretable football tactical style mining"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.25", "pandas>=2.1", "scipy>=1.11", "scikit-learn>=1.4", "matplotlib>=3.8", "pyarrow>=14", "reportlab>=4"]
@@ -22,3 +22,6 @@ where = ["src"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+tacticmap = ["demo/*.json", "explorer_assets/*.html"]

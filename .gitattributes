@@ -8,8 +8,11 @@
 *.bib text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
+*.html text eol=lf
+*.txt text eol=lf
 *.docx binary
 *.pdf binary
 *.png binary
 *.jpg binary
 *.parquet binary
+*.zip binary

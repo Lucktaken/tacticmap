@@ -1,11 +1,11 @@
 # GitHub issue map
 
-Updated on 2026-12-09. Research issues #1-#13 are closed after the author merged the accepted revision in PR18. Parent #14 remains open for final submission. GitHub-facing content is English. See [TODO](../TODO.md), [model contract](model_contract.md), and the historical [machine-readable research packages](issue_plan.json).
+Updated on 2026-12-11. Research issues #1-#13 are closed after the author merged the accepted revision in PR18. The author merged the accepted report through PR22; #19 is complete. Software #20 is implemented in a separate review PR with auto-merge disabled. Parent #14 remains open for final submission. GitHub-facing content is English. See [TODO](../TODO.md), [model contract](model_contract.md), and the historical [machine-readable research packages](issue_plan.json).
 
 | Current stage | Issue | Dependency and acceptance |
 |---|---|---|
-| Report | [#19](https://github.com/Lucktaken/tacticmap/issues/19) | Merged PR18; separate report PR, author review required, no automatic merge |
-| Software deliverable | [#20](https://github.com/Lucktaken/tacticmap/issues/20) | Accepted report; working offline artifact and actual run/inspection instructions |
+| Report | [#19](https://github.com/Lucktaken/tacticmap/issues/19) | Accepted and merged by the author through PR22; software instructions synchronized separately |
+| Software deliverable | [#20](https://github.com/Lucktaken/tacticmap/issues/20) | Portable v0.2.0, offline HTML/CLI, verified bundle and synchronized 15-page report; author acceptance remains open |
 | Five-minute video | [#21](https://github.com/Lucktaken/tacticmap/issues/21) | Accepted report and working software; separate Canvas assignment |
 | Submission tracker | [#14](https://github.com/Lucktaken/tacticmap/issues/14) | All three stages, instructor access and actual submission receipts |
 

@@ -16,7 +16,7 @@ for name, expected in frozen.items():
 paths = subprocess.check_output(["git", "ls-files"], cwd=root, text=True).splitlines()
 for name in paths:
     path = root / name
-    if not path.exists() or path.suffix.lower() in {".docx", ".pdf", ".png", ".jpg", ".gif", ".mp4", ".parquet"}:
+    if not path.exists() or path.suffix.lower() in {".docx", ".pdf", ".png", ".jpg", ".gif", ".mp4", ".parquet", ".zip"}:
         continue
     text = path.read_text(encoding="utf-8")
     assert not re.search(r"[\u3400-\u9fff]", text), "Non-English repository text: " + name

@@ -41,7 +41,7 @@ PAPER_RULE = colors.HexColor("#D7DFDB")
 PAGE_TOPICS = ["RESEARCH OVERVIEW", "CONCEPTS & SOURCES", "DATA & COVERAGE", "REPRESENTATION",
                "METHODS", "MEASUREMENT & STRUCTURE", "PREDICTIVE EVIDENCE", "TACTICAL MAP",
                "HISTORICAL COMPARISON", "INTERPRETATION", "MODEL DIAGNOSTICS", "MECHANISM & AUDIT",
-               "REFERENCES", "REFERENCES"]
+               "SOFTWARE", "REFERENCES", "REFERENCES"]
 INPUTS: set[Path] = set()
 rl_config.invariant = 1
 TABLES: dict[str, tuple[list[str], list[list[str]], list[float] | None]] = {}
@@ -356,7 +356,14 @@ def render():
                        "venue": "Research, programming, analysis and writing assistance; usage described in Section 10.4", "url": "https://openai.com/codex/"}
     access = {r["id"]: r for r in csv.DictReader(source("reports/stage1_report/reference_access.csv").open(encoding="utf-8"))}
     manuscript = source("reports/stage1_report/manuscript.md").read_text(encoding="utf-8")
-    assert manuscript.count("<!-- pagebreak -->") == 13
+    assert manuscript.count("<!-- pagebreak -->") == 14
+    preview = source("reports/software_v1/screenshots/07-report-preview.png")
+    software_image = OUT / "figures/software_explorer.png"
+    software_image.write_bytes(preview.read_bytes())
+    FIGURES["software"] = software_image
+    source("software/release_manifest.json")
+    source("reports/software_v1/browser_verification.json")
+    source("reports/software_v1/clean_environment.json")
     story, expanded, paragraph = [], [], []
     manuscript_page = 1
     current_heading = ""
@@ -491,7 +498,7 @@ def render():
             canvas.setFillColor(TEAL)
             canvas.rect(54, 762, 16, 3, fill=1, stroke=0)
             canvas.setFont("SansBold", 7.2)
-            canvas.drawString(77, 761, "TACTICMAP  /  " + PAGE_TOPICS[min(doc.page-1,13)])
+            canvas.drawString(77, 761, "TACTICMAP  /  " + PAGE_TOPICS[min(doc.page-1,len(PAGE_TOPICS)-1)])
             canvas.setFont("Sans", 7)
             canvas.setFillColor(colors.HexColor("#7B8985"))
             canvas.drawRightString(558, 761, "SI 671 / RESEARCH REPORT")
@@ -511,7 +518,7 @@ def render():
         canvas.drawRightString(539, 25, f"{doc.page:02d}")
         canvas.setFillColor(colors.HexColor("#74827D"))
         canvas.setFont("Sans", 7)
-        canvas.drawRightString(558, 27, "/ 14")
+        canvas.drawRightString(558, 27, f"/ {len(PAGE_TOPICS)}")
         canvas.restoreState()
 
     pdf = OUT / "tacticmap_report.pdf"
@@ -543,7 +550,7 @@ def main():
     for name, expected in lock["protected_v1_sha256"].items():
         assert sha(ROOT / name) == expected, name
     manifest = {
-        "stage": "Stage 1 report; author reviewed the content; formal report prose and AI attribution revised on 2026-12-11",
+        "stage": "Accepted research report with software use and inspection appendix; research results unchanged",
         "research_base_commit": "5e7ab765ee5a201b50ecd4de970d8ed6eb071221",
         "submission_constraint": "10-15 pages inclusive, including references and appendices; latest author-supplied guide overrides earlier incomplete PDF",
         "inference_scope": lock["inference_scope"],
@@ -567,10 +574,11 @@ def main():
             "historical": "reports/core_case_comparison.csv",
             "simulation": "reports/simulation_metrics.csv; reports/simulation_comparison.csv",
             "references": "data/reference_catalog.csv; AI disclosure",
+            "software": "software/release_manifest.json; reports/software_v1/browser_verification.json; clean_environment.json; screenshots/07-report-preview.png",
         },
     }
     (OUT / "evidence_manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8", newline="\n")
-    print("Built editorial PDF, identical canonical PDF, expanded Markdown, three figures and evidence manifest.")
+    print(f"Built editorial PDF, identical canonical PDF, expanded Markdown, {len(FIGURES)} figures and evidence manifest.")
 
 
 if __name__ == "__main__":

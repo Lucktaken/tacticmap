@@ -4,13 +4,13 @@ Owner: Yifei Xu. Research release: December 9, 2026 (America/New_York). The supp
 
 ## Current delivery stages
 
-Merged PR18 at `5e7ab76` is the accepted research baseline. The report, software and video are now separate stages; old M4 checks below describe archived v1 production, not current deliverable acceptance.
+Merged PR18 at `5e7ab76` is the accepted research baseline; the author merged report PR22 at `3830bfc`. The report, software and video are separate stages; old M4 checks below describe archived v1 production, not current deliverable acceptance.
 
-- [x] Stage 1 / #19: draft a self-contained 14-page English report with RQ1-4, methods/results, principal-material provenance, 21 active references including AI attribution, qualified quadrant/history analysis, and the conditional simulation appendix. The access audit retires unavailable AP01, repairs paper entry points and distinguishes abstract/record/full-text access.
+- [x] Stage 1 / #19: author reviewed and merged the 14-page report through PR22. It covers RQ1-4, methods/results, principal-material provenance, 21 active references including AI attribution, qualified quadrant/history analysis and the conditional simulation appendix. The access audit retires unavailable AP01, repairs paper entry points and distinguishes abstract/record/full-text access.
 - [x] Supply editable manuscript, expanded Markdown, reproducible report builder, numerical/source audit and layout review evidence under `reports/stage1_report/`.
 - [x] Replace the plain report template with the editorial edition; regenerate `tacticmap_report_editorial.pdf` and the canonical PDF, retain 14 pages and byte-identical manuscript content, and inspect the new layout page by page.
-- [x] Record the author's December 11 confirmation that the report has been reviewed; apply the requested author-contribution/AI disclosure and remove conversational or delivery-process prose from the report. PR22 remains unmerged; no merge or software execution is inferred from this wording revision.
-- [ ] Stage 2 / #20: implement the approved offline research explorer, validate installation and synchronize actual run/inspection instructions into the report.
+- [x] Record the author's December 11 confirmation of report review and subsequent merge of PR22; retain the requested author-contribution/AI disclosure and formal report prose.
+- [x] Stage 2 / #20 implementation: portable offline research explorer, verified CLI/browser paths, synchronized software instructions and screenshot in a 15-page report. Author acceptance of this separate software change remains open.
 - [ ] Stage 3 / #21: produce a separate five-minute video from the accepted report and working software.
 - [ ] Parent #14: verify instructor access, submit both Canvas assignments and retain actual receipts.
 
@@ -43,18 +43,21 @@ The ultimate objective is an evidence-grounded, parameterized model of football 
 | 4 | Do richer observables add repeatable match-level signal? | Twenty-class logistic/forest diagnostics, 228 held-out rows per provider, inner selection and paired inference | Retrospective exploratory club recognition, not coach or policy identification |
 | 5, appendix | Can a supported control execute a short transition? | Archived anonymous v1 mechanism, with uncertainty and grid-boundary caveat | Revised controller and named-coach validation reserved for later evidence |
 
-The current RQ evidence map is reports/revision_v2/rq_evidence.csv; the earlier reports/rq_evidence.csv remains a v1 snapshot. The main data-mining contribution now combines conditional structure discovery and supervised repeatability with measurement audits. The course requires software as well as research content; stage two remains pending.
+The current RQ evidence map is reports/revision_v2/rq_evidence.csv; the earlier reports/rq_evidence.csv remains a v1 snapshot. The main data-mining contribution combines conditional structure discovery and supervised repeatability with measurement audits. The software exposes this evidence without refitting research results.
 
-## Stage two software: pending after content acceptance
+## Stage two software: implemented for author review (#20)
 
-- [ ] Curate the approved small table/model bundle with provider terms, schema version and checksums.
-- [ ] Implement offline profile inspection and a lightweight explorer with raw/adjusted comparisons and uncertainty.
-- [ ] Preserve provider, reference, population, aggregation and model-unit keys; expose missing and unvalidated-support states.
-- [ ] Validate a clean-environment offline quick start and document how to run or inspect the software.
-- [ ] If extending the mechanism demo, revisit its training grid and use genuinely new trajectory validation; keep named-coach/game-engine claims unsupported until evidence exists.
+- [x] Curate schema 1.0.0 with 156 profiles, saved model/diagnostic exports, provider terms and SHA-256 manifests; match all 1,920 accepted summary rows.
+- [x] Implement standard-library profile/compare/structure/explore/verify commands, a self-contained offline HTML interface and deterministic v0.2.0 source/demo ZIP.
+- [x] Preserve provider, reference, population, aggregation and model-unit keys; distinguish pooled summaries from training club means and expose missing/unvalidated states. Restrict cross-provider comparisons to approved Guardiola cases and five screened observables.
+- [x] Preserve a versioned future state/action/policy boundary with unestimated controls. Learned groups and classifiers remain diagnostics; no new policy calibration or movement claim is introduced.
+- [x] Validate numerical agreement and errors, the clean-environment three-line quick start, real offline browser filtering/downloads/map/diagnostics, and mobile layout. See reports/software_v1/.
+- [x] Synchronize Section 10.3 and add Appendix D with actual software commands/screenshot; regenerate a 15-page PDF with unchanged research results and 21 references.
+- [x] Preserve the release, bundle, sources, screenshots, tests and synchronized report in checksum-verified persistent storage.
+- [ ] Obtain author acceptance through the separate software PR; keep main unchanged and auto-merge disabled. Stage three / #21 remains pending.
 - [x] Obtain author content approval before merge: research content accepted for merge through PR18 (2026-12-09); the author performs the merge.
 
-The handoff specification is docs/software_stage2.md. Research scripts and model exports do not mean the software interface is implemented.
+Implementation and acceptance evidence are in docs/software_stage2.md; runtime/schema details are in software/README.md and docs/software_schema.md. Optional future controller work requires new trajectory evidence and remains outside this release.
 
 ## Execution and issue tracking
 

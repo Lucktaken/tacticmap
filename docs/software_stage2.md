@@ -1,12 +1,12 @@
 # Stage two: inspectable tactical research software
 
-Status: handoff specification, not an implemented interface. This stage follows acceptance of the revised research content in PR18. Stage-two changes need separate author approval before merge. The proposal and archived v1 report/video remain unchanged.
+Status: implemented for separate author review under #20 after the author merged report PR22 (`3830bfc`). The research definitions below remain the contract; the v0.2.0 runtime implements them. The proposal, accepted scientific outputs and archived v1 report/video remain unchanged. No automatic merge or video production is part of this change.
 
 ## Product objective
 
 Let a user inspect what the event data support about a team, season and verified coaching spell without downloading every raw match or retraining a model. The software should make measurements, learned patterns, uncertainty and extrapolation visible. The longer-term football-game objective requires a further policy/behavior layer; descriptive profiles and club recognition do not supply a validated game controller.
 
-The first software version is a research explorer with a small local data bundle and an optional full reproduction path. A static HTML view and lightweight profile command are possible implementation choices from the author review. Their exact layout and framework are intentionally left for stage-two implementation.
+The release provides a self-contained HTML application, standard-library Python commands and a deterministic portable source/demo ZIP. No server, account, package installation or network is needed for inspection. [Run instructions](../software/README.md), [implemented schema](software_schema.md), [release hashes](../software/release_manifest.json) and [source attribution](../software/THIRD_PARTY.md) document the artifact.
 
 ## Research objects the software must preserve
 
@@ -23,7 +23,7 @@ Continuous profiles are the primary software representation because the unit-ali
 
 ## Small-bundle boundary
 
-The research pass exports small summary CSVs and JSON under `reports/revision_v2/`, with fitted research objects in `artifacts/revision_v2/`. Stage two must curate a distributable bundle from those outputs after checking provider terms. A bundle manifest must pin schema version, research protocol and output hashes. Raw event records, player traces and temporary pickle files are outside the minimal demo bundle.
+The bundle combines accepted CSV/JSON outputs with pooled sufficient statistics from the preserved feature table. It contains 156 profiles: forty complete club seasons and twelve verified coaching spells over three periods. The producer verifies all 1,920 accepted profile-summary rows. Its manifest pins schema 1.0.0, provider references, research version and input/output hashes. Raw event records, player traces, pickle/joblib objects and research dependencies are excluded. Provider terms/attribution accompany the artifact, and the StatsBomb logo is embedded.
 
 Suggested logical keys:
 
@@ -34,11 +34,11 @@ context / period_selection / representation / aggregation / model_version
 
 `population_kind` distinguishes a complete club season from a verified-coach subset. `period_selection` distinguishes training, holdout and full-season descriptive samples. `aggregation` distinguishes pooled counts/locations from an arithmetic mean of match features. These are different research objects and must not be silently mixed.
 
-Minimum profile fields: feature ID, value, unit, numerator/denominator where meaningful, sample count, date range, missing/unsupported reason, source reference, and uncertainty scope. A model reference must include feature order, nuisance adjustment, scaling, prototype IDs, assignment rule and support diagnostics. V2 club-profile medoids cannot be applied directly to single-match rows, and v1 support thresholds do not transfer to v2. Until calibrated, new-period v2 group assignments are unvalidated. The final lightweight schema will be implemented and tested during stage two rather than fabricated as an already functioning API.
+Implemented profile fields include feature ID, value, unit, numerator/denominator where meaningful, sample count, date range, missing/unsupported reason, source reference and uncertainty scope. Saved models retain feature order, nuisance adjustment, scaling, prototype IDs, assignment rule and diagnostics. Conditional representations are restricted to reference training club means. V2 medoids cannot be applied to single-match rows, and v1 thresholds do not transfer; new-period assignments are unvalidated. Classifiers are displayed as saved diagnostics, without live prediction or execution of metadata-only forest JSON.
 
-## Planned user paths and acceptance criteria
+## Implemented user paths and acceptance criteria
 
-1. **Quick inspection.** A fresh installation opens the bundled summaries and explains the research in a few commands, with no network access or raw download. The README receives a three-line quick start only after that path works.
+1. **Quick inspection.** Open the bundled HTML or use the verified three-command quick start. A fresh no-pip venv running Python `-I -S` exercises the extracted release alone; no raw inputs or network are needed.
 2. **Compare profiles.** Select team-season/coaching subsets, raw versus adjusted representation and period. Show differences with counts and uncertainty; block unsupported cross-provider composite scores. Guardiola Barcelona-City is available only on the five screened indicators, with the World Cup-to-league transportability caveat.
 3. **Inspect the map.** Show all twenty reference club seasons, named-coach overlays and fixed cutoffs. Distinguish full-season descriptions from train/holdout checks. Do not label bootstrap frequencies as posterior probabilities.
 4. **Inspect learned structure.** Show representative training club profiles, group summaries, stability, dominance associations and null results. Unsupported or weak structure remains a visible result.
@@ -52,11 +52,11 @@ Keep the observable/profile model separate from a policy adapter. A future adapt
 
 The existing anonymous five-second prototype can later serve as a mechanism demo. Before presenting calibrated controller values, revisit the urgency grid boundary using training data and evaluate any revised controller on genuinely new trajectories. Do not overwrite the old simulation lock or treat repeated game-two evaluation as fresh evidence. Named-coach presets require coach-linked tracking and repeated matches; a full match engine requires separate possession/rule/player/interaction validation.
 
-## Implementation sequence after content approval
+## Completed implementation and evidence
 
-- S2.1: curate and version the approved small table/model bundle; settle the concrete schema and provider-term checks.
-- S2.2: implement lightweight profile inspection and an offline explorer, using the same approved transformations and definitions.
-- S2.3: test profile comparison, missing/support states and clean-environment quick start; write concise run/inspection instructions.
-- S2.4: consider a separately labeled movement demonstration only after the research explorer works and its validation boundary is clear.
+- S2.1: schema 1.0.0, approved summaries/model parameters, opportunity counts, source attribution and deterministic version/hash manifests.
+- S2.2: profile/compare/structure/explore/verify commands; browser profiles/comparison, tactical map, learned structure, mining evidence and source scope.
+- S2.3: behavior tests, eight isolated-release commands and ten real offline browser paths. CSV/JSON downloads agree with Python values; filters, reversed historical intervals, missing/unsupported states, all-twenty-club maps and mobile layout are exercised. No JavaScript errors or external requests were observed. See [receipts and screenshots](../reports/software_v1/).
+- S2.4: actual commands/screenshot synchronized into Section 10.3/Appendix D of a regenerated 15-page report, with accepted research findings and 21 active references retained. A separate checksum-verified software snapshot preserves source, bundle, release, tests, evidence and report.
 
-None of these software acceptance criteria are marked complete by this content-only revision. No interface, new public CLI command or game-engine capability is claimed yet.
+The software is implemented for author review; acceptance and merge remain separate. The future policy interface is versioned with unestimated controls. The anonymous movement experiment remains archived appendix evidence: no new movement calibration or game-engine capability is claimed by this release.

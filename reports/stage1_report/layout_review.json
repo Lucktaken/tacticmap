@@ -1,13 +1,29 @@
 {
   "reviewer": "OpenAI Codex visual inspection; not independent human review",
-  "pdf_sha256": "77f18394bb5318809ac29c1a77a1441111875e9527c6e57fc6063696ae0919b5",
+  "pdf_sha256": "e3d9cff10793827251f081643c2881988e898716554cf64efeed8fa1b245565f",
   "previous_plain_template_pdf_sha256": "464f75acaad73d5ef3380d500786655b2d7ff6818c4c936de19677205ff8b045",
   "current_review_file": "tacticmap_report_editorial.pdf",
   "template": "editorial-1.0",
-  "pages_reviewed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
-  "method": "After the December 11 contribution and report-tone revision, all 14 pages were rendered with Poppler at 100 dpi and visually inspected in contact sheets. The dense methods page, author-contribution page and reference page 14 were also inspected individually. Numerical results and source-access scopes are unchanged.",
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "method": "After software synchronization, all fifteen final pages were rendered with Poppler at a 1100-pixel maximum dimension and visually inspected in contact sheets. The new software page was also inspected individually at full size. Accepted scientific tables, prose values and citation access scopes are unchanged.",
   "checks": {
-    "page_count_includes_references_and_appendices": 14,
+    "page_count_includes_references_and_appendices": 15,
     "clipping_or_text_overlap_observed": false,
     "orphaned_overflow_pages_observed": false,
     "missing_glyphs_observed": false,
@@ -24,7 +40,8 @@
     "Retired unavailable AP01, repaired reference entry points, labeled access scopes and rechecked both reference pages.",
     "Rebuilt the complete PDF using the editorial title panel, STIX body, chapter headers, callouts and light table rules.",
     "Used SOURCE for the narrow provider header to avoid an awkward split; verified the named editorial PDF and canonical PDF have identical bytes.",
-    "Removed draft/author-review footer text and administrative or conversational prose; attributed concept/design to Yifei Xu and detailed assistance to Codex."
+    "Removed draft/author-review footer text and administrative or conversational prose; attributed concept/design to Yifei Xu and detailed assistance to Codex.",
+    "Updated Section 10.3 to actual software behavior; added Appendix D with verified commands and an offline interface screenshot; adjusted references/footer to fifteen total pages."
   ],
   "author_review_record": "The author confirmed prior report review on December 11, 2026."
 }

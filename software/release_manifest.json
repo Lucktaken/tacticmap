@@ -1,0 +1,23 @@
+{
+  "software_version": "0.2.0",
+  "schema_version": "1.0.0",
+  "archive": "tacticmap-0.2.0.zip",
+  "archive_sha256": "979c488f38501c3e0f028232011c1ed7a61d760efbe3b47907417ed6029a6137",
+  "archive_bytes": 623879,
+  "html_sha256": "535a1f5407d56e2d083c624b71b31429ba25a58ba61d344e67a5fddcbfd3f3a0",
+  "html_bytes": 2258549,
+  "files_sha256": {
+    "tacticmap.py": "69deda94c361abc2d80842433c347aee2f9d70aab272dcd9017546366e558d70",
+    "src/tacticmap/__init__.py": "994bcdb0267ebd10cf664141b3282e9e39c13582da8e071e23655bb262d518e8",
+    "src/tacticmap/explorer.py": "f57f5d5952192f322763c3f4a5e40b1ce2476833163c4bdb51a738e4febcb3a0",
+    "src/tacticmap/demo/bundle.json": "131d0b1c5de0b84aafaf4dcf2a95041a34eb56ba89922e3d9ee4575c08c7ec02",
+    "src/tacticmap/demo/manifest.json": "32afd19e60d37d83e1a055f342166014119507fb7a9cb528327e299d03fbaeb6",
+    "src/tacticmap/explorer_assets/explorer.html": "df68bf13a8625751aef4e11805ca5e116ce9e7f9fab3565cd0b54eec554dd18f",
+    "software/tacticmap-explorer.html": "535a1f5407d56e2d083c624b71b31429ba25a58ba61d344e67a5fddcbfd3f3a0",
+    "software/README.md": "dd0979756e06625824ae96425f68d30f717a9f49ae09cb361dfc19ddde3efb70",
+    "software/THIRD_PARTY.md": "1fbf7d74bc62d82202b15413aa0a2536d00aa18a3f4db1e0c60a59ea8b102cfb",
+    "docs/software_schema.md": "4346e1341d71e8354f22700cf66a61fceea51dccd80cb754c54460cce1e48fd0"
+  },
+  "requirements": "Browser for direct HTML; Python >=3.11 standard library for CLI. No network/raw data needed.",
+  "model_scope": "Saved reference profiles and club-unit models for inspection; no live coach/club prediction or simulator calibration."
+}

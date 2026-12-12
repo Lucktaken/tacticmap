@@ -2,10 +2,15 @@
 
 import argparse
 from pathlib import Path
+import sys
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Evidence-led tactical style mining")
+    if len(sys.argv) > 1 and sys.argv[1] in {"profile", "compare", "structure", "explore", "verify"}:
+        from .explorer import main as explorer_main
+        raise SystemExit(explorer_main(sys.argv[1:]))
+    parser = argparse.ArgumentParser(description="Evidence-led tactical style mining",
+        epilog="Offline software: tacticmap profile --help, compare --help, structure --help, explore --help, verify --help. The portable tacticmap.py launcher needs no research dependencies.")
     parser.add_argument("command", choices=["acquire", "acquire-tracking", "build", "audit", "train", "evaluate", "analyze", "simulate", "plot", "report", "backup", "restore", "predict"])
     parser.add_argument("--root", type=Path, default=Path("."))
     parser.add_argument("--backup-root", type=Path)

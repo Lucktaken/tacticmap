@@ -1,0 +1,30 @@
+{
+  "software_version": "0.2.0",
+  "browser": "158.0.8127.108",
+  "network": "Browser context offline; zero HTTP(S) requests",
+  "html_sha256": "535a1f5407d56e2d083c624b71b31429ba25a58ba61d344e67a5fddcbfd3f3a0",
+  "test_script_sha256": "ff2da19afb8d0d3faaaf048d3622459e9a0519ae3bdac63ad62a88c4f35d4369",
+  "page_errors": [],
+  "external_requests": [],
+  "acceptance_paths": [
+    "Default club profile: correct 38-match City sample and sixteen observables",
+    "CSV and JSON downloads retain context, units and exact approved values",
+    "Unsupported conditional/full-season query rejected; valid training club query has fifteen features",
+    "Verified coach subsets and screened cross-provider comparison agree with the Python API, including reversed intervals",
+    "Unapproved cross-provider pair rejected without silent composite distances",
+    "All twenty clubs and four verified overlays; Klopp adjusted interval and boundary mass retained",
+    "Both clustering algorithms, twenty-club assignments, representative profiles and missing null diagnostic state",
+    "All classifier representations and all seventeen temporal indicators; accepted Holm diagnostic displayed",
+    "Embedded source attribution and StatsBomb branding load offline",
+    "390px mobile layout keeps document width within viewport; tables have local scrolling"
+  ],
+  "screenshots": [
+    "reports/software_v1/screenshots/01-profiles.png",
+    "reports/software_v1/screenshots/02-comparison.png",
+    "reports/software_v1/screenshots/03-map.png",
+    "reports/software_v1/screenshots/04-structure.png",
+    "reports/software_v1/screenshots/05-evidence.png",
+    "reports/software_v1/screenshots/06-mobile.png",
+    "reports/software_v1/screenshots/07-report-preview.png"
+  ]
+}
