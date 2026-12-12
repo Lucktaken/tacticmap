@@ -10,8 +10,9 @@ Merged PR18 at `5e7ab76` is the accepted research baseline; the author merged re
 - [x] Supply editable manuscript, expanded Markdown, reproducible report builder, numerical/source audit and layout review evidence under `reports/stage1_report/`.
 - [x] Replace the plain report template with the editorial edition; regenerate `tacticmap_report_editorial.pdf` and the canonical PDF, retain 14 pages and byte-identical manuscript content, and inspect the new layout page by page.
 - [x] Record the author's December 11 confirmation of report review and subsequent merge of PR22; retain the requested author-contribution/AI disclosure and formal report prose.
-- [x] Stage 2 / #20 implementation: portable offline research explorer, verified CLI/browser paths, synchronized software instructions and screenshot in a 15-page report. Author acceptance of this separate software change remains open.
-- [ ] Stage 3 / #21: produce a separate five-minute video from the accepted report and working software.
+- [x] Stage 2 / #20: author accepted and merged PR23 at `1a470ab`; portable explorer, verified CLI/browser paths and synchronized 15-page report are complete.
+- [x] Stage 3 / #21 preparation: eight editable slides, 500-word English script, cumulative 300-second plan, seven slide advances, software interaction cues and source/AI attribution. Native PowerPoint/Word renders inspected; the accepted report remains frozen.
+- [ ] Stage 3 / #21 recording: the author records their own narration/software segment, verifies actual duration, audio/captions and readability, then submits the video. The preparation PR remains separately reviewable and unmerged.
 - [ ] Parent #14: verify instructor access, submit both Canvas assignments and retain actual receipts.
 
 Stage 1 preserves the frozen proposal and archived v1 PDF/video. The latest author-supplied requirements override the earlier incomplete one-page guide on report length. Production and artifact checks do not imply author acceptance or course submission.
@@ -54,7 +55,7 @@ The current RQ evidence map is reports/revision_v2/rq_evidence.csv; the earlier 
 - [x] Validate numerical agreement and errors, the clean-environment three-line quick start, real offline browser filtering/downloads/map/diagnostics, and mobile layout. See reports/software_v1/.
 - [x] Synchronize Section 10.3 and add Appendix D with actual software commands/screenshot; regenerate a 15-page PDF with unchanged research results and 21 references.
 - [x] Preserve the release, bundle, sources, screenshots, tests and synchronized report in checksum-verified persistent storage.
-- [ ] Obtain author acceptance through the separate software PR; keep main unchanged and auto-merge disabled. Stage three / #21 remains pending.
+- [x] Obtain author acceptance of the software: the author approved merging PR23; merged at `1a470ab`. Stage three now prepares materials for the author's recording, with the report frozen.
 - [x] Obtain author content approval before merge: research content accepted for merge through PR18 (2026-12-09); the author performs the merge.
 
 Implementation and acceptance evidence are in docs/software_stage2.md; runtime/schema details are in software/README.md and docs/software_schema.md. Optional future controller work requires new trajectory evidence and remains outside this release.
