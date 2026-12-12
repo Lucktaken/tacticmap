@@ -285,11 +285,11 @@ Historical coverage is selective and coach identity incomplete. Provider agreeme
 
 A prospective study on a separately reserved season would test the stability and predictive contribution of the same passing dimensions. Complete principal recordings, independently coded passages and expert-labeled transition/pressing attempts would strengthen construct validation. Repeated coach-linked tracking would help estimate off-ball organization and distinguish attempts from outcomes. A sequence-based model, such as chain/topic or state-transition descriptions [R07, R09], could capture structure omitted by aggregate profiles. Further controller studies would combine training-only parameter selection with evaluation on new trajectories.
 
-### 10.3 Research artifacts and software extension
+### 10.3 Research artifacts and software
 
 Research code and derived results are available at https://github.com/Lucktaken/tacticmap. The CSV tables in reports/revision_v2 and the workflow in docs/reproduction.md document the analyses. In the pinned environment, `python scripts/build_stage1_report.py` generates the report from fixed analysis outputs without fitting models. The accompanying evidence manifest links figures and tables to their inputs and hashes.
 
-A natural software extension is an offline profile explorer comparing raw and adjusted measurements, uncertainty and observation coverage. Each profile is identified by provider, season, coaching subset, population, period, representation, aggregation and model version. These distinctions prevent comparisons between incompatible research objects. Club-profile medoids describe aggregated clubs rather than individual matches; single-match application and new-season assignment would require separate calibration. The observable profiles provide an interpretable input layer for future behavioral models without implying identified coach policies.
+The accompanying offline explorer compares raw and adjusted profiles, observation coverage, saved uncertainty and learned-structure diagnostics. The portable archive is software/tacticmap-0.2.0.zip; opening software/tacticmap-explorer.html displays the interface without installation or a network connection. A standard-library Python command interface supports inspection and export. Appendix D shows the interface and exact commands. Provider, population, period, aggregation and model keys remain explicit. Club-profile medoids describe aggregated clubs; single-match and new-season assignments remain unvalidated. Observable profiles provide an input layer for future behavioral models without implying identified coach policies.
 
 ### 10.4 Author contributions and AI assistance
 
@@ -364,6 +364,20 @@ Calibrated minus retreat ADE is -1.284 [-1.512, -1.069] m. Against constant velo
 The literature supports different levels of detail. R01/R02/R04 support abstract-level findings, R05 introductory context, R06 selected methods, R08/R09 selected methods, and R10 validity and evaluation principles. R07 provides a public bibliographic record and the author's explanatory code repository; its former paper PDF is unavailable. AP02 supplies recording metadata rather than verified speech. The unavailable repost and its passage codes do not supply independently verified primary evidence. Source locations and access scope are documented in data/reference_catalog.csv and reference_access.csv.
 
 The computational record includes protocols, fixture splits, seed 1671, fitted research objects and derived tables. The evidence_manifest.json file maps each generated table and figure to its input files and SHA-256 hashes, enabling numerical traceability. Raw provider records are obtained separately under their respective terms. StatsBomb attribution and branding accompany the derived research outputs [D02]. The repository's reproduction documentation specifies the data preparation and analysis workflow.
+
+---
+
+## Appendix D. Software use and inspection
+
+The software release contains a self-contained browser interface, a dependency-free Python command interface and a versioned JSON bundle. The bundle holds 156 profiles: forty complete club seasons and twelve verified coaching spells, each with training, later-period and full-season selections. Conditional fifteen-feature representations are available for the reference training club means; pooled profiles retain sixteen event observables and their counts. Saved maps, comparison intervals and mining diagnostics use the accepted research outputs.
+
+![software_explorer](figures/software_explorer.png)
+
+Figure D1. Offline explorer, Manchester City 2017/18 complete-club profile. The sample selection, period and measurement estimator remain visible alongside values and units. Feature definitions expand in place; JSON and CSV exports retain observation context.
+
+From the extracted archive root, `python tacticmap.py verify` checks the bundle checksum. `python tacticmap.py profile --provider wyscout --team "Manchester City" --season 2017/2018 --population club_season` prints a profile. `python tacticmap.py explore` opens the browser interface; the included HTML can also be opened directly. Python 3.11 or later is sufficient for these commands; the full research environment is needed only for reproducing the analyses.
+
+The interface presents continuous profiles first, with separate views for the tactical map, learned structure, mining evidence and source scope. Unsupported cross-provider comparisons and mismatched model units return explicit errors. Profile intervals that were not estimated remain labeled accordingly. Clean-environment verification exercised eight commands using the release alone; ten offline browser paths checked filtering, exports, numerical agreement, missing states and responsive layout without external requests. Provider records and tracking traces are obtained separately under their original terms [D01, D02, D03].
 
 ---
 

@@ -1,0 +1,10 @@
+# Source attribution and scope
+
+This academic software distributes aggregate research results and inspectable fitted research parameters, not provider event records, player positions, trajectories or source recordings. The purpose is noncommercial study of measured football tendencies. Software packaging does not confer commercial rights to underlying data.
+
+- **Wyscout:** Pappalardo et al. (2019), "A public data set of spatio-temporal match events in soccer competitions," Scientific Data 6:236, https://doi.org/10.1038/s41597-019-0247-7. Source versions/hashes are recorded in the research manifests. The acquisition API license fields were null; no raw-data redistribution license is inferred. Only aggregate derived statistics and the existing research model parameters are included.
+- **Hudl StatsBomb:** https://github.com/hudl/open-data, source commit `4b73468fc5b0f1950f9f66fada70ad3a4f9327cb`. The published source README permits sharing research/analysis subject to source attribution and the StatsBomb logo. The app embeds that logo. Its pinned Public Data User Agreement specifies research/noncommercial use; users acquiring raw records separately are responsible for those terms. This project is not endorsed by StatsBomb.
+- **Tactical commentary:** the app cites the readable secondary AP04 account and AP02 recording metadata with provenance limits. AP01 is unavailable and is not an active authority. Commentary does not provide verified training labels or policy coefficients.
+- **AI assistance:** the project idea, objectives and overall design are by Yifei Xu. OpenAI Codex assisted with elaboration, methodological detail, programming, analysis, visualization and writing, as disclosed in the report.
+
+The runtime uses Python's standard library and browser APIs; it embeds no third-party JavaScript libraries, web fonts or CDN dependencies. The optional full research and developer-test environments have their own dependency licenses. Offline operation makes no external request until a user explicitly opens an external source link.

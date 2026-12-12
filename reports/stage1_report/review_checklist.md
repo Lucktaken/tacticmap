@@ -1,12 +1,12 @@
 # Stage 1 report review and submission mapping
 
-Administrative record, separate from the report. The author confirmed report review on December 11, 2026 and requested the contribution/AI statement and formal-prose correction. Research baseline: merged PR18, commit `5e7ab765ee5a201b50ecd4de970d8ed6eb071221`. PR22 remains unmerged by instruction; this wording revision does not implement #20 or #21.
+Administrative record, separate from the report. The author confirmed report review on December 11, 2026, requested the contribution/AI statement and formal-prose correction, and subsequently merged PR22 at `3830bfc`. Research baseline: merged PR18, commit `5e7ab765ee5a201b50ecd4de970d8ed6eb071221`. Software #20 and the synchronized software appendix are a separate review change; #21 remains a later stage.
 
 Current presentation: `tacticmap_report_editorial.pdf`, the regenerated editorial edition. Its title panel, STIX text, chapter navigation, interpretation callouts, table rules and figure palette replace the earlier plain template. The complete source content and accepted numerical results are retained. The canonical `tacticmap_report.pdf` has identical bytes; the distinct filename makes the current design easy to distinguish in document viewers.
 
 ## Governing requirements
 
-The author supplied a one-page course guide and then pasted a more specific requirement: the detailed final PDF must contain at least ten and no more than fifteen pages. The latest instruction governs. This draft contains 14 pages including references and appendices, with title and individual author Yifei Xu. No separate cover page is excluded from the count. The local course PDF is preserved outside the commit; it is not redistributed.
+The author supplied a one-page course guide and then pasted a more specific requirement: the detailed final PDF must contain at least ten and no more than fifteen pages. The latest instruction governs. The synchronized report contains 15 pages including references and appendices, with title and individual author Yifei Xu. No separate cover page is excluded from the count. The local course PDF is preserved outside the commit; it is not redistributed.
 
 The guide states December 11, 2026, 11:59 p.m. Eastern. A software/artifact upload or working report link plus brief run/inspection explanation is required. The five-minute video belongs to the separate [Canvas assignment](https://umich.instructure.com/courses/858668/assignments/3362747). Report/deliverable and video each account for 10% of the course grade. No submission receipt or instructor access is claimed.
 
@@ -20,10 +20,10 @@ The guide states December 11, 2026, 11:59 p.m. Eastern. A software/artifact uplo
 | Conclusions, limitations and specific follow-up | Section 10 | Included |
 | Individual contributions and AI attribution | Section 10.4, AI01 | Author's concept/objectives/design distinguished from AI-assisted elaboration, implementation, analysis and writing; author review confirmed December 11 |
 | Principal material and prior work | Section 2, provenance audit, 21 active bibliography entries and per-reference access records | AP01 retired after connection failures; readable AP04 is explicitly secondary; original-commentary authentication remains unresolved |
-| Software/artifact inspection | Section 10.3 links the research repository and build/reproduction path | Current research artifact inspectable; Stage 2 product and final quick start pending |
-| Video | Appendix C distinguishes the separate Stage 3 deliverable | Pending #21; archived v1 video is not presented as the revised submission |
+| Software/artifact inspection | Section 10.3 and Appendix D | Working offline HTML/CLI, archive path, exact commands, screenshot and scientific boundaries |
+| Video | Separate issue #21 | Pending; archived v1 video is not presented as the revised submission |
 | Instructor can access artifacts | Section 10.3, #14 | Pending; private GitHub access must be granted/verified or an uploaded bundle supplied |
-| 10-15 pages | Complete PDF count | 14 including references and appendices |
+| 10-15 pages | Complete PDF count | 15 including references and appendices |
 
 ## Scientific and artifact checks
 
@@ -39,7 +39,8 @@ The guide states December 11, 2026, 11:59 p.m. Eastern. A software/artifact uplo
 - [x] Verify thirteen frozen v1 files, including proposal and archived PDF/video, by SHA-256.
 - [x] Record the author's confirmation of report review on December 11 and apply the requested contribution and prose corrections.
 - [x] Remove conversational directions, approval/submission reminders, delivery-stage notes and draft labels from the report, including generated reference text and footers.
-- [ ] Merge only on explicit instruction; software implementation and final product documentation remain separately tracked.
+- [x] Record author review and merge of PR22; software implementation and synchronized product documentation remain a separate review change.
+- [x] Add actual software commands and an interface screenshot in Section 10.3/Appendix D, retaining accepted research results; 15 pages including references and appendices.
 - [ ] Verify final links/uploads and retain Canvas submission receipts under #14.
 
 ## Build and preservation

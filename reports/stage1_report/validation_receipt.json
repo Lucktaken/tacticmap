@@ -1,5 +1,5 @@
 {
-  "pages": 14,
+  "pages": 15,
   "permitted_pages": [
     10,
     15
@@ -22,6 +22,6 @@
   "formal_report_tone_scan": "passed",
   "author_concept_and_ai_assistance_attribution": "passed",
   "frozen_v1_files_unchanged": 13,
-  "pdf_sha256": "77f18394bb5318809ac29c1a77a1441111875e9527c6e57fc6063696ae0919b5",
+  "pdf_sha256": "e3d9cff10793827251f081643c2881988e898716554cf64efeed8fa1b245565f",
   "scope": "Artifact, source and numerical checks; not expert validation, author approval or teaching-team access verification"
 }

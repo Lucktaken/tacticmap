@@ -1,5 +1,5 @@
 {
-  "stage": "Stage 1 report; author reviewed the content; formal report prose and AI attribution revised on 2026-12-11",
+  "stage": "Accepted research report with software use and inspection appendix; research results unchanged",
   "research_base_commit": "5e7ab765ee5a201b50ecd4de970d8ed6eb071221",
   "submission_constraint": "10-15 pages inclusive, including references and appendices; latest author-supplied guide overrides earlier incomplete PDF",
   "inference_scope": "Retrospective exploratory revision. The original holdout has already informed review; training-only fitting does not make this a fresh confirmatory test.",
@@ -41,18 +41,23 @@
     "reports/simulation_metrics.csv": "654114616d1c41e2650386e8ef5291a6ed641730bf061dcf0ca003c2dab9d9d1",
     "reports/simulation_summary.json": "983a791f1a702e2d4fc621e746675d7d94c3b2af346258cf6a074ac75a36f673",
     "reports/simulation_training_grid.csv": "919e9f39b28ad906c034c857870b436ae41ae8cccb067c389c9c4dec79508e03",
-    "reports/stage1_report/manuscript.md": "c5d4a57660088798784bfd9376b88abbfd0677617a81d0518a918987a564a1c9",
+    "reports/software_v1/browser_verification.json": "0ae7b8d1ac5fb225dc066ea3d0ca825a02be9ccf48f7db3d97b151651377df64",
+    "reports/software_v1/clean_environment.json": "11cdb3fb094de82e20c6ff3009ac7b647b6a5bfefa7a37b3ee2917361c721795",
+    "reports/software_v1/screenshots/07-report-preview.png": "fb7e3126842e22e0573630e092a0f4e5d6f77e438722a7df4c4acf0fad7abf3b",
+    "reports/stage1_report/manuscript.md": "ed3563f5f87fd45236382440af639f8e3ede8614c9245f1a7742b2291938fefa",
     "reports/stage1_report/reference_access.csv": "fb9e07b17d191c37d04d908abf67e195db9ce2f20cb45e11bf0c35fe40e79266",
+    "software/release_manifest.json": "377465819559c7ee2fc7b3e0eb4022ffda83ddb0afd2d0e3875f7f3366e34faa",
     "src/tacticmap/features.py": "0924cc2e570208f6c876925162daffdd84441646207480a77397e6fe4a7bbd78"
   },
-  "builder_sha256": "d2c9ce8a1d92257b448640962c744b2f00283fba9de156e2f912461c31ffe546",
+  "builder_sha256": "c254ed49673b41d37326d6ccca1c011fffc350537f1ec9dc6f702e77125ba159",
   "outputs_sha256": {
     "reports/stage1_report/figures/classification.png": "e9fcb0b36e33ba472438db562d8e8bba9724af119d2cc6436988ca2b8f3c74c2",
     "reports/stage1_report/figures/historical.png": "69b6e2aec44a54cac6808aad4119763caee3eff7ac699ce3c2c6ee07b2892f3c",
     "reports/stage1_report/figures/quadrants.png": "a8dc92db35356086ec72afcba7b11c82f8bf0482430f2030d5492b1a0705cb1d",
-    "reports/stage1_report/report.md": "4c81518ad30eaa73b853dbcf64bddbe8a4377e7efce85445e4583cf80008e293",
-    "reports/stage1_report/tacticmap_report.pdf": "77f18394bb5318809ac29c1a77a1441111875e9527c6e57fc6063696ae0919b5",
-    "reports/stage1_report/tacticmap_report_editorial.pdf": "77f18394bb5318809ac29c1a77a1441111875e9527c6e57fc6063696ae0919b5"
+    "reports/stage1_report/figures/software_explorer.png": "fb7e3126842e22e0573630e092a0f4e5d6f77e438722a7df4c4acf0fad7abf3b",
+    "reports/stage1_report/report.md": "0165664d0407c70e94079608630184db89cb6d26b93d42f72dddd36d7218bc47",
+    "reports/stage1_report/tacticmap_report.pdf": "e3d9cff10793827251f081643c2881988e898716554cf64efeed8fa1b245565f",
+    "reports/stage1_report/tacticmap_report_editorial.pdf": "e3d9cff10793827251f081643c2881988e898716554cf64efeed8fa1b245565f"
   },
   "frozen_v1_verified": 13,
   "include_sources": {
@@ -68,6 +73,7 @@
     "guardiola": "reports/revision_v2/guardiola_barcelona_city.csv",
     "historical": "reports/core_case_comparison.csv",
     "simulation": "reports/simulation_metrics.csv; reports/simulation_comparison.csv",
-    "references": "data/reference_catalog.csv; AI disclosure"
+    "references": "data/reference_catalog.csv; AI disclosure",
+    "software": "software/release_manifest.json; reports/software_v1/browser_verification.json; clean_environment.json; screenshots/07-report-preview.png"
   }
 }

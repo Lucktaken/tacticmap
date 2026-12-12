@@ -1,0 +1,95 @@
+{
+  "software_version": "0.2.0",
+  "archive_sha256": "59dfe385344a8e66c525d5eb4901b9d11c24661221c202f914046aeca81411f9",
+  "profiles": 156,
+  "isolated_environment": "Fresh venv with no pip/site packages; Python -I -S; release ZIP only, no research inputs",
+  "commands": [
+    {
+      "arguments": [
+        "verify"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "profile",
+        "--list",
+        "--json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "profile",
+        "--provider",
+        "wyscout",
+        "--team",
+        "Manchester City",
+        "--season",
+        "2017/2018",
+        "--population",
+        "club_season",
+        "--json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "profile",
+        "--team",
+        "Ancelotti",
+        "--json"
+      ],
+      "exit_code": 2
+    },
+    {
+      "arguments": [
+        "profile",
+        "--provider",
+        "wyscout",
+        "--team",
+        "Liverpool",
+        "--population",
+        "club_season",
+        "--representation",
+        "possession_adjusted_15"
+      ],
+      "exit_code": 2
+    },
+    {
+      "arguments": [
+        "structure",
+        "--provider",
+        "wyscout",
+        "--unit",
+        "team_match"
+      ],
+      "exit_code": 2
+    },
+    {
+      "arguments": [
+        "structure",
+        "--provider",
+        "wyscout",
+        "--season",
+        "England_2023/2024"
+      ],
+      "exit_code": 2
+    },
+    {
+      "arguments": [
+        "explore",
+        "--no-open",
+        "--output",
+        "<isolated-release>\\rebuilt.html"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "generated_html_matches_distribution": true,
+  "raw_data_or_pickle_in_package": false,
+  "protected_v1_files_unchanged": 13,
+  "protected_local_inputs_absent": [],
+  "network_required": false,
+  "scope": "Release/CLI verification; browser behavior and screenshots are recorded separately."
+}

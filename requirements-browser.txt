@@ -1,0 +1,2 @@
+# Development verification only; offline software runtime needs no dependencies.
+playwright==1.66.0
